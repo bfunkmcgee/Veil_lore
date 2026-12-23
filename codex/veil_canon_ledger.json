@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 62
+    "latest_ruling_sequence": 63
   },
   "cosmology": {
     "tiers": [
@@ -1354,7 +1354,7 @@
         "unfiled": false
       },
       "type": "Crown-interior junction town",
-      "notes": "Rail and canal interchange serving the agricultural east; freight, warehousing, cartage; Tarkesh-diaspora quarter from the post-1980 dispersals. The war does not come here; this is where it takes people from.",
+      "notes": "Rail and canal interchange serving the agricultural east; freight, warehousing, cartage; Tarkesh-diaspora quarter mostly from the second dispersal, ~A.V. 2275 (KC6). The war does not come here; this is where it takes people from.",
       "name_status": "PROVISIONAL — pending author ratification; alternate 'Vellin Cross' not recommended (ninth V-name)",
       "ruling": "KC4"
     }
@@ -3558,7 +3558,8 @@
           "id": "brukk-meshan",
           "name": "Brukk Meshan",
           "role": "heavy gunner (TF-L67 Ox)",
-          "hook": "Tarkesh diaspora; Wound-steel in enemy hands cuts deepest"
+          "hook": "Tarkesh diaspora; Wound-steel in enemy hands cuts deepest",
+          "lineage": "Grandparents came south in the second dispersal, ~A.V. 2275 (KC6); three generations of Dray Cross freight hands"
         },
         {
           "id": "dava-ren",
@@ -3855,7 +3856,8 @@
           "id": "northwall-edicts",
           "name": "The Northwall Edicts",
           "author": "aurel-strand",
-          "effect": "Quarantined the Rifted North; stranded tens of thousands; probably correct by the numbers"
+          "effect": "Quarantined the Rifted North; stranded tens of thousands; probably correct by the numbers; displaced the border Tarkesh south (the second dispersal, KC6)",
+          "date": "~2275 A.V."
         },
         {
           "id": "open-hand-compacts",
@@ -4676,6 +4678,18 @@
         "rodar-akai",
         "twelve-shepherds"
       ]
+    },
+    {
+      "id": "KC6",
+      "sequence": 63,
+      "kind": "canon",
+      "decision": "The War of the Poisoned River ended 342 years before the modern era, but the archive's living Tarkesh families were written as if their grandparents had fled it. The author ratifies a second dispersal. After the war many survivors settled at the edge of the Wound and their descendants worked the salvage country around Erevale for close to three centuries. About A.V. 2275 the Northwall Edicts, drafted by Aurel Strand at twenty-four, closed the line, and the families above it were given weeks to come south. The Crown resettled them where it needed labour, Dray Cross among those towns. Brukk Meshan's grandparents came in that move, so the Meshans' fifty years on the rail cars and his third-generation citizenship stand as written, and KC4's dating of the Dray Cross quarter to the post-1980 dispersals is amended. The first dispersal of A.V. 1980 to 1983 stands for the Sultanate and Confederacy communities and for the Foundries. Strand is now the man who moved the Meshans as well as the man who capped Vrikka Half-Well's well. The Raven's psychological file on post-Seraphim trauma reads three centuries, not three generations, and the older dock hand of Last Shift, if he is ruled a veteran, served on the Northwall cordon.",
+      "date": "2026-12-23",
+      "affected_entities": [
+        "brukk-meshan",
+        "aurel-strand",
+        "dray-cross"
+      ]
     }
   ],
   "rulings_legacy_strings": {
@@ -4942,6 +4956,10 @@
       {
         "date": "2000+ A.V.",
         "event": "The Rifted North; rise of Erevale"
+      },
+      {
+        "date": "~2275 A.V.",
+        "event": "The Northwall Edicts close the line; the second Tarkesh dispersal"
       },
       {
         "date": "2325 A.V.",
