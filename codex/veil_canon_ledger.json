@@ -1112,7 +1112,7 @@
       },
       "species": "orc",
       "role": "Keeps the Sump on the Pit's Floor; teaches Ilyas Short Hand",
-      "lineage": "Tarkesh diaspora; her grandparents came south in the Poisoned River dispersals, and her grandfather, one-handed, kept a fish stall in the Pit for forty years",
+      "lineage": "Tarkesh diaspora; her grandparents came south in the second dispersal, about A.V. 2275, and her grandfather, one-handed, kept a fish stall in the Pit for forty years",
       "style": {
         "ref": "short-hand"
       },
@@ -5189,7 +5189,7 @@
       "id": "LN7",
       "sequence": 66,
       "kind": "canon",
-      "decision": "Tamm Broadhand keeps the Sump. She is an orc of the Tarkesh diaspora whose grandparents came south in the Poisoned River dispersals; her grandfather came out of the Poisoned River one-handed and kept a fish stall in the Pit for forty years, and nobody robbed him twice. She fights with her left hand in her apron pocket and teaches Short Hand (LN9). Dob is a kid who climbs the Pit's walls for scrap and keeps pigeons on the Sump's roof, which he sells to Tamm's kitchen; their hay broke Ilyas's fall. Tamm closed his shoulder with a skillet off the stove, Dob helped her get him inside, and nobody called the Constabulary. Nim Dry-Cup keeps the Sump's pumps running and a pump-parts stall on the Shelf. She is a goblin from the Confederacy duneworks, her taken name is the cup her settlement was never offered, and she knows exactly what his gilt means.",
+      "decision": "Tamm Broadhand keeps the Sump. She is an orc of the Tarkesh diaspora whose grandparents came south in the second dispersal, about A.V. 2275; her grandfather came down one-handed and kept a fish stall in the Pit for forty years, and nobody robbed him twice. She fights with her left hand in her apron pocket and teaches Short Hand (LN9). Dob is a kid who climbs the Pit's walls for scrap and keeps pigeons on the Sump's roof, which he sells to Tamm's kitchen; their hay broke Ilyas's fall. Tamm closed his shoulder with a skillet off the stove, Dob helped her get him inside, and nobody called the Constabulary. Nim Dry-Cup keeps the Sump's pumps running and a pump-parts stall on the Shelf. She is a goblin from the Confederacy duneworks, her taken name is the cup her settlement was never offered, and she knows exactly what his gilt means.",
       "date": "2026-11-06",
       "affected_entities": [
         "tamm-broadhand",
