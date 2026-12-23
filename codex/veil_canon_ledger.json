@@ -180,8 +180,7 @@
         "cult_title": {
           "name": "Asha-Thir, the Whispering Moon",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -206,8 +205,7 @@
         "cult_title": {
           "name": "Ith-Serak, the Coiled Judgement",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -232,8 +230,7 @@
         "cult_title": {
           "name": "Meireth of the Hollow Hand",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -256,8 +253,7 @@
         "cult_title": {
           "name": "Tarum-Gel, He-That-Buries-North",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -283,8 +279,7 @@
         "cult_title": {
           "name": "Ul-Mawr, the Maw Below",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -309,8 +304,7 @@
         "cult_title": {
           "name": "Vaedros, the Chorus-In-Reverse",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -335,8 +329,7 @@
         "cult_title": {
           "name": "Kethriel-of-the-Five-Rains",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       },
       {
@@ -361,8 +354,7 @@
         "cult_title": {
           "name": "Naruq the Lamplighter",
           "source": "Book IV.1 §III",
-          "ruling": "OG2",
-          "confirmation": "provisional"
+          "ruling": "OG2"
         }
       }
     ],
@@ -4657,8 +4649,8 @@
     {
       "id": "OG2",
       "sequence": 61,
-      "kind": "provisional",
-      "decision": "The eight Old Gods named in the Chronological Codex and the eight -Vel gods of Book I are ruled the same Eight. The Codex names are cult titles, recorded from the hosts and temples that carried them; the -Vel names are Choir names held at OMEGA. The key: Asha-Thir is Orra-Vel, Ith-Serak is Threnn-Vel, Meireth is Shai-Vel, Tarum-Gel is Sael-Vel, Ul-Mawr is Mhor-Vel, Vaedros is Rhen-Vel, Kethriel is Ghaur-Vel, and Naruq is Vess-Vel. Cult sigils and true sigils are different marks and both stand. The banishments the Codex credits to the anointed King were of hosts and cults; the Casting-Out remains the Architect's act. The Eight's names before the rebellion are still unknown, since a cult title is not one. Awaits the author's confirmation.",
+      "kind": "canon",
+      "decision": "The eight Old Gods named in the Chronological Codex and the eight -Vel gods of Book I are ruled the same Eight. The Codex names are cult titles, recorded from the hosts and temples that carried them; the -Vel names are Choir names held at OMEGA. The key: Asha-Thir is Orra-Vel, Ith-Serak is Threnn-Vel, Meireth is Shai-Vel, Tarum-Gel is Sael-Vel, Ul-Mawr is Mhor-Vel, Vaedros is Rhen-Vel, Kethriel is Ghaur-Vel, and Naruq is Vess-Vel. Cult sigils and true sigils are different marks and both stand. The banishments the Codex credits to the anointed King were of hosts and cults; the Casting-Out remains the Architect's act. The Eight's names before the rebellion are still unknown, since a cult title is not one. Confirmed by the author.",
       "date": "2026-12-23",
       "affected_entities": [
         "orra-vel",
