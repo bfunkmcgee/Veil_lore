@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 59
+    "latest_ruling_sequence": 62
   },
   "cosmology": {
     "tiers": [
@@ -176,6 +176,12 @@
           "narrative_status": "C",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Asha-Thir, the Whispering Moon",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -196,6 +202,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Ith-Serak, the Coiled Judgement",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -216,6 +228,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Meireth of the Hollow Hand",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -234,6 +252,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Tarum-Gel, He-That-Buries-North",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -255,6 +279,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Ul-Mawr, the Maw Below",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -275,6 +305,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Vaedros, the Chorus-In-Reverse",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -295,6 +331,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Kethriel-of-the-Five-Rains",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       },
       {
@@ -315,6 +357,12 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Naruq the Lamplighter",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2",
+          "confirmation": "provisional"
         }
       }
     ],
@@ -4597,6 +4645,44 @@
         "corven-sayle",
         "rodar-akai",
         "sandline"
+      ]
+    },
+    {
+      "id": "ED1",
+      "sequence": 60,
+      "kind": "editorial",
+      "decision": "Text left over from drafting is removed from Books III and IV. In Book IV: three chat-transcript markers and the prompt between them, a run-on archive heading, a doubled list heading, and the first of two identical Queen's Garden sections, which had been pasted into the end of Volume II; the copy in Volume III, where its dates belong, stays. In Book III: the closing section on conflicts and duplications, which was a drafting assistant's working notes about source files and not part of the public history, with two mentions of those files elsewhere in the Book. Every reading those notes recommended already stands in the numbered entries. The one thing they held that the entries do not, an undated line placing the Veil's founding 1,276 years ago, is dropped, so the present DE year remains unfixed. A stray second title line under the master's heading is also gone. No canon changes.",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "OG2",
+      "sequence": 61,
+      "kind": "provisional",
+      "decision": "The eight Old Gods named in the Chronological Codex and the eight -Vel gods of Book I are ruled the same Eight. The Codex names are cult titles, recorded from the hosts and temples that carried them; the -Vel names are Choir names held at OMEGA. The key: Asha-Thir is Orra-Vel, Ith-Serak is Threnn-Vel, Meireth is Shai-Vel, Tarum-Gel is Sael-Vel, Ul-Mawr is Mhor-Vel, Vaedros is Rhen-Vel, Kethriel is Ghaur-Vel, and Naruq is Vess-Vel. Cult sigils and true sigils are different marks and both stand. The banishments the Codex credits to the anointed King were of hosts and cults; the Casting-Out remains the Architect's act. The Eight's names before the rebellion are still unknown, since a cult title is not one. Awaits the author's confirmation.",
+      "date": "2026-12-23",
+      "affected_entities": [
+        "orra-vel",
+        "threnn-vel",
+        "shai-vel",
+        "sael-vel",
+        "mhor-vel",
+        "rhen-vel",
+        "ghaur-vel",
+        "vess-vel"
+      ]
+    },
+    {
+      "id": "CN1",
+      "sequence": 62,
+      "kind": "continuity",
+      "decision": "(1) Echo: Volume VI said she had not spoken since the crowning, while RAV-A0-V6-007 and Scene 1 record her talking after it. She was kept in Ilreth for a season after the crowning and spoke there; her silence begins with her return to Erevale. (2) Vornis: Volume II made him Grandmaster of the Steel Roses. CR1 stands: he convened the Tribunal and died, and Cale Varin became first Grandmaster in A.V. 579. (3) The river: the Chronological Codex dated the Day of Screaming Water to A.V. 1979; the Master Timeline's A.V. 1980 governs. Project Stillwater is the name the device was built under and Emberwake the name of the operation that delivered it. (4) Rodar: Book VIII.3.2 still described the man KC1 drafted, a non-volunteer from a river town. It now follows KC4: Dray Cross, the freight yards, and a boot who wanted the letter. (5) Yareen: Scene 1 gave her age as eleven hundred years, an error EN1 corrected elsewhere in the scene and missed here. She stood with Anharas at his crowning, so it reads twenty-three hundred.",
+      "date": "2026-12-23",
+      "affected_entities": [
+        "echo",
+        "caer-vornis",
+        "cale-varin",
+        "rodar-akai",
+        "twelve-shepherds"
       ]
     }
   ],

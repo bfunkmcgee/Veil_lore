@@ -48,7 +48,7 @@ He had rehearsed this. In the carriage he had rehearsed it four separate ways, a
 
 "Are the songs breaking?"
 
-The child went still. Not frightened. Attentive — the way Yareen went still, he thought, and hated himself for the comparison, because Yareen was eleven hundred years old and this was a girl with apple on her fingers.
+The child went still. Not frightened. Attentive — the way Yareen went still, he thought, and hated himself for the comparison, because Yareen was twenty-three hundred years old and this was a girl with apple on her fingers.
 
 "You're not supposed to ask me that," she said.
 
