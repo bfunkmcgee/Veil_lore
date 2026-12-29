@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 70
+    "latest_ruling_sequence": 75
   },
   "cosmology": {
     "tiers": [
@@ -1171,6 +1171,82 @@
       "site": {
         "ref": "the-pit"
       }
+    },
+    {
+      "id": "steeliea-razorgrove",
+      "name": "Steeliea Razorgrove",
+      "tag": "R",
+      "ruling": "LN13",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "elf",
+      "role": "Enforcer in the Elven Council's elite paramilitary unit; covertly a low-ranking Steel Rose operative, activated by the Veil when needed",
+      "look": "The top half of her left ear is ornate silver",
+      "house": {
+        "ref": "house-razorgrove"
+      },
+      "affiliation": {
+        "ref": "elven-council"
+      },
+      "covert_order": {
+        "ref": "steel-roses"
+      },
+      "known_to": "The highest officials in the Crown's government only",
+      "state": "Recently shamed by the High Council for the failed rescue of Lycetta (LN15); suspects Tuiolet Hallowell (LN16)"
+    },
+    {
+      "id": "lycetta",
+      "name": "Lycetta",
+      "tag": "R",
+      "ruling": "LN14",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "elf",
+      "role": "Young daughter of a High Council family, kidnapped for Gobe.Lynn, changed by a genetic virus and publicly declared dead",
+      "look": "Green skin and eyes that glow yellow; otherwise elven",
+      "state": "Alive; stripped of name and family and cast out to the Pit",
+      "site": {
+        "ref": "the-pit"
+      }
+    },
+    {
+      "id": "gobe-lynn",
+      "name": "Gobe.Lynn",
+      "tag": "R",
+      "ruling": "LN14",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "goblin",
+      "role": "Enigmatic and famous hacker and terrorism broker; behind the kidnapping of Lycetta",
+      "state": "At large"
+    },
+    {
+      "id": "tuiolet-hallowell",
+      "name": "Tuiolet Hallowell",
+      "tag": "R",
+      "ruling": "LN16",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "role": "Of the Hallowell family; suspected, not proven, of being behind Gobe.Lynn's warning, for a purpose not yet known",
+      "affiliation": {
+        "ref": "elven-council"
+      }
     }
   ],
   "orders": [
@@ -1715,6 +1791,39 @@
         "ref": "ixet"
       },
       "notes": "A feral Northern Continuum band trapped in the shallows and sold south; nested in the disused tunnels of the Sareth line. A population, not the species (TR2)."
+    },
+    {
+      "id": "elven-council",
+      "name": "The Elven Council",
+      "tag": "R",
+      "ruling": "LN12",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "allegiance": "none (not a government; the Crown governs)",
+      "notes": "A cultural cabal of powerful and wealthy elves with mafia-like trappings; its inner circle is the High Council, the Hallowells and the Sareths among it; keeps an elite paramilitary unit of enforcers; punishes failure by the shame ritual, the removal of the top of an ear",
+      "members": [
+        {
+          "ref": "sareth-family"
+        }
+      ]
+    },
+    {
+      "id": "house-razorgrove",
+      "name": "House Razorgrove",
+      "tag": "R",
+      "ruling": "LN13",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "allegiance": "not recorded",
+      "notes": "A noble line of knight-like protectors, officially shamed over an incident a few hundred years ago and still held in high regard by many across the land"
     }
   ],
   "systems": {
@@ -5253,6 +5362,70 @@
         "osgood-tarr",
         "ilyas-tehrun",
         "man-in-white"
+      ]
+    },
+    {
+      "id": "LN12",
+      "sequence": 71,
+      "kind": "canon",
+      "decision": "The Elven Council is made up of powerful and wealthy elves. It is not an official government: that is still the Crown and all its might. It is a cultural cabal with mafia-like trappings and tendencies, and it wields its power quietly through its members' cultural, commercial and industrial influence and the power of its families. Its inner circle is the High Council, on which the Hallowells and the Sareths both sit; this adds to LN3 and LN4 and withdraws nothing from them. It keeps an elite paramilitary unit of enforcers. It holds the green-skinned peoples, orcs, goblins and lizard-folk, to be lesser, which is its opinion and not the Codex's. Elven culture demands that failure be assigned, and often assigns it to those who tried to right a wrong and did not succeed; the High Council's shame ritual removes the top of an ear. Clarified: this High Council is the Elven Council's own and is distinct from the High Council named in the Orders' histories (Book IV). Book V.3.4.",
+      "date": "2026-12-29",
+      "affected_entities": [
+        "elven-council",
+        "hallowell-tower",
+        "sareth-family",
+        "auden-hallowell"
+      ]
+    },
+    {
+      "id": "LN13",
+      "sequence": 72,
+      "kind": "canon",
+      "decision": "Steeliea Razorgrove is an elf of a noble line of knight-like protectors. A few hundred years ago an incident led to her family's name being officially shamed, though many across the land still hold the house in high regard for its great deeds for the good of the people of the Crown. To regain its standing she abandoned any remaining trappings of wealth and became an enforcer in the Elven Council's elite paramilitary unit. She is also a low-ranking Steel Rose operative, recruited covertly as all of them are, for her martial prowess and for her position inside the Council, so that the Crown has another set of eyes and ears, and sometimes hands, to keep the Council's power in check. No one knows this except the highest officials in the Crown's government. The Veil activates her only when needed, sometimes for strike missions unrelated to the Council, and otherwise she operates independently. Book VI.",
+      "date": "2026-12-29",
+      "affected_entities": [
+        "steeliea-razorgrove",
+        "house-razorgrove",
+        "elven-council",
+        "steel-roses"
+      ]
+    },
+    {
+      "id": "LN14",
+      "sequence": 73,
+      "kind": "canon",
+      "decision": "An organized group of human criminals, working for the enigmatic and famous goblin hacker and terrorism broker Gobe.Lynn, kidnapped Lycetta, the young daughter of a High Council family, threatened her with harm and demanded a ransom. Steeliea Razorgrove secretly called in a favor to the Veil, whose resources located the girl, and led a strike team to rescue her. They slaughtered the captors with ease. Gobe.Lynn, as expected, was not there. Lycetta was unharmed by conventional measure but had been injected with a genetic virus that turned her skin green and made her eyes glow yellow, and left her otherwise as elven as before: a political message mocking elven high society and its aversion to the green-skinned peoples, hinting that the only difference is the color of the skin. Her family abandoned her and proclaimed her death in a false public story. Instead of being killed as part of the cover-up she was stripped of her name and family and cast to live in the Pit. Gobe.Lynn is one broker and not the species (TR2). Book VI.",
+      "date": "2026-12-29",
+      "affected_entities": [
+        "lycetta",
+        "gobe-lynn",
+        "steeliea-razorgrove",
+        "elven-council",
+        "the-pit"
+      ]
+    },
+    {
+      "id": "LN15",
+      "sequence": 74,
+      "kind": "canon",
+      "decision": "The Council's resources could not find or apprehend Gobe.Lynn, and failure had to be assigned, so Steeliea Razorgrove was chosen to take the social fall for the rescue. The High Council found her at fault and ceremonially removed the top of her ear in a shame ritual. It was the left ear, and the top half of it is now ornate silver. This is recent. She remains deeply wounded by the shame and by the betrayal of her people, who punished her for sticking her neck out for them. Book VI.",
+      "date": "2026-12-29",
+      "affected_entities": [
+        "steeliea-razorgrove",
+        "elven-council",
+        "gobe-lynn"
+      ]
+    },
+    {
+      "id": "LN16",
+      "sequence": 75,
+      "kind": "canon",
+      "decision": "Steeliea Razorgrove has heard that there was something off about how Gobe.Lynn was made aware that her team had discovered Lycetta's location. Some of her intelligence points to Tuiolet Hallowell as being behind it, for a purpose not yet known. Filed as what she has and not as proof: whether Tuiolet did it, and why, is unruled. Book VI.",
+      "date": "2026-12-29",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "steeliea-razorgrove",
+        "gobe-lynn"
       ]
     }
   ],
