@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 76
+    "latest_ruling_sequence": 80
   },
   "cosmology": {
     "tiers": [
@@ -176,6 +176,11 @@
           "narrative_status": "C",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Asha-Thir, the Whispering Moon",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -196,6 +201,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Ith-Serak, the Coiled Judgement",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -216,6 +226,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Meireth of the Hollow Hand",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -234,6 +249,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Tarum-Gel, He-That-Buries-North",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -255,6 +275,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Ul-Mawr, the Maw Below",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -275,6 +300,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Vaedros, the Chorus-In-Reverse",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -295,6 +325,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Kethriel-of-the-Five-Rains",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       },
       {
@@ -315,6 +350,11 @@
           "narrative_status": "R",
           "game_state_status": "n/a",
           "unfiled": false
+        },
+        "cult_title": {
+          "name": "Naruq the Lamplighter",
+          "source": "Book IV.1 §III",
+          "ruling": "OG2"
         }
       }
     ],
@@ -1605,7 +1645,7 @@
         "unfiled": false
       },
       "type": "Crown-interior junction town",
-      "notes": "Rail and canal interchange serving the agricultural east; freight, warehousing, cartage; Tarkesh-diaspora quarter from the post-1980 dispersals. The war does not come here; this is where it takes people from.",
+      "notes": "Rail and canal interchange serving the agricultural east; freight, warehousing, cartage; Tarkesh-diaspora quarter mostly from the second dispersal, ~A.V. 2275 (KC6). The war does not come here; this is where it takes people from.",
       "name_status": "PROVISIONAL — pending author ratification; alternate 'Vellin Cross' not recommended (ninth V-name)",
       "ruling": "KC4"
     },
@@ -4143,7 +4183,8 @@
           "id": "brukk-meshan",
           "name": "Brukk Meshan",
           "role": "heavy gunner (TF-L67 Ox)",
-          "hook": "Tarkesh diaspora; Wound-steel in enemy hands cuts deepest"
+          "hook": "Tarkesh diaspora; Wound-steel in enemy hands cuts deepest",
+          "lineage": "Grandparents came south in the second dispersal, ~A.V. 2275 (KC6); three generations of Dray Cross freight hands"
         },
         {
           "id": "dava-ren",
@@ -4440,7 +4481,8 @@
           "id": "northwall-edicts",
           "name": "The Northwall Edicts",
           "author": "aurel-strand",
-          "effect": "Quarantined the Rifted North; stranded tens of thousands; probably correct by the numbers"
+          "effect": "Quarantined the Rifted North; stranded tens of thousands; probably correct by the numbers; displaced the border Tarkesh south (the second dispersal, KC6)",
+          "date": "~2275 A.V."
         },
         {
           "id": "open-hand-compacts",
@@ -5450,6 +5492,56 @@
         "auden-hallowell",
         "the-pit"
       ]
+    },
+    {
+      "id": "ED1",
+      "sequence": 77,
+      "kind": "editorial",
+      "decision": "Text left over from drafting is removed from Books III and IV. In Book IV: three chat-transcript markers and the prompt between them, a run-on archive heading, a doubled list heading, and the first of two identical Queen's Garden sections, which had been pasted into the end of Volume II; the copy in Volume III, where its dates belong, stays. In Book III: the closing section on conflicts and duplications, which was a drafting assistant's working notes about source files and not part of the public history, with two mentions of those files elsewhere in the Book. Every reading those notes recommended already stands in the numbered entries. The one thing they held that the entries do not, an undated line placing the Veil's founding 1,276 years ago, is dropped, so the present DE year remains unfixed. A stray second title line under the master's heading is also gone. No canon changes.",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "OG2",
+      "sequence": 78,
+      "kind": "canon",
+      "decision": "The eight Old Gods named in the Chronological Codex and the eight -Vel gods of Book I are ruled the same Eight. The Codex names are cult titles, recorded from the hosts and temples that carried them; the -Vel names are Choir names held at OMEGA. The key: Asha-Thir is Orra-Vel, Ith-Serak is Threnn-Vel, Meireth is Shai-Vel, Tarum-Gel is Sael-Vel, Ul-Mawr is Mhor-Vel, Vaedros is Rhen-Vel, Kethriel is Ghaur-Vel, and Naruq is Vess-Vel. Cult sigils and true sigils are different marks and both stand. The banishments the Codex credits to the anointed King were of hosts and cults; the Casting-Out remains the Architect's act. The Eight's names before the rebellion are still unknown, since a cult title is not one. Confirmed by the author.",
+      "date": "2026-12-23",
+      "affected_entities": [
+        "orra-vel",
+        "threnn-vel",
+        "shai-vel",
+        "sael-vel",
+        "mhor-vel",
+        "rhen-vel",
+        "ghaur-vel",
+        "vess-vel"
+      ]
+    },
+    {
+      "id": "CN1",
+      "sequence": 79,
+      "kind": "continuity",
+      "decision": "(1) Echo: Volume VI said she had not spoken since the crowning, while RAV-A0-V6-007 and Scene 1 record her talking after it. She was kept in Ilreth for a season after the crowning and spoke there; her silence begins with her return to Erevale. (2) Vornis: Volume II made him Grandmaster of the Steel Roses. CR1 stands: he convened the Tribunal and died, and Cale Varin became first Grandmaster in A.V. 579. (3) The river: the Chronological Codex dated the Day of Screaming Water to A.V. 1979; the Master Timeline's A.V. 1980 governs. Project Stillwater is the name the device was built under and Emberwake the name of the operation that delivered it. (4) Rodar: Book VIII.3.2 still described the man KC1 drafted, a non-volunteer from a river town. It now follows KC4: Dray Cross, the freight yards, and a boot who wanted the letter. (5) Yareen: Scene 1 gave her age as eleven hundred years, an error EN1 corrected elsewhere in the scene and missed here. She stood with Anharas at his crowning, so it reads twenty-three hundred.",
+      "date": "2026-12-23",
+      "affected_entities": [
+        "echo",
+        "caer-vornis",
+        "cale-varin",
+        "rodar-akai",
+        "twelve-shepherds"
+      ]
+    },
+    {
+      "id": "KC6",
+      "sequence": 80,
+      "kind": "canon",
+      "decision": "The War of the Poisoned River ended 342 years before the modern era, but the archive's living Tarkesh families were written as if their grandparents had fled it. The author ratifies a second dispersal. After the war many survivors settled at the edge of the Wound and their descendants worked the salvage country around Erevale for close to three centuries. About A.V. 2275 the Northwall Edicts, drafted by Aurel Strand at twenty-four, closed the line, and the families above it were given weeks to come south. The Crown resettled them where it needed labour, Dray Cross among those towns. Brukk Meshan's grandparents came in that move, so the Meshans' fifty years on the rail cars and his third-generation citizenship stand as written, and KC4's dating of the Dray Cross quarter to the post-1980 dispersals is amended. The first dispersal of A.V. 1980 to 1983 stands for the Sultanate and Confederacy communities and for the Foundries. Strand is now the man who moved the Meshans as well as the man who capped Vrikka Half-Well's well. The Raven's psychological file on post-Seraphim trauma reads three centuries, not three generations, and the older dock hand of Last Shift, if he is ruled a veteran, served on the Northwall cordon.",
+      "date": "2026-12-23",
+      "affected_entities": [
+        "brukk-meshan",
+        "aurel-strand",
+        "dray-cross"
+      ]
     }
   ],
   "rulings_legacy_strings": {
@@ -5720,6 +5812,10 @@
       {
         "date": "2274–2277 A.V.",
         "event": "Noon Company: forty Ranger volunteers gilded; most dead of Mana Burn by 2277, the deaths filed with the Overdrive recalls and the pattern books sealed [R]"
+      },
+      {
+        "date": "~2275 A.V.",
+        "event": "The Northwall Edicts close the line; the second Tarkesh dispersal"
       },
       {
         "date": "2290 A.V.",

@@ -1,5 +1,4 @@
 # The Veil Codex — Core World Bible
- The Veil Codex — Unified World Bible
 
 ### Second Reconciled Edition · canon CR3 · build CR2.1 · narrative NF2
 
@@ -220,6 +219,22 @@ The Veil world's contradictory theologies are all true — each names a differen
 **Sigil:** Eight overlapping silhouettes sharing one throat.
 **Ritual hazard:** Chimeric flesh. Vess-Vel is the canonical origin of the monsters the Old Gods "created or unleashed." The Unmaking of the First Monster (Book II, Vol. I, Ch. 2.5) is retroactively the first Vess-Vel containment action in history.
 **Containment:** Identity verification by tone-signature, never by appearance, in all residue zones.
+
+### The Old Titles [R — ruling OG2]
+The Chronological Codex (Book IV.1, §III) names eight Old Gods by other names. They are the same Eight. The names in the Codex are cult titles: what the hosts and temples of each god called their patron while they were being fought, recorded with the sigils those cults carried. The -Vel names are the names of the Choir and stay at OMEGA, which is why the Codex lists its eight and then says that other names are sealed. Officers are trained on the titles because a title can be spoken without admitting anything.
+
+| Cult title | The god behind it | What the cult was worshipping |
+| --- | --- | --- |
+| Asha-Thir, the Whispering Moon | Orra-Vel (Utterance) | A whisper that sways the watcher and bends the vow. |
+| Ith-Serak, the Coiled Judgement | Threnn-Vel (Rhythm) | The serpent that swallows its own scales is the loop that never turns over. |
+| Meireth of the Hollow Hand | Shai-Vel (Harmony) | Alms that rot into debt: the bond turned into ownership. |
+| Tarum-Gel, He-That-Buries-North | Sael-Vel (Melody) | Maps convinced to lie, borders walking at night: the path that strayed. |
+| Ul-Mawr, the Maw Below | Mhor-Vel (Silence) | The devourer. Famine with a liturgy is the rest that eats. |
+| Vaedros, the Chorus-In-Reverse | Rhen-Vel (Echo) | A stave mirrored against itself: the answer returned altered. |
+| Kethriel-of-the-Five-Rains | Ghaur-Vel (Amplitude) | Weather turned to siege. |
+| Naruq the Lamplighter | Vess-Vel (Timbre) | Wolves wearing guest-right: the borrowed face at the open door. |
+
+Two sigils per god follow from this, and both are correct: the cult's sigil in Book IV and the god's own in the entries above. When the Codex says the anointed King drove a title out of a place, it means the host and the cult. The gods themselves had been cast out thirty thousand years before.
 
 ## I.3 Doctrine of Interlock [R]
 
@@ -663,7 +678,7 @@ They are not.
 
 Chapter 7: The Orders in Bloom
 
-Steel Rose reforms from 70 surviving loyalists. They operate without uniform, without name. Their Grandmaster is Vornis — silent still.
+Steel Rose reforms from 70 surviving loyalists. They operate without uniform, without name. Vornis gives them their charge and does not live to lead them. The Grandmaster's chair stands empty until A.V. 579, when Cale Varin returns to take it.
 
 Scarlet Inquisition emerges from exile-monks and war-cursed. They train in echo-tempered chambers, where no scream escapes. Grandmistress: Talia Veyr, who survived three possessions and walks with a chain of names.
 
@@ -775,7 +790,7 @@ In frustration, the King summoned the Council of Silence. He ordered the Veil to
 
 *“Strike the river. Starve the grid. Leave no trace.”*
 
-The Veil objected. The bomb, codenamed Emberwake, required precise field harmonics to align its resonance cascade. The Veil argued only their operatives could deploy it safely.
+The Veil objected. The bomb, built as Project Stillwater and sent north under the operation name Emberwake, required precise field harmonics to align its resonance cascade. The Veil argued only their operatives could deploy it safely.
 
 The King refused. RDEO would handle it.
 
@@ -1204,7 +1219,9 @@ Final Directive:
 
 Chapter 1: The Silence That Watches
 
-Echo has not spoken since the crowning.
+Echo has not spoken since Ilreth.
+
+For a season after the crowning she was kept in the capital, and there she answered what she was asked (RAV-A0-V6-007). Then she returned to Erevale, and the answers stopped.
 
 She walks the streets of Erevale under no name, no banner, and no protection. And yet, she is never harmed.
 
@@ -1336,7 +1353,7 @@ Silent Rose founded.” In practice, Year 0 is the moment the Veil exists as an 
 Crown‑backed instrument, even if the idea of the Veil matures over the next century.
 5. 0 DE – Order of the Silent Rose Created
 ● Time period: 0 DE
-● Description: The timeline JSON repeats this: “0 DE — Order of the Silent Rose created”
+● Description: The record repeats this: “0 DE — Order of the Silent Rose created”
 / “0 DE — Silent Rose founded.” These are the same founding moment as Event 4; thetwo phrasings emphasize the Rose as both a royal knightly order and the seed of the
 Veil.
 6. 112 DE – The Edict of Silence
@@ -1454,9 +1471,7 @@ daily life. The world moves into always‑on connectivity and surveillance.
 ● Description: “13th CENTURY DE — THE GLASSLINE ERA (Present / PRESENT).”
 This is the baseline present: Glassline is fully integrated, the Veil is ubiquitous but secret,
 and the events around Eclipsera and Felia occur against this backdrop.
-VII. Global Meta‑Context Events (broad eras from
-world.meta.world_lore)(Names inferred from the partially visible bullets in the HTML; the bullet text itself provides the
-descriptions.)
+VII. Global Meta‑Context Events (broad eras)
 26. The Sealing of the Old World
 ● Time period: Immediately after the Divine War, pre‑DE
 ● Description: The world is “sealed” from the worst of the mythic past. What remains are
@@ -1509,105 +1524,6 @@ shipments, drone logs), she uncovers the Mirror Protocol: AstraCore’s attempt 
 replicate or weaponize minds and resonance patterns (including profiles resembling her
 own). The involvement of Lysander—a Veil‑cleared cleaner/operator—suggests a
 fracture or factional rot inside the Veil itself.
-IX. Conflicts & Duplications in Event Descriptions
-Below are events where the HTML snapshot gives multiple, non‑identical descriptions. In
-most cases these look like different draft passes rather than true lore contradictions, but they’re
-worth tracking for Codex cleanup.
-1. Founding of the Veil vs Founding of the Silent Rose
-● Strings in HTML:
-○ “🌕 YEAR 0 DE — THE FOUNDING OF THE VEIL”
-○ “0 DE — Order of the Silent Rose created.”
-○ “0 DE — Silent Rose founded.”○ “When the Veil was formed — in the wake of the Divine War, 1276 years ago.”
-○ “112 DE — Edict of Silence; ‘Veil’ appears as ideal.”
-○ 2nd‑century headings referring to “THE ORDER OF THE RAVEN & THE BIRTH
-OF THE VEIL.”
-Conflict / ambiguity:
-● One reading says the Veil is “founded” at 0 DE (equated directly with the creation of the
-Silent Rose).
-● Another implies the ideal and name “Veil” crystallize with the Edict of Silence in 112
-DE.
-● A third framing (“Order of the Raven & the Birth of the Veil”) suggests the Veil as a
-cohesive multi‑Order identity doesn’t truly exist until the 2nd century DE.
-● Plus, there’s a floating “1276 years ago” time marker for the Veil’s formation that may not
-line up perfectly once you finalize the current DE year in the campaign.
-Suggested Codex reconciliation:
-● Canonize 0 DE as: Founding of the Order of the Silent Rose, the proto‑Veil.
-● Canonize 112 DE as: Edict of Silence — the Veil becomes a named, articulated ideal.
-● Canonize 164 DE / 2nd century as: Birth of the Raven and the Veil as a multi‑Order
-identity.
-● Treat “1276 years ago” as a rough in‑world statement to be recalculated once the
-present DE year is locked.
-2. Century Headings vs Single‑Year Entries
-Several centuries have both:
-● Broad, poetic headings (e.g., “10th CENTURY DE — THE MODERN VEIL EMERGES”
-vs “— TAKES SHAPE”).
-● And specific numbered entries in the JSON timeline (e.g., 918 DE – Directive 0, 971 DE
-– Project Choir, etc.).
-Examples:
-● 2nd century DE
-○ “THE BIRTH OF THE RAVEN”
-○ “THE ORDER OF THE RAVEN & THE BIRTH OF THE VEIL”
-● 3rd–4th centuries DE
-○ “REORGANIZATION: THE DUAL ROSES”
-○ “REORGANIZATION & THE DUAL ROSES”
-● 5th–7th centuries DE
-○ “THE WORD AND THE GARDEN”○ “BUREAUCRACY & THE WORD OF THE KING”
-● 10th century DE
-○ “THE MODERN VEIL EMERGES”
-○ “THE MODERN VEIL TAKES SHAPE”
-● 11th–12th centuries DE
-○ “THE CONTINUUM AGE”
-○ “AGE OF THE CONTINUUM”
-● 13th century DE
-○ “GLASSLINE ERA (Present)” vs “(PRESENT)” (minor casing variance).
-Conflict / ambiguity:
-● These aren’t hard contradictions, but they do represent different narrative emphases:
-○ Is the 5th–7th century about “bureaucracy” or about “the Word and Garden”
-specifically?
-○ Is the 10th century about emergence or consolidation?
-Suggested reconciliation:
-● Choose one preferred title per century for Codex headers, and treat the alternate
-phrases as:
-○ Section subtitles, or
-○ Internal commentary clarifying the flavor of that age (e.g. Continuum Age vs Age
-of the Continuum).
-3. Garden Independence at 1008 DE
-● Strings:
-○ “1008 DE — Garden recognized independent”
-○ “1008 DE — Garden recognized independent but reports through Word.”
-Conflict / ambiguity:
-● First version implies full independence.
-● Second explicitly states de jure independence but ongoing reporting to the Word.
-Suggested reconciliation:
-● Canonize the more detailed second form as the actual state of affairs:
-○ The Garden gains operational and structural independence in 1008 DE, but
-remains doctrinally tethered to the Word of the King.
-4. Null Incident & Directive 0 (1043 DE)
-● Strings:
-○ “1043 DE — Null Incident”
-○ “1043 DE — Null Incident; partial Directive 0.”
-Conflict / ambiguity:
-● First looks like a bare label.
-● Second clarifies that this is the first partial invocation of Directive 0.
-Suggested reconciliation:
-● Keep the richer second phrasing in the Codex and note:
-○ This is the first time Directive 0 is tested in the field, but not fully enacted.
-5. Glass War Duration (1104 DE)
-● Strings:
-○ “1104 DE — Glass War”
-○ “1104 DE — Glass War (32 minutes).”
-Conflict / ambiguity:
-● One description is neutral.
-● Another adds the striking detail that the entire war lasts 32 minutes.
-Suggested reconciliation:
-● Codify the event as:
-○ “1104 DE — The Glass War (a 32‑minute conflict fought primarily across the
-Glassline Network).”
-● Treat the simpler form as an earlier draft label.
-If you’d like, the next step could be to:
-● Convert this event list into a Codex “Chronicle of the Veil” section, or
-● Build a data‑driven timeline (JSON/CSV) usable by your game engine to keep all future
-content anchored to the same events and eras.
 
 ---
 
@@ -1677,6 +1593,7 @@ Alms that rot into debt; charity yoked to dominion.TARUM-GEL, He-That-Buries-Nor
 Maps convinced to lie; borders walking at night.
 (Other names are sealed; those eight suffice for pattern. [R-Caution 2: Full catalog restricted to
 Shepherd review.])
+*(Ruling OG2: these are cult titles of the Eight, not a second pantheon. The key is in Book I §I.2.)*
 Their cults flowered, then fed on their planters. The seams between planes yawned; monsters
 from the cracks took caves as thrones and ruined the speech of brook and child.
 ---
@@ -1937,60 +1854,6 @@ For the Record:
 The Raven’s quills remain turned toward heaven’s grammar; the Word keeps its ears upon
 earth; the Steel and the Scarlet watch between.
 The song endures, written now in silence.
-──────────────────────────────
-I. The Order of the Queen’s Garden (A.V. 1300 → 1700)
-Origin
-The Queen’s Garden was first a bureau within the Word of the King, a network of
-quartermasters and engineers charged with keeping the Veil’s silent armies fed and clothed. Its title came from Queen Maris the Green-Handed, remembered for rebuilding famine
-provinces after the Fourth Border Crusade.
-Her phrase “Where blood has fallen, plant something that feeds” became the bureau’s charter
-and its name.
-As the centuries rolled, the bureau grew vast.
-By A.V. 1650 the Council of Silence granted it full autonomy—
-thus was born the Order of the Queen’s Garden, fifth sibling of the Veil.
-Where the Steel Roses cut and the Scarlet Inquisition burned, the Garden sustained.
-Sigil • Colors • Motto
-● Sigil: a silver crown cradled by six intertwining vines ending in thorns and blossoms.
-● Colors: forest green and platinum, with veins of white.
-● Motto: “From Soil, Strength.”
-[R-Analysis 42: The Garden’s imagery later informs civilian agrarian seals, a deliberate
-camouflage strategy.]
-The Six Bureaus of the Garden
-Bureau Function Chief Officer / Race
-Thorn Black finance, laundering, asset recovery. Taren Kesh (Human)
-Bloom Legal affairs & international law cover. Magister Alira Dorn (Elf)
-Root Logistics & armament research; joint projects
-with Raven harmonic engineers.
-Engineer-Marshal Korr
-Vaelen (Dwarf)
-Petal Psychological ops, morale management,
-propaganda.
-Dr. Saren Juno (Human)
-Vine Internal security & counter-intelligence. Commander Reth Talan
-(Human)
-Queen’s
-Hand
-Heavy support assets—air & mech warfare,
-extractions.
-Field Marshal Idra Corven
-(Half-Elf)[R-Analysis 43: The six bureaus symbolize growth’s virtues—protection, law, sustenance,
-persuasion, vigilance, and strength.]
-Doctrine and Purpose
-The Garden teaches that no veil endures without soil.
-It sustains the other Orders through resource, law, and morale.
-Its creed: “All bloom is labor unseen.”
-Publicly, it appears as a Crown ministry for agriculture, development, and disaster relief—
-its fleets, factories, and warehouses hiding entire arsenals of the unseen war.
-[Excerpt — BCA 5: 09]
-“Let not the gardener envy the sword; without root the blade will starve.”
-──────────────────────────────
-Modern Implications (A.V. 2325)
-In Felia Wynshade’s era the Queen’s Garden remains the Veil’s largest order by personnel.
-Its Root Bureau still collaborates with Raven engineers on harmonic-machine interfaces, and
-its Vine Bureau now manages digital counter-intelligence under the guise of Crown
-cybersecurity.
-Every Veil operative who eats, heals, or travels does so on Garden supply routes they will
-never see.
 The Chronological Codex of the Veil
 Orders
 Volume III — The Hidden Centuries (A.V. 600 → 2100)
@@ -2056,10 +1919,8 @@ Its Root Bureau still collaborates with Raven engineers on harmonic-machine inte
 its Vine Bureau now manages digital counter-intelligence under the guise of Crown
 cybersecurity.
 Every Veil operative who eats, heals, or travels does so on Garden supply routes they will
-never see.(continued → next chunk: The Raven and the Glass Tower)
-You said:
-next
-ChatGPT said:
+never see.
+──────────────────────────────
 II. The Raven and the Glass Tower (A.V. 1200 → 1800)
 When the quills of the Raven first scratched the margins of the world, they wrote to remember.
 By the dawn of the industrial age they wrote to defend.
@@ -2168,14 +2029,14 @@ Project Stillwater (“The First False Miracle”)
 Fearing the Caliphate’s new aircraft program, Hadrion IV authorized the Veil’s Queen’s Garden
 / Root Bureau to create a geo-alchemical weapon capable of diverting the Tarkesh River,
 which powered the northern foundries.
-The device—codenamed Project Stillwater—was designed around an unstable harmonic core
+The device, codenamed Project Stillwater and delivered under the operation name Emberwake, was designed around an unstable harmonic core
 requiring ritual arming in the Mos Dof Anelcia tongue.
 Veil scientists warned that only trained operatives could perform the sequence.
 The King refused to risk exposure of the Veil and handed the bomb to the RDEO.
 [Excerpt — Glass Tower Memo 3: 09]
 “…Tell them the river listens; they will not hear us until it screams.”
 ──────────────────────────────
-The Poisoned RiverIn A.V. 1979 the RDEO agent mis-aligned the resonance.
+The Poisoned RiverIn A.V. 1980 the RDEO agent mis-aligned the resonance.
 The bomb sang incorrectly.
 Instead of diverting the river, it poisoned it.
 The tainted water flowed through the Caliphate’s birthing grounds, killing over 10 000 unborn
@@ -2304,7 +2165,6 @@ Cover Staff:
 ● “Archivist” (Raven harmonic observer)
 ● Courier (Word of the King liaison)
 True Functions:
-● True Functions:
 ● – Monitor Rift expansion and harmonic drift.
 ● – Retrieve anomalous entities and relics.
 ● – Contain Rift-born contagions.
@@ -2349,7 +2209,7 @@ We have heard the music of angels distorted into engines.
 Let this record stand for those who listen between notes—
 for the song continues, and the silence remembers.
 ──────────────────────────────
-(End of Volume III — The Hidden Centuries / Archive Key RAV–A0–V3)TOP SECRET // VEIL EYES ONLY // RAV-COUNCIL ARCHIVE
+(End of Volume III — The Hidden Centuries / Archive Key RAV–A0–V3)
 
 ## IV.2 The Raven Archive Files — Volume IV, The Modern Veil [C]
 *TOP SECRET // VEIL EYES ONLY // RAV-COUNCIL ARCHIVE*
@@ -2441,7 +2301,6 @@ operational cover.
 ● Every government intelligence network unknowingly hosts at least one Veil liaison node.
 ● The term “Veil” remains folklore—an urban legend among analysts and conspiracy
 hobbyists.
-ChatGPT said:
 TOP SECRET // VEIL EYES ONLY // RAV-COUNCIL ARCHIVE
 FILE ID: RAV-A0-V4-002
 CLEARANCE: OMEGA-TRIPLE VEIL
@@ -2600,7 +2459,7 @@ Public believed the “Veil” a paranoid metaphor.
 Eradicate.”]
 —[ SECTION V: PSYCHOLOGICAL STATE OF THE VEIL ]—
 1. Post-Seraphim Trauma
-Three generations after the Choir Bomb, operatives still manifest inherited resonance instability.
+Three centuries after the Choir Bomb, operatives still manifest inherited resonance instability.
 Symptoms: auditory after-images, emotional flattening, recurring dreams of rivers or song.
 CHD (Cognitive Harmonic Discipline) reduces breakdown rates by 73 %, yet total detachment
 from empathy remains common.
@@ -2859,7 +2718,7 @@ The destabilizing force whose attacks threaten to break Confederacy–Crown rela
 **Species note [R — ruling TR2]:** Goblins are a widespread species, not a faction. The organized desert insurgency and the feral bands of the Northern Continuum are unrelated populations — which makes the insurgency a political phenomenon with grievances and leadership, not a racial destiny.
 
 ## V.4.1 Dray Cross [R — KC4; name provisional]
-Crown-interior junction town: rail and canal interchange serving the agricultural east. The economy is freight handling, warehousing, and cartage. Mixed human majority with an established **Tarkesh-diaspora quarter** dating to the post-1980 dispersals — one of several interior towns where Poisoned River refugees were resettled against the labour demand of the Crown's freight expansion. Unremarkable by design: no garrison, no frontier, no history anyone outside it has read. **The war does not come to Dray Cross; Dray Cross is where the war takes people from.** Home of Rodar Akai and Brukk Meshan.
+Crown-interior junction town: rail and canal interchange serving the agricultural east. The economy is freight handling, warehousing, and cartage. Mixed human majority with an established **Tarkesh-diaspora quarter**, most of it settled in the **second dispersal** of about A.V. 2275 (V.6), when Dray Cross was one of several interior towns where Tarkesh families moved off the northern border were resettled against the labour demand of the Crown's freight expansion. Unremarkable by design: no garrison, no frontier, no history anyone outside it has read. **The war does not come to Dray Cross; Dray Cross is where the war takes people from.** Home of Rodar Akai and Brukk Meshan.
 
 *Name provisional pending ratification. "Dray" (a freight cart) keeps the town legible and stays outside the musical-metaphor domain per standing discipline. The alternate proposed, Vellin Cross, would be the ninth V-surname-or-place in canon and is not recommended on those grounds.*
 
@@ -2868,6 +2727,8 @@ The Crown's citizen-military: the unglamorous, indispensable layer beneath the p
 
 ## V.6 The Caliphate of Iron Roots (destroyed) [C]
 The orc nation unified by Grathul Mokh'tar in Tarkesh Vale from A.V. 1901: hydroelectric power, aircraft prototyping, its own currency, a non-aligned economic pact. Destroyed not by defeat but by **Seraphim Zero** — the bomb that sang — which unwrote its capital and ended the War of the Poisoned River (A.V. 1950–1983). Its former heartland is now the Glass Wound.
+
+**The two dispersals [R — ruling KC6].** The Tarkesh came south twice. The **first dispersal** followed the war: survivors of A.V. 1980–1983 scattered to the Sultanate, the Confederacy and the Crown's border provinces, and carried the Foundries' pattern books with them. Many went no further than the edge of the Wound. For close to three centuries their descendants worked the salvage country around Erevale, within sight of a homeland nobody could enter. The **second dispersal** came about A.V. 2275, when a young undersecretary named Aurel Strand drew the Northwall line (XI.3) and the families above it were given weeks to be south of it. Those who made it were resettled where the Crown needed hands: freight yards, quarries and docks. Most of the Tarkesh now living in the Crown's interior are two or three generations from that move, and when they say *the old country* they usually mean the border their grandparents were taken off and not the nation that burned. Those who did not make it are among the people the Edicts stranded.
 
 ## V.7 The Mountain Sultanate & Eastern Confederacy [C]
 Sovereign rivals of the Crown. The Sultanate expressed support and the beastfolk Confederacy sent advisors during the Poisoned River war; the desert elves supplied medical and industrial support to the warfront. All three remain outside the Crown's harmonic standardization regime.
@@ -3007,11 +2868,11 @@ Elf, 214 — middle-aged, by the reckoning of a people who endure. Forty-one yea
 **The closed case [KC5].** In A.V. 2319 he closed an Eclipsera file as an ordinary crime — an underpass, a row of cups, three deaths he attributed to exposure and a bad winter. It was a Hushfolk working. He filed it, he was wrong, and he still does not know.
 
 ## Brukk Meshan [C — KC4]
-Orc; heavy gunner of Kestrel Squad, carrying a Foundry TF-L67 Ox. Tarkesh diaspora, third-generation Crown citizen, and **a Dray Cross native**: his grandparents came south in the refugee dispersals after the Day of Screaming Water (A.V. 1980), the family settled where the work was, and in Dray Cross the work is freight. The Meshans have loaded Crown rail cars for fifty years.
+Orc; heavy gunner of Kestrel Squad, carrying a Foundry TF-L67 Ox. Tarkesh diaspora, third-generation Crown citizen, and **a Dray Cross native**: his grandparents came south in the second dispersal, about A.V. 2275, when the Northwall line closed the border country their people had held since the war (V.6). The family settled where the work was, and in Dray Cross the work is freight. The Meshans have loaded Crown rail cars for fifty years.
 
 **The Rodar connection [KC4]:** they grew up in the same town and not the same street. Rodar knew him the way interior-town humans know the orc families — by sight, by reputation, by which yard shifts they worked — and they were never friends at home. The levy makes them squadmates, and the campaign turns *kid from my town* into *my gunner* into *my brother*. The shared hometown is **starting friction, not starting friendship**: Rodar's boot-mouth carries secondhand interior-town condescension he does not know he is holding, and the bond is built in play rather than imported.
 
-**Act IV:** the Wound-steel cuts him twice. A family that fled the poisoned river, loaded Crown freight for three generations, and now finds the old country's steel killing his squad — and the player understands it without exposition, because they have stood in Dray Cross and because Rodar can watch it happen to someone he has known his whole life.
+**Act IV:** the Wound-steel cuts him twice. A family that stayed beside its dead country for three centuries, was moved off by a line on a Crown map, loaded Crown freight for three generations, and now finds the old country's steel killing his squad — and the player understands it without exposition, because they have stood in Dray Cross and because Rodar can watch it happen to someone he has known his whole life.
 
 ## Ilyas Tehrun [R — LN2]
 Desert elf; the Sareth family's enforcer for thirty years, who looks early thirties because elves age slowly. Before the family he was an Elven Ranger of **Noon Company**, the only cohort ever gilded (VII.0.1): gold lines run from his wrists to his collar, and where he once pushed too hard a line has burned out and left a dull scar. He walked out of the Rangers in A.V. 2290, the year the Confederacy passed its statute against selling its edge. He was a piece of that edge, and he sold it to the Sareths. Thirty years before the Long Night he drank from their cup, and he has opened every door they pointed at since. He carries an **arc-blade** of nine blued plates that unroll from the hilt and lock rigid on a thread of V-cell current, and a dagger at the hip; on the Long Night he wore a coat lined with Ranger mithril-weave and rode with a Veskar VS-8 "Scour" (VII.4.3) in the saddle scabbard.
@@ -3182,7 +3043,7 @@ The Crown's military presence in the Confederacy operates under the **Sandline A
 
 ![Rodar Akai — in-game sprite, south facing](rodar_sprite.png)
 
-Human, twenty, conscripted out of a nothing-special river town in the Crown's grain belt. Not a volunteer, not a rebel — the kind of man who does the thing in front of him well because someone has to. His arc is the inversion of Felia's: she was built as a weapon and discovers she is a person; Rodar is an ordinary person the war keeps trying to build into a weapon, and the campaign's question is what he keeps. Battlefield-promoted to squad leader in Act II when Sergeant Voss is wounded in the Kestrels' first real contact — a promotion he never stops feeling was a clerical error, which is exactly why the squad follows him. Kit: hooded sand cloak over Crown olive, slung Pattern 71-C expeditionary issue (the supply sergeant will sell you a Veskar Khamsin if you ask no questions).
+Human, twenty, a warehouse hand from the freight yards of Dray Cross, conscripted through the Crown Territorial Levy and glad of it: he wanted the letter (KC4). He arrives loud about the good war and decent in everything he actually does, the kind of man who does the thing in front of him well because someone has to. His arc is the inversion of Felia's: she was built as a weapon and discovers she is a person; Rodar is an ordinary person the war keeps trying to build into a weapon, and the campaign's question is what he keeps. Battlefield-promoted to squad leader in Act II when Sergeant Voss is wounded in the Kestrels' first real contact — a promotion he never stops feeling was a clerical error, which is exactly why the squad follows him. Kit: hooded sand cloak over Crown olive, slung Pattern 71-C expeditionary issue (the supply sergeant will sell you a Veskar Khamsin if you ask no questions).
 
 ### VIII.3.3 Kestrel Squad — Third Expeditionary Ranger Company [R]
 
@@ -3556,7 +3417,7 @@ Below the King: the **Moot of Estates** — an elected commons chamber and a nob
 
 ## XI.3 First Minister Aurel Strand — the Worldly War's Face
 
-Seventy-four, in power or near it for four decades, and the author — as a young Home Office undersecretary — of the **Northwall Edicts**: the policy that, when the Rifted North destabilized, drew a line on the map and quarantined everything above it. Sold to the public as protective containment, the Edicts stranded tens of thousands of Crown citizens beyond aid, beyond the Glassline, beyond the census — because a full northern intervention was projected to cost more lives and treasure than it saved. What makes Strand the setting's definitive human antagonist is that the numbers make his case for him. The projections favoured quarantine; the heartland may stand because the North was cut loose; and he has never once pretended otherwise, hidden a document, or lost a night's sleep. He would sign it again this afternoon.
+Seventy-four, in power or near it for four decades, and the author — as a young Home Office undersecretary — of the **Northwall Edicts**: the policy that, when the Rifted North destabilized, drew a line on the map and quarantined everything above it. Sold to the public as protective containment, the Edicts stranded tens of thousands of Crown citizens beyond aid, beyond the Glassline, beyond the census — because a full northern intervention was projected to cost more lives and treasure than it saved. The line was drawn about A.V. 2275, when Strand was twenty-four. It also emptied the Tarkesh settlements of the border country, whose families had weeks to come south (the second dispersal, V.6). What makes Strand the setting's definitive human antagonist is that the numbers make his case for him. The projections favoured quarantine; the heartland may stand because the North was cut loose; and he has never once pretended otherwise, hidden a document, or lost a night's sleep. He would sign it again this afternoon.
 
 He also built the **Open Hand Compacts** — the development-loan diplomacy that turned neighboring states into satellites (the folk idiom: *shake the Open Hand and count your fingers*) — and his is the Crown signature on the Sandline Accord's eminent-domain orders, which makes him, at several removes, the man who capped Vrikka Half-Well's well. No god touches Aurel Strand. That is the point of him. Erevale sits *above* his line: every person in that frontier city lives in the world his pen created, and the Northreach Bloc's platform — repeal, rescue, and a truth commission — dies each session against arguments that are genuinely hard to answer, delivered by a man who believes every word.
 
@@ -3626,6 +3487,7 @@ Currency: **chimes** (gold), **rings** (silver), **bits** (copper) — money nam
 | 1984 A.V. | Ascension Protocol enacted |
 | 2000+ A.V. | The Rifted North; rise of Erevale |
 | 2274–2277 A.V. | Noon Company: forty Ranger volunteers gilded; most dead of Mana Burn by 2277, the deaths filed with the Overdrive recalls and the pattern books sealed [R] |
+| ~2275 A.V. | The Northwall Edicts close the line; the second Tarkesh dispersal [R] |
 | 2290 A.V. | Ilyas Tehrun walks out of the Rangers, the year of the Confederacy's statute against selling its edge, and sells his to the Sareths [R] |
 | 2321 A.V. | The Long Night: the Sareths send Ilyas Tehrun up Hallowell Tower; Auden Hallowell beheaded; Ilyas shot off the roof into the Pit [R] |
 | 2325 A.V. | Crown glyph hesitates; Echo emerges; Sanctum Requiel awakens; the Echo Crowned |
@@ -3644,7 +3506,7 @@ The Five Great Orders and the Council of Silence, with Divisions and Garden Bure
 See Book VI. The Recovered Fragment (Ledger Entry 117.A of Thalen Mirecourt) is preserved in the source archive; its authenticity is, per Book VI, either the world's most reliable record or its most compromised.
 
 ## Appendix D — Glossary of Terms & Codenames [C/R]
-**Mos Dof Anelcia** — the language of creation; the first expression of the Source; ontologically active, musical as much as linguistic, constant across all worlds. · **Resonance** — the harmonic substrate of reality; simultaneously magic, information, metaphysics, identity, memory, and language. · **Dissonance** — corrupted or misaligned resonance; the metaphysical form of evil. · **The Lattice** — the architecture beneath reality that holds resonance in stable form. · **Inverse Resonance / Inverse Song** — sacred harmonics reversed; reality-breaking corruption (Dravane, Seraphim Zero, echo contamination). · **The First Verse / Great Verse** — the verse sung by Anharas at his vanishing; transcends normal magic. · **Crownmark / Crown glyph** — the harmonic sovereignty-sign above Ilreth; realigned to Echo in A.V. 2325. · **Echo Fragment** — recovered subharmonic recording of Old God speech; handling per Book I containment. · **A.V.** — the true calendar (Anno of the crowning). · **DE (Divine Era)** — the Crown's public calendar; deliberately compressed (Book III). · **Glassline** — the Crown's harmonic transit/data infrastructure of the modern era. · **MirrorNet** — Raven psychometric network; collapse survivable but transformative. · **Seraphim Zero** — the bomb that sang; possible Mhor-Vel invocation. · **The Glass Wound** — the unwritten region; former Caliphate capital. · **The Infinite North** — the zone beyond Erevale where law is unfixed. · **Scion Echo** — Kael Tharanis's operational codename. · **Emberwake** — the operation whose misalignment (RDEO) caused the Day of Screaming Water. · **RDEO** — Royal Directorate of External Operations; the Crown's *public* intelligence arm. · **Council of Silence** — the Veil's governing body. · **OMEGA-TRIPLE VEIL** — highest clearance tier. · **Bramble Kit** — VFM-23-8 standard field issue, Vine squads. · **-Vel** — Mos Dof Anelcia suffix, "of the Choir"; borne by the Eight. · **The Empty Choir** — the vacancy of the Song's stewardship after the casting-out; resolved by the First Verse as standing ordinance (Book I §I.4). · **Tone Witness** — one of the eight Shepherds attuned to a single dimension of the Song, each the living answer to one Old God. · **The Keepers** — the four Shepherds of the Intervals, the Rests, the Key, and the Measure. · **The Cycle** — the crowning cycle: renewal of the First Verse's executing authority at each King's anointment; Maurel's office. · **The Listening War** — the conflict of the Eight against the amended Verse; one and the same with the Whispers-era threat (ruling TR3); concluded by Saint Felia. · **Order of the Open Rose** — Felia's public knightly order, folk-named the Sunrise Knights. · **The Crown Territorial Levy** — the Crown's citizen-military; its soldiers, "Levies." · ***The Sunrise Knight*** — Tobbin Fenn's unfinished play; cultural artifact and Arc III key. · **The Northern Continuum** — the Glass Wound + Infinite North as one region of two signatures: null zones (Mhor-Vel) and folded zones (Threnn-Vel). · **Perch Coffee / Pip** — commercial coffee chain and its wren mascot; Serin Veyra's small comfort. · **The Concord** — the Eight in harmony, composing the Counter-Verse (ruling AR1). · **Harmonic Dominion** — obsolete Raven designation for the theorized coordinated return of the Eight; superseded by CONCORD once the Counter-Verse's nature was identified (CR1). · **The Long Listening** — the permanent post-Arc I condition: the Eight retain a thread of hearing through Echo's kept note. · **The Ascended** — the raised-from-infancy operative class created by Directive 17-Singularity; concentrated in Division 13 and sensitive Steel/Scarlet functions. · **The Ethics of Severance** — Cale Varin's foundational Veil code. · **The Echo Wound** — Anharas's incomplete singing; doctrine of Embodied Limitation (Book I §I.5). · **The Counter-Verse** — the Eight's competing standing ordinance; re-authorship, not annihilation. · **The Ninth Chair** — Veil threat designation for the Concord's mortal conductor: Kael Tharanis. · **The Undersong** — the executory stratum beneath the Lattice where the First Verse runs. · **The unwritten** — the voices devoured by Seraphim Zero, persisting in the null as un-sound; source of Echo's note. · **Threatform** — a creature violating the Verse's stewardship; peoples are never threatforms. · **The Three Wars** — Worldly (tactical espionage), Quiet (paranormal investigation), Burning (Incarnate slaying; Scarlet Inquisition). · **Instantiation Gradient** — Presence → Vessel → Incarnate; physicality proportional to local Verse thinness. · **The Symptom Rule** — an Incarnate in a strong-Verse region is evidence of local Verse thinning, not a mere encounter. · **The God-Touched** — mortals conducted by the Eight; cults, cells, and touched packs. · **The Scarlet Arsenal** — relic arms of the Burning War: Cantrix, Lament, the Quiet Nail, and the Thornblade (status: legend). · **The Armory Register** — the five arms houses of the modern era: Ilbright & Sarn (Crown standardization), Tarkesh Foundries (exiled durability), Veskar Precision (Confederacy battery-craft), Hallowell Arms (Eclipsera consumer polish), and the Maben Atelier (Ilreth voicing-craft). · **The Census** — the rumored Raven program hearing every registered I&S serial fired anywhere. · **Wound steel** — pre-1983 Tarkesh receiver stock; does not rust; serials rearrange. · **The Register of Voices** — the Maben Atelier's ledger of every weapon's tuned note and owner since A.V. 1794. · **The Sandline Accord** — the Crown–Confederacy alliance treaty the insurgency seeks to break. · **Accord Ranger Program** — Crown conscript expeditionary units seconded to the Confederacy's counterinsurgency. · **Kestrel Squad** — Rodar Akai's eight-soldier squad, Third Expeditionary Ranger Company. · **The Grounded Doctrine** — the design canon that every enemy is a person with a story and a family; no mindless bad guys. · **SANDLINE** — the retitled Confederacy-theater game (formerly *Sand & Sorcery: Modern Warfare*). · **The Charter of Wells** — the water-rights law behind the insurgency's grievance. · **Assembly of Wells / the Thirst** — the insurgency's political and radical wings (Ottla Brimm; Vrikka Half-Well). · **The Cupbearers' Oath** — the old elf–goblin well-sealing rite; namesake of the elven militant Cupbearers. · **The Old Wells Society** — elven elders quietly sustaining the Assembly. · **The Riverspoken** — Sael-touched desert cult of the dead watercourses; Linewalkers, the Spoken-For, the Cartographer. · **Old Promise** — the returned river; Sael-Vel Incarnate; SANDLINE's final enemy; status: PATIENT. · **The Sunrise Compact** — the vast Arc III charity built on a sincere misreading of Saint Felia (service without judgment); wrong by her lights, feeding millions — and costly by the same refusal. · **Wren Callis** — Ansel Varet's apprentice; believes in synthesis. · **Maera Sill / Corbin Ost** — Arc III protagonists. · **Field Errata (VFM-23-8)** — the Raven Doctrine Desk annotation marking the Vine manual's species doctrine superseded; corrected framing is irregular vs conventional opposition. · **Vethra Sollin** — Elven Ranger liaison-captain whose A.V. 2319 objection to that doctrine stands unwithdrawn. · **The Loose Drawer** — the Raven's unfiled cases: the Unnumbered Day, the Address, the Ninth Verse, the Bee Letters, the Sulk, the Dusk Tune, and the Third Sketch; tag [?], permanently unexplained by ruling MY1. · **The Wellspring** — the mother-well of the Charter; site of the final reading. · **Osric III (House Danterre)** — the sitting King of the Whispers era. · **Aurel Strand** — First Minister; author of the Northwall Edicts and the Open Hand Compacts. · **The Northwall Edicts** — the quarantine policy that stranded the Rifted North; the Northreach Bloc seeks its repeal. · **The Open Hand Compacts** — the Crown's development-loan satellite diplomacy ('shake the Open Hand and count your fingers'). · **The Moot of Estates** — the Crown legislature. · **Church of the Radiant Hymn** — the public faith; choirhouses, cantors, congregational song that works small wonders. · **Keeping-tune** — every citizen's private hummed melody; folk tone-signature, practiced as love. · **The Quiet Chorus** — the commons' afterlife doctrine. · **Last Hymn Eve** — the solemn night of one verse and silence until dawn. · **Rondel** — the Crown's walled-court ballgame obsession. · **Inspector Emrys Ashcombe** — conscripted Eclipsera police inspector; Kestrel Squad's Field Intelligence Officer and human-intelligence layer. · **Dray Cross** — Crown-interior freight junction; hometown of Rodar Akai and Brukk Meshan; site of the campaign's opening shift (name provisional). · **Raven Listener** — Raven operative trained to measure attenuation by ear and, at the height of the discipline, to end a working with one correct tone. · **Attenuation** — percentage of sound loss at street level; the Quiet War's standard Hushfolk measurement. · **The Gutter Choirs** — the eight street congregations of Eclipsera, cults nested in social blindness: the Gutter Gospel, the Long Measure, the Held, the Sure Thing, the Hushfolk, the Old Friends, the Kindling, and the Mendery. · **Noon Company** — the only Elven Ranger cohort ever gilded (A.V. 2274); most dead of Mana Burn by 2277; its survivors, the lamps. · **The gilt** — a V-cell lattice inked along the nerves in drawn gold wire; Confederacy battery-tech in the body. · **Null-rim round** — a single round quenched at a null rim; puts out a lattice, and the null stays. · **The Sareth family** — desert-elf syndicate of the Cistern Quarter; members swear on the family's cup. · **The Pit** — Eclipsera's old stone quarry, a slum below the Tower District; its money is the Pump King's water paper. · **Short Hand** — the one-handed knife style of the Tarkesh veterans of the Poisoned River. · **The Order drill** — the forty-hour baton course of Eclipsera's licensed guards. · **The Long Night** — the night of A.V. 2321 on which Auden Hallowell died; the prologue of the Ilyas game layer.
+**Mos Dof Anelcia** — the language of creation; the first expression of the Source; ontologically active, musical as much as linguistic, constant across all worlds. · **Resonance** — the harmonic substrate of reality; simultaneously magic, information, metaphysics, identity, memory, and language. · **Dissonance** — corrupted or misaligned resonance; the metaphysical form of evil. · **The Lattice** — the architecture beneath reality that holds resonance in stable form. · **Inverse Resonance / Inverse Song** — sacred harmonics reversed; reality-breaking corruption (Dravane, Seraphim Zero, echo contamination). · **The First Verse / Great Verse** — the verse sung by Anharas at his vanishing; transcends normal magic. · **Crownmark / Crown glyph** — the harmonic sovereignty-sign above Ilreth; realigned to Echo in A.V. 2325. · **Echo Fragment** — recovered subharmonic recording of Old God speech; handling per Book I containment. · **A.V.** — the true calendar (Anno of the crowning). · **DE (Divine Era)** — the Crown's public calendar; deliberately compressed (Book III). · **Glassline** — the Crown's harmonic transit/data infrastructure of the modern era. · **MirrorNet** — Raven psychometric network; collapse survivable but transformative. · **Seraphim Zero** — the bomb that sang; possible Mhor-Vel invocation. · **The Glass Wound** — the unwritten region; former Caliphate capital. · **The Infinite North** — the zone beyond Erevale where law is unfixed. · **Scion Echo** — Kael Tharanis's operational codename. · **Emberwake** — the operation whose misalignment (RDEO) caused the Day of Screaming Water; its device was built as **Project Stillwater**. · **RDEO** — Royal Directorate of External Operations; the Crown's *public* intelligence arm. · **Council of Silence** — the Veil's governing body. · **OMEGA-TRIPLE VEIL** — highest clearance tier. · **Bramble Kit** — VFM-23-8 standard field issue, Vine squads. · **-Vel** — Mos Dof Anelcia suffix, "of the Choir"; borne by the Eight. · **The Empty Choir** — the vacancy of the Song's stewardship after the casting-out; resolved by the First Verse as standing ordinance (Book I §I.4). · **Tone Witness** — one of the eight Shepherds attuned to a single dimension of the Song, each the living answer to one Old God. · **The Keepers** — the four Shepherds of the Intervals, the Rests, the Key, and the Measure. · **The Cycle** — the crowning cycle: renewal of the First Verse's executing authority at each King's anointment; Maurel's office. · **The Listening War** — the conflict of the Eight against the amended Verse; one and the same with the Whispers-era threat (ruling TR3); concluded by Saint Felia. · **Order of the Open Rose** — Felia's public knightly order, folk-named the Sunrise Knights. · **The Crown Territorial Levy** — the Crown's citizen-military; its soldiers, "Levies." · ***The Sunrise Knight*** — Tobbin Fenn's unfinished play; cultural artifact and Arc III key. · **The Northern Continuum** — the Glass Wound + Infinite North as one region of two signatures: null zones (Mhor-Vel) and folded zones (Threnn-Vel). · **Perch Coffee / Pip** — commercial coffee chain and its wren mascot; Serin Veyra's small comfort. · **The Concord** — the Eight in harmony, composing the Counter-Verse (ruling AR1). · **Harmonic Dominion** — obsolete Raven designation for the theorized coordinated return of the Eight; superseded by CONCORD once the Counter-Verse's nature was identified (CR1). · **The Long Listening** — the permanent post-Arc I condition: the Eight retain a thread of hearing through Echo's kept note. · **The Ascended** — the raised-from-infancy operative class created by Directive 17-Singularity; concentrated in Division 13 and sensitive Steel/Scarlet functions. · **The Ethics of Severance** — Cale Varin's foundational Veil code. · **The Echo Wound** — Anharas's incomplete singing; doctrine of Embodied Limitation (Book I §I.5). · **The Counter-Verse** — the Eight's competing standing ordinance; re-authorship, not annihilation. · **The Ninth Chair** — Veil threat designation for the Concord's mortal conductor: Kael Tharanis. · **The Undersong** — the executory stratum beneath the Lattice where the First Verse runs. · **The unwritten** — the voices devoured by Seraphim Zero, persisting in the null as un-sound; source of Echo's note. · **Threatform** — a creature violating the Verse's stewardship; peoples are never threatforms. · **The Three Wars** — Worldly (tactical espionage), Quiet (paranormal investigation), Burning (Incarnate slaying; Scarlet Inquisition). · **Instantiation Gradient** — Presence → Vessel → Incarnate; physicality proportional to local Verse thinness. · **The Symptom Rule** — an Incarnate in a strong-Verse region is evidence of local Verse thinning, not a mere encounter. · **The God-Touched** — mortals conducted by the Eight; cults, cells, and touched packs. · **The Scarlet Arsenal** — relic arms of the Burning War: Cantrix, Lament, the Quiet Nail, and the Thornblade (status: legend). · **The Armory Register** — the five arms houses of the modern era: Ilbright & Sarn (Crown standardization), Tarkesh Foundries (exiled durability), Veskar Precision (Confederacy battery-craft), Hallowell Arms (Eclipsera consumer polish), and the Maben Atelier (Ilreth voicing-craft). · **The Census** — the rumored Raven program hearing every registered I&S serial fired anywhere. · **Wound steel** — pre-1983 Tarkesh receiver stock; does not rust; serials rearrange. · **The Register of Voices** — the Maben Atelier's ledger of every weapon's tuned note and owner since A.V. 1794. · **The Sandline Accord** — the Crown–Confederacy alliance treaty the insurgency seeks to break. · **Accord Ranger Program** — Crown conscript expeditionary units seconded to the Confederacy's counterinsurgency. · **Kestrel Squad** — Rodar Akai's eight-soldier squad, Third Expeditionary Ranger Company. · **The Grounded Doctrine** — the design canon that every enemy is a person with a story and a family; no mindless bad guys. · **SANDLINE** — the retitled Confederacy-theater game (formerly *Sand & Sorcery: Modern Warfare*). · **The Charter of Wells** — the water-rights law behind the insurgency's grievance. · **Assembly of Wells / the Thirst** — the insurgency's political and radical wings (Ottla Brimm; Vrikka Half-Well). · **The Cupbearers' Oath** — the old elf–goblin well-sealing rite; namesake of the elven militant Cupbearers. · **The Old Wells Society** — elven elders quietly sustaining the Assembly. · **The Riverspoken** — Sael-touched desert cult of the dead watercourses; Linewalkers, the Spoken-For, the Cartographer. · **Old Promise** — the returned river; Sael-Vel Incarnate; SANDLINE's final enemy; status: PATIENT. · **The Sunrise Compact** — the vast Arc III charity built on a sincere misreading of Saint Felia (service without judgment); wrong by her lights, feeding millions — and costly by the same refusal. · **Wren Callis** — Ansel Varet's apprentice; believes in synthesis. · **Maera Sill / Corbin Ost** — Arc III protagonists. · **Field Errata (VFM-23-8)** — the Raven Doctrine Desk annotation marking the Vine manual's species doctrine superseded; corrected framing is irregular vs conventional opposition. · **Vethra Sollin** — Elven Ranger liaison-captain whose A.V. 2319 objection to that doctrine stands unwithdrawn. · **The Loose Drawer** — the Raven's unfiled cases: the Unnumbered Day, the Address, the Ninth Verse, the Bee Letters, the Sulk, the Dusk Tune, and the Third Sketch; tag [?], permanently unexplained by ruling MY1. · **The Wellspring** — the mother-well of the Charter; site of the final reading. · **Osric III (House Danterre)** — the sitting King of the Whispers era. · **Aurel Strand** — First Minister; author of the Northwall Edicts and the Open Hand Compacts. · **The Northwall Edicts** — the quarantine policy that stranded the Rifted North; the Northreach Bloc seeks its repeal. · **The Open Hand Compacts** — the Crown's development-loan satellite diplomacy ('shake the Open Hand and count your fingers'). · **The Moot of Estates** — the Crown legislature. · **Church of the Radiant Hymn** — the public faith; choirhouses, cantors, congregational song that works small wonders. · **Keeping-tune** — every citizen's private hummed melody; folk tone-signature, practiced as love. · **The Quiet Chorus** — the commons' afterlife doctrine. · **Last Hymn Eve** — the solemn night of one verse and silence until dawn. · **Rondel** — the Crown's walled-court ballgame obsession. · **Inspector Emrys Ashcombe** — conscripted Eclipsera police inspector; Kestrel Squad's Field Intelligence Officer and human-intelligence layer. · **Dray Cross** — Crown-interior freight junction; hometown of Rodar Akai and Brukk Meshan; site of the campaign's opening shift (name provisional). · **Raven Listener** — Raven operative trained to measure attenuation by ear and, at the height of the discipline, to end a working with one correct tone. · **Attenuation** — percentage of sound loss at street level; the Quiet War's standard Hushfolk measurement. · **The Gutter Choirs** — the eight street congregations of Eclipsera, cults nested in social blindness: the Gutter Gospel, the Long Measure, the Held, the Sure Thing, the Hushfolk, the Old Friends, the Kindling, and the Mendery. · **Noon Company** — the only Elven Ranger cohort ever gilded (A.V. 2274); most dead of Mana Burn by 2277; its survivors, the lamps. · **The gilt** — a V-cell lattice inked along the nerves in drawn gold wire; Confederacy battery-tech in the body. · **Null-rim round** — a single round quenched at a null rim; puts out a lattice, and the null stays. · **The Sareth family** — desert-elf syndicate of the Cistern Quarter; members swear on the family's cup. · **The Pit** — Eclipsera's old stone quarry, a slum below the Tower District; its money is the Pump King's water paper. · **Short Hand** — the one-handed knife style of the Tarkesh veterans of the Poisoned River. · **The Order drill** — the forty-hour baton course of Eclipsera's licensed guards. · **The Long Night** — the night of A.V. 2321 on which Auden Hallowell died; the prologue of the Ilyas game layer.
 
 ## Appendix E — Sigils & Forbidden Names [C/R]
 The Eight Cast-Out Old Gods, their sigils, domains, triads, ritual hazards, and Raven/Scarlet containment protocols are codified in Book I §I.2. Echo Residue case files are tracked on the Ops Watchboard (Book II appendix). Standing doctrine: sigils are reproduced in this bible descriptively, never drawn to proportion; a sigil drawn true is a door.
@@ -3808,6 +3670,14 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 
 **LN17 — The Lycetta affair, dated and named.** Rulings of the author on what LN13 to LN16 left open. The taking of Lycetta, the failed rescue and the shame ritual all came before the Long Night of A.V. 2321. Lycetta is a Sareth: it was the Sareth family that abandoned her, gave out the false story of her death and had her stripped of her name and cast out to the Pit. Steeliea Razorgrove found her in the strike and knows that her skin was turned green, and does not know that she is alive in the Pit. Tuiolet Hallowell is the granddaughter of Auden Hallowell. The incident that shamed the Razorgroves and the maker of Steeliea's silver ear are yet to be determined. Book VI.
 
+**ED1 — Import leftovers removed.** Text left over from drafting is removed from Books III and IV. In Book IV: three chat-transcript markers and the prompt between them, a run-on archive heading, a doubled list heading, and the first of two identical Queen's Garden sections, which had been pasted into the end of Volume II; the copy in Volume III, where its dates belong, stays. In Book III: the closing section on conflicts and duplications, which was a drafting assistant's working notes about source files and not part of the public history, with two mentions of those files elsewhere in the Book. Every reading those notes recommended already stands in the numbered entries. The one thing they held that the entries do not, an undated line placing the Veil's founding 1,276 years ago, is dropped, so the present DE year remains unfixed. A stray second title line under the master's heading is also gone. No canon changes.
+
+**OG2 — The two sets of eight.** The eight Old Gods named in the Chronological Codex and the eight -Vel gods of Book I are ruled the same Eight. The Codex names are cult titles, recorded from the hosts and temples that carried them; the -Vel names are Choir names held at OMEGA. The key: Asha-Thir is Orra-Vel, Ith-Serak is Threnn-Vel, Meireth is Shai-Vel, Tarum-Gel is Sael-Vel, Ul-Mawr is Mhor-Vel, Vaedros is Rhen-Vel, Kethriel is Ghaur-Vel, and Naruq is Vess-Vel. Cult sigils and true sigils are different marks and both stand. The banishments the Codex credits to the anointed King were of hosts and cults; the Casting-Out remains the Architect's act. The Eight's names before the rebellion are still unknown, since a cult title is not one. Confirmed by the author.
+
+**CN1 — Five contradictions closed.** (1) Echo: Volume VI said she had not spoken since the crowning, while RAV-A0-V6-007 and Scene 1 record her talking after it. She was kept in Ilreth for a season after the crowning and spoke there; her silence begins with her return to Erevale. (2) Vornis: Volume II made him Grandmaster of the Steel Roses. CR1 stands: he convened the Tribunal and died, and Cale Varin became first Grandmaster in A.V. 579. (3) The river: the Chronological Codex dated the Day of Screaming Water to A.V. 1979; the Master Timeline's A.V. 1980 governs. Project Stillwater is the name the device was built under and Emberwake the name of the operation that delivered it. (4) Rodar: Book VIII.3.2 still described the man KC1 drafted, a non-volunteer from a river town. It now follows KC4: Dray Cross, the freight yards, and a boot who wanted the letter. (5) Yareen: Scene 1 gave her age as eleven hundred years, an error EN1 corrected elsewhere in the scene and missed here. She stood with Anharas at his crowning, so it reads twenty-three hundred.
+
+**KC6 — The second dispersal.** The War of the Poisoned River ended 342 years before the modern era, but the archive's living Tarkesh families were written as if their grandparents had fled it. The author ratifies a **second dispersal**. After the war many survivors settled at the edge of the Wound and their descendants worked the salvage country around Erevale for close to three centuries. About A.V. 2275 the Northwall Edicts, drafted by Aurel Strand at twenty-four, closed the line, and the families above it were given weeks to come south. The Crown resettled them where it needed labour, Dray Cross among those towns. Brukk Meshan's grandparents came in that move, so the Meshans' fifty years on the rail cars and his third-generation citizenship stand as written, and KC4's dating of the Dray Cross quarter to the post-1980 dispersals is amended. The first dispersal of A.V. 1980 to 1983 stands for the Sultanate and Confederacy communities and for the Foundries. Strand is now the man who moved the Meshans as well as the man who capped Vrikka Half-Well's well. The Raven's psychological file on post-Seraphim trauma reads three centuries, not three generations, and the older dock hand of Last Shift, if he is ruled a veteran, served on the Northwall cordon.
+
 ---
 
-# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Poisoned-River Levy veteran with a possible link to Voss's family, or texture — unruled. Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4).
+# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4).
