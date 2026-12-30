@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 85
+    "latest_ruling_sequence": 86
   },
   "cosmology": {
     "tiers": [
@@ -1286,7 +1286,8 @@
       },
       "calling_card": "Mischief and mayhem with a social slant (LN21)",
       "nature": "A self-serving criminal, not above kidnapping and murder to further their own aims, whatever the cause (LN21)",
-      "knows": "Got the virus from someone else and did not know it was permanent; shocked that it was, and that Lycetta was then thrown away (LN21)"
+      "knows": "Got the virus from someone else and did not know it was permanent; shocked that it was, and that Lycetta was then thrown away (LN21)",
+      "warned": "Warned that Steeliea's team was coming; pulled five of the Razor Owls out and left the rest to die (LN23)"
     },
     {
       "id": "tuiolet-hallowell",
@@ -1299,14 +1300,14 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Granddaughter of Auden Hallowell; suspected, not proven, of being behind Gobe.Lynn's warning, for a purpose not yet known",
+      "role": "Granddaughter of Auden Hallowell; behind the warning of Steeliea's raid that reached Gobe.Lynn, for a purpose not yet known; suspected of it by Steeliea and not proven",
       "affiliation": {
         "ref": "elven-council"
       },
       "grandfather": {
         "ref": "auden-hallowell"
       },
-      "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all (LN20)"
+      "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all, because the five Razor Owls among them knew of the warning (LN20, LN23)"
     },
     {
       "id": "dozo",
@@ -1966,7 +1967,7 @@
         "unfiled": false
       },
       "allegiance": "none (a street gang that takes paid work)",
-      "notes": "Dockside street gang of Eclipsera; took Lycetta for Gobe.Lynn; those absent from Steeliea Razorgrove's raid lived, and five of them, dressed as field hands, died in the field on the Long Night, paid by Tuiolet Hallowell; later moved stolen medical crates through Dock Tunnel B-12"
+      "notes": "Dockside street gang of Eclipsera; took Lycetta for Gobe.Lynn, who was warned of Steeliea Razorgrove's raid, pulled five of them out and left the rest to die; those five, dressed as field hands, died in the field on the Long Night, paid by Tuiolet Hallowell because of what they knew; the gang later moved stolen medical crates through Dock Tunnel B-12"
     }
   ],
   "systems": {
@@ -5714,6 +5715,20 @@
         "auden-hallowell",
         "steeliea-razorgrove",
         "long-night-inspector"
+      ]
+    },
+    {
+      "id": "LN23",
+      "sequence": 86,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. Gobe.Lynn was warned that Steeliea Razorgrove's team was coming for Lycetta, pulled five of the Razor Owls out and left the rest to die. That is why the five in the field were not there for the raid (LN20). Tuiolet Hallowell wanted those five killed because of what they knew: that there had been a warning, and who it could be traced to. It follows that the warning was Tuiolet's, which settles that much of LN16. Steeliea still has it only as a suspicion, and says no more at the ball than that someone knew she was coming. Why Tuiolet sent it is unruled; LN22 proposes a reason. Books VI, VIII.4.6 and VIII.4.7.",
+      "affected_entities": [
+        "gobe-lynn",
+        "razor-owls",
+        "tuiolet-hallowell",
+        "steeliea-razorgrove",
+        "lycetta"
       ]
     }
   ],
