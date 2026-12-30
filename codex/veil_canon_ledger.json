@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 120
+    "latest_ruling_sequence": 121
   },
   "cosmology": {
     "tiers": [
@@ -1106,7 +1106,9 @@
       },
       "species": "elf",
       "role": "Head of Hallowell Tower's lobby security, over three human guards",
-      "kit": "Clearance, a silver-hilted longsword"
+      "kit": "Clearance, a silver-hilted longsword",
+      "past": "She and Ilyas Tehrun were lovers once; the prologue only hints at it (LN58)",
+      "fate": "Retreats from the lobby alive on the Long Night; Tuiolet believes that Ilyas killed her; returns later, with romantic friction between her, Ilyas and Steeliea (LN58)"
     },
     {
       "id": "ixet",
@@ -6203,6 +6205,19 @@
       "decision": "The author approves Corisande Sorrel's introduction. At Tuiolet Hallowell's masked ball she comes through the grand door at the top of the staircase, announced only as the Peacemaker, and the whole room kneels as she comes down. It is the cinematic introduction that she needed. Book VI.",
       "affected_entities": [
         "corisande-sorrel",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN58",
+      "sequence": 121,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. There are hints that Ilyas Tehrun and Sable had a romantic relationship in the past. She is not killed in the lobby of Hallowell Tower: she somehow retreats, and later there is romantic friction between him, Steeliea Razorgrove and her. When Tuiolet Hallowell speaks of Sable in the hallway she does not know that Sable was spared, and everything else that she knows of Ilyas makes her think that he killed her, so her line stands as it is. How Sable goes, the brass key and how she returns are proposed. Book VI.",
+      "affected_entities": [
+        "sable",
+        "ilyas-tehrun",
+        "steeliea-razorgrove",
         "tuiolet-hallowell"
       ]
     }

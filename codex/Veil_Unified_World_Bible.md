@@ -2922,6 +2922,22 @@ Never named. He appeared among the Sareths on the Long Night and at no other tim
 ## Qadir Mell [R — LN8, LN32, LN34]
 Desert elf, and born there, as Ilyas was; Ilyas's oldest friend. They were the only two people in the Sprawl who could talk to each other of home. The two drank from the Sareth cup in the same year, and for decades Qadir kept the family's stop on the Sareth line beneath the Lantern Bistro, on Lamplight Street, until Hallowell bought him: *thirty years, and the family never once filled mine. Hallowell did.* On the Long Night he waited alone on the steps of his own front door, with a table set inside in case Ilyas had come to eat. Ilyas had thought ahead too, and had brought the flower (V.3.5). When Qadir was dead he laid it in his mouth and wished him freedom in the afterlife (LN34). He fought with *Last Orders*, a coral-inlaid greataxe, and fell in the street. His floor and his kitchen fought on without him: Brask, his second, with *Reservation*, a winged spear with a lavender ribbon; Iyla, his knife, with *Corkscrew*, a wavy dagger; and behind the swing door the head chef Orrin with *Butcher's Bill*, the sous-chef Hesk with *Cold Cut*, and his quickest knife, Odile, with the knife she named *Eighty-Six*.
 
+## Sable [R — LN8, LN58]
+Elf; she heads the lobby's security at Hallowell Tower, in a long silver coat and platinum hair, with *Clearance*, a silver-hilted longsword. She and Ilyas Tehrun were lovers once. The prologue only hints at it, and nobody says so (LN54).
+
+**The lobby [LN58].** On the Long Night he fights her and does not kill her. She retreats, and lives. Tuiolet Hallowell does not know it. From everything she knows of Ilyas she takes it that he killed her, and says so to his face in the hallway: *Sable. And all those men, across my grandfather's marble.* He does not correct her.
+
+**Afterward [LN58].** She comes back into the story, and there is romantic friction between Ilyas, Steeliea Razorgrove and her.
+
+*Proposed:*
+
+- **The hints.** She knows the coat. *I always liked that coat*, she says. *You should have told them*, he says. In the fight she knows how he moves. *You still drop that shoulder.* *You still tell me.*
+- **How she goes.** Each has a blade at the other's throat, and neither finishes it. *I can't let you through that door.* *I know.* *Then I had better not be here.* She walks into the lift.
+- **The brass key.** Something drops on the marble as the doors close. He needs a key for Hallowell's door, and looks at it. *Not that one.* It is the key to his apartment, and he leaves it where it is.
+- **The door it opens.** Barnaby Huckle finds a key that fits nothing in the tower, and looks for the door that it does fit. There are two cups on the table, and one is still warm. It is how he gets the killer's name, and how he meets her. She thinks that Ilyas is dead until Barnaby says that there was no body.
+- **What the friction is about.** Each of them knows half of him. Sable knows the enforcer of thirty years, and Steeliea met a man who could not waltz. The question is which of them he means to be.
+- **The heist.** It is in the building that she guarded (VIII.4.9).
+
 ## Tamm Broadhand, Nim Dry-Cup and Dob [R — LN7]
 The people of the **Sump**, a bar of boards and tin on the Floor of the Pit (V.3.3). **Tamm Broadhand** keeps it: an orc of the Tarkesh diaspora whose grandparents came south about A.V. 2275, in the second dispersal, when the Northwall line closed the border country. Her grandfather came down one-handed and kept a fish stall in the Pit for forty years, and nobody robbed him twice. He fought in **Short Hand** (VII.5), which Tarkesh families had handed down since the war, and she learned it from him on the stall's back step. She fights with her left hand in her apron pocket. When an elf came down in the hay on her roof with his shoulder pumping blood, she closed it with a skillet off the stove, and nobody called the Constabulary. Nobody in the Pit ever does.
 
@@ -6014,6 +6030,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN56 — The whole room bows.** Rulings of the author on the prologue. Corisande Sorrel has a cinematic introduction at the masked ball that exudes warmth and security. She is viewed with respect and reverence by all elves and has a high station, and is not viewed as help. Her walk across the floor on Ilyas Tehrun's arm is approved. So are the table laid for two with its empty vase, which he passes in the dining room of the Lantern, and Auden Hallowell's plea that he has a committee in the morning. Books VI and VIII.4.6.
 
 **LN57 — The grand entrance.** The author approves Corisande Sorrel's introduction. At Tuiolet Hallowell's masked ball she comes through the grand door at the top of the staircase, announced only as the Peacemaker, and the whole room kneels as she comes down. It is the cinematic introduction that she needed. Book VI.
+
+**LN58 — Sable walks away.** Rulings of the author. There are hints that Ilyas Tehrun and Sable had a romantic relationship in the past. She is not killed in the lobby of Hallowell Tower: she somehow retreats, and later there is romantic friction between him, Steeliea Razorgrove and her. When Tuiolet Hallowell speaks of Sable in the hallway she does not know that Sable was spared, and everything else that she knows of Ilyas makes her think that he killed her, so her line stands as it is. How Sable goes, the brass key and how she returns are proposed. Book VI.
 
 ---
 
