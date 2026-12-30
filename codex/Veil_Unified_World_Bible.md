@@ -2907,13 +2907,19 @@ Elf; an enforcer in the Elven Council's elite paramilitary unit (V.3.4), and in 
 
 **The ear.** The top half of her left ear is ornate silver. The High Council recently had the living part removed in a shame ritual, after finding her at fault for the failed rescue of Lycetta. She is still deeply wounded, by the shame of it and by her betrayal at the hands of the people she had risked herself for. She has since heard that something was off about how Gobe\.Lynn learned her team had found the girl, and some of her intelligence points to **Tuiolet Hallowell**, for a purpose not yet known.
 
-## Lycetta [R — LN14, LN17]
+## Lycetta [R — LN14, LN17, LN20, LN21]
 Born **Lycetta Sareth**, the young daughter of the Sareth family (V.3.1), which sits on the High Council. Human criminals of the **Razor Owls** (LN20), working for Gobe\.Lynn, kidnapped her, threatened her with harm and demanded a ransom. When Steeliea's team reached her she was unharmed by any conventional measure, but she had been injected with a genetic virus that turned her skin green and made her eyes glow yellow. In every other respect she was as elven as before. It was a political message: a mockery of elven high society and a defiance of the Council's power and of its aversion to the green-skinned peoples, hinting that the only difference between them is the color of their skin.
 
 Her family abandoned her rather than suffer the indignity of a green-skinned elf, and gave out a false public story of her death. She was not killed to cover it up. She was stripped of her name and her family and cast out to live in **the Pit** (V.3.3), where many oddities can be found and none are questioned. All of this came before the Long Night of A.V. 2321. Steeliea found her and saw what had been done to her, and does not know that she is alive in the Pit.
 
-## Gobe\.Lynn [R — LN14]
+She is the only one. No other elf was turned green, and there is no string of taken or missing elves behind her (LN21).
+
+## Gobe\.Lynn [R — LN14, LN20, LN21]
 An enigmatic and famous goblin hacker and terrorism broker, who worked through an organized group of human criminals, the **Razor Owls** (LN20), to take Lycetta. Gobe\.Lynn was not there when Steeliea's team came, as expected, and the Council's resources could neither find nor apprehend the goblin afterward. One broker, and not the species (TR2).
+
+**The stunt [LN21].** Turning a High Council daughter green was Gobe\.Lynn's own idea, and in their eyes an act of social justice: a way to shame the elves in public. Mischief and mayhem with a social slant is their calling card. They got the virus from someone else, and had no idea that it was permanent. It shocked them that it was, and it shocked them again that her family then threw Lycetta away.
+
+**What they are [LN21].** The cause does not make them good. Gobe\.Lynn is a self-serving criminal, not above kidnapping and murder to further their own aims, and is written as one.
 
 ## The Razor Owls [R — LN20]
 A dockside street gang of Eclipsera, hard-bitten and opportunistic. They took Lycetta for Gobe\.Lynn. Those who were holding her died when Steeliea Razorgrove's team came; those who were elsewhere lived. On the Long Night of A.V. 2321 five of the survivors, dressed as field hands, met Ilyas Tehrun in a field of **Kindley Acres**, at the Sprawl's farm edge, and he killed them. The gang outlived them, and was moving stolen medical crates through Dock Tunnel B-12 when Felia met it.
@@ -5055,7 +5061,7 @@ Kestrel Squad's final playable sequence is not combat. It is **testimony** — e
 
 ## VIII.4 The Long Night — the Ilyas Game [G — ruling LN1]
 
-*Game state and design record of the Ilyas repository (github.com/bfunkmcgee/ilyas; working title Ragdoll Skirmish Lab), assessed at V95, commit 17f2970, on 2026-11-06. True within play and preserved as built. Its fiction is ratified into Books V, VI and VII by rulings LN2–LN10; what is designed and not yet built is LN11 [P] and LN19 [P], with LN20 ruling on parts of LN19. Fiction, naming, factions and doctrine conform to the Codex; mechanics are the build's, which outranks any design text for them (the RM1/RM6 split).*
+*Game state and design record of the Ilyas repository (github.com/bfunkmcgee/ilyas; working title Ragdoll Skirmish Lab), assessed at V95, commit 17f2970, on 2026-11-06. True within play and preserved as built. Its fiction is ratified into Books V, VI and VII by rulings LN2–LN10; what is designed and not yet built is LN11 [P], LN19 [P] (LN20 rules on parts of it) and LN22 [P]. Fiction, naming, factions and doctrine conform to the Codex; mechanics are the build's, which outranks any design text for them (the RM1/RM6 split).*
 
 ### VIII.4.1 The Game
 A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls on a 2.5D floor; dice decide each exchange, and the ragdolls act the result out. The look is black and gold, every figure lit along one edge. The story is a prologue, **The Long Night**, set in Eclipsera on one night of A.V. 2321, four years before the Crown glyph hesitates, so that it touches no ratified Arc I event; and **Act I, the Pit**, which follows it. Beside the story the build keeps the **skirmish lab**: free fights against the cast, with Amri Seln as an optional ally. The prologue's closing betrayal is the Veil's own subject at street level: an institution that decides what happened, and denies the rest.
@@ -5155,6 +5161,28 @@ Nobody explains the joke (LN18).
 **The way into the Pit.** *Proposed:* he follows the lit arm, which Tarr's men are to sell (LN11), and the trail of Lycetta, who is alive there.
 
 **For the build.** *Proposed:* the field's dead have to be kept from the player's own fight, since every stage makes its room from nothing, and a chapter begun without that fight needs a set of its own. What he deduces should rest on what is the same for every player: the maize, the truck, the tracks, the tools and the tattoo.
+
+### VIII.4.7 The Hand Above Tuiolet [P — LN22]
+*Proposed throughout, and waiting for the author's word. He has asked for signs that lead in time to a larger villain than Tuiolet Hallowell. What is ruled about the virus and Gobe\.Lynn is in Book VI (LN21).*
+
+**Tuiolet's part.** She was the go-between. She put Gobe\.Lynn and the Razor Owls together on behalf of someone else, and took it for a ransom job that would embarrass the Sareths. When Lycetta was found green for good, she saw what she had helped to do. She warned Gobe\.Lynn of the raid so that they could not be caught and name her; she sent the last of the Owls who knew her to die in the field; and she wanted her grandfather dead because she had been promised his seat on the High Council.
+
+**The one above her.** A member of the High Council, not yet seen or named, who had the virus put into Gobe\.Lynn's hands and let them believe that it would wear off. One needle brought down three houses: the Sareths lost a daughter, the Hallowells lost Auden, and a Razorgrove took the blame. Tuiolet is being set up to take the next share of it, as Steeliea was.
+
+**The calling card.** The cover story is dated before the crime.
+
+- **The field.** Kindley Acres' letter denying the men was written the day before they died.
+- **Hallowell.** His obituary was set in type on the afternoon before the Long Night.
+- **Steeliea.** Her name was put forward for the shame ritual before her raid took place.
+
+**Other signs.**
+
+- **The needle.** Gobe\.Lynn signs everything they do, and the injector is not signed. They are a hacker and Tuiolet builds machines, so somebody else made what was in it. AstraCore, whose barcodes are on the crates the Razor Owls later carry, would fit.
+- **The funeral.** Tuiolet holds in her rage because of one mourner and not because of the crowd, and the inspector sees whom she looks at.
+- **The trail.** Steeliea tells Tuiolet at the ball that the trail always ends at her door. The inspector asks who keeps sweeping it there.
+- **Gobe\.Lynn.** They were lied to and used, and want whoever did it. It is pride and not remorse, so they may be of use to Ilyas or to the inspector and are never safe to trust.
+
+**Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here.
 
 ---
 
@@ -5638,6 +5666,10 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 
 **LN20 — The field, the badges and the funeral.** Rulings of the author on what LN19 left open. The five criminals in the field were Razor Owls, the dockside gang. The Razor Owls took Lycetta for Gobe\.Lynn, and these men lived because they were not there when Steeliea Razorgrove's team came. Tuiolet Hallowell paid them to attack Ilyas Tehrun, knowing that they would all die. The farm company is Kindley Acres. Emrys Ashcombe was never bought by Hallowell: his ethics and moral code would not allow it. He knew that others were, and largely chose to ignore it as part of a machine of society he could not fix; LN4's every badge between the farm edge and the tower therefore means the officers who worked that ground. Dozo and Domo may be in disguise where no fight follows, which widens LN18. At Hallowell's funeral the author's plan is an insult-trading minigame in place of a fight: the machines stay in their covert forms, lose to Steeliea and are hurt in their pride, and Tuiolet has to contain her rage in public. LN19 otherwise stands as proposed. Books V, VI and VIII.4.6.
 
+**LN21 — Gobe\.Lynn's stunt.** Rulings of the author on Gobe\.Lynn and Lycetta. Turning a High Council daughter green was Gobe\.Lynn's own idea, in their eyes an act of social justice; mischief and mayhem with a social slant is their calling card. They got the virus from someone else and had no idea that it was permanent. It shocked them that it was, and that her family then threw Lycetta away. Gobe\.Lynn is still a self-serving criminal, not above kidnapping and murder to further their own aims, and is to be written as one. Lycetta is the only elf turned green, and the plot has no other disappeared or kidnapped elves. LN14 stands. Book VI.
+
+**LN22 — PROVISIONAL: The hand above Tuiolet.** A larger villain than Tuiolet Hallowell, proposed at the author's request and waiting for his word. Tuiolet was the go-between who put Gobe\.Lynn and the Razor Owls together for someone else, warned Gobe\.Lynn of the raid so that they could not name her, sent the last Owls who knew her to die in the field, and wanted her grandfather dead for his seat on the High Council. Above her is an unnamed member of the High Council, who had the virus put into Gobe\.Lynn's hands and let them believe that it would wear off, and so brought down the Sareths, the Hallowells and a Razorgrove with one needle. The villain's calling card is a cover story dated before the crime: Kindley Acres' letter, Auden Hallowell's obituary, and Steeliea's name put forward for the shame ritual. The other signs are the unsigned injector, the one mourner Tuiolet fears, and the trail that always ends at her door. Kael Tharanis and the Concord are kept out. Book VIII.4.7.
+
 ---
 
-# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4). Waiting on the author from LN19 [P] and LN20: the inspector's name; what his daughter's illness is and what she wants; who owns Kindley Acres, and whether the sixth man was really its hand; and why Tuiolet wanted the five dead, which turns on how far she was behind the taking of Lycetta (LN16).
+# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4). Waiting on the author from LN19 [P] and LN20: the inspector's name; what his daughter's illness is and what she wants; who owns Kindley Acres, and whether the sixth man was really its hand; whether Tuiolet was a go-between in the taking of Lycetta, which would settle LN16 and why she wanted the five dead; and who gave Gobe\.Lynn the virus, which LN22 [P] gives to an unnamed member of the High Council.
