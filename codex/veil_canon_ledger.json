@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 113
+    "latest_ruling_sequence": 114
   },
   "cosmology": {
     "tiers": [
@@ -545,7 +545,7 @@
       "tag": "C/D — P1 reinforced",
       "role": "Raven archivist; Division 13 handler; Felia's handler and mother-figure from age 3",
       "ruling": "P1 (provisional): game-state 'Serin Valenne' = cover surname",
-      "arc": "Mirrored awakening — 'the blade and the handle'; the origami bird; Perch charm bracelet; awakening with Barnaby Drath; seagull laugh; sisterhood with Felia (platonic, ruled)",
+      "arc": "Mirrored awakening — 'the blade and the handle'; the origami bird; Perch charm bracelet; awakening with Barnaby Huckle; seagull laugh; sisterhood with Felia (platonic, ruled)",
       "status": {
         "identity_status": "C",
         "narrative_status": "D",
@@ -553,7 +553,7 @@
         "unfiled": false
       },
       "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)",
-      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; only Barnaby Drath learns what she is, and it is taken from him (LN27, LN37, LN38)",
+      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; only Barnaby Huckle learns what she is, and it is taken from him (LN27, LN37, LN38)",
       "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
       "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)",
       "method_2321": "Moves forces and problems that already exist so that they resolve themselves (LN47)",
@@ -825,7 +825,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Barnaby Drath's apprentice; pro-synthesis",
+      "role": "Barnaby Huckle's apprentice; pro-synthesis",
       "ruling": "NF1"
     },
     {
@@ -1367,8 +1367,8 @@
       }
     },
     {
-      "id": "barnaby-drath",
-      "name": "Barnaby Drath",
+      "id": "barnaby-huckle",
+      "name": "Barnaby Huckle",
       "tag": "R",
       "ruling": "LN19",
       "status": {
@@ -1379,12 +1379,12 @@
       },
       "species": "human",
       "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe. In the later stories the luthier and symphony instrument repairer whom Serin comes to love",
-      "household": "A daughter of fourteen, born when he was eighteen, whose illness makes her see connections that are not there and who wants to look after someone for once (LN44, LN46), and a dog",
+      "household": "His daughter Sylvie, fourteen, born when he was eighteen, whose illness makes her see connections that are not there and who wants to look after someone for once (LN44, LN46), and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
       "era": "A.V. 2321",
       "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)",
       "fate": "His memory of the case is erased; his mind, his main weapon, is damaged but not permanently (LN38)",
-      "formerly": "Ansel Varet (the luthier) and Elias Drath (the constable), until LN41",
+      "formerly": "Ansel Varet (the luthier) and Elias Drath (the constable), until LN41; Barnaby Drath, LN40 to LN51",
       "theme": "Control as resonance, not rigidity",
       "own_war": {
         "ruling": "NF1",
@@ -1408,7 +1408,8 @@
         "LN43",
         "LN44",
         "LN45",
-        "LN46"
+        "LN46",
+        "LN51"
       ],
       "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)",
       "ages": {
@@ -5153,7 +5154,7 @@
       "affected_entities": [
         "rodar-akai",
         "tobbin-fenn",
-        "barnaby-drath",
+        "barnaby-huckle",
         "felia-wynshade",
         "sunrise-compact",
         "maera-sill",
@@ -5193,7 +5194,7 @@
         "tobbin-fenn",
         "serin-veyra",
         "rodar-akai",
-        "barnaby-drath",
+        "barnaby-huckle",
         "maera-sill",
         "corbin-ost",
         "sunrise-compact",
@@ -5714,7 +5715,7 @@
       "date": "2026-12-30",
       "decision": "PROVISIONAL: the author's design for the inspector of the Long Night, filed as proposed [P] until he confirms it, with what was proposed beside it marked as such. The author's: a human inspector of the Eclipsera Constabulary, a quirky genius who lives with his grown daughter, who has a mental illness, and a dog, is woken early on the morning after the Long Night and goes out to the field, where the dead lie exactly as the player left them. What look like field hands killed for no reason were the aggressors; one has a gang tattoo, all but one prove to be known criminals, and the local farm company has no record of them as employees. He sees that the night's violence is connected and likely has very powerful people behind it, and the story returns to him between Ilyas's chapters until he goes into the Pit and meets Ilyas. A few days after the fall, at Auden Hallowell's funeral, Tuiolet speaks and has a veiled exchange with Steeliea, with Dozo as her sunhat and Domo as her umbrella. Proposed: the funeral comes after Ilyas is found, since that scene is minutes after the fall; the five are Razor Owls, the last of the human criminals who took Lycetta for Gobe.Lynn, and Tuiolet paid them to stop a man she knew would kill them; the sixth is a real farm hand whom the company also denies, though his widow has the pay slips, and the company belongs to Lumen Vast; the five had charges dropped by one officer; Ashcombe is already running serious crimes in the same constabulary; the inspector is at the funeral; and the lit arm and Lycetta's trail lead him to the Pit. No ratified entry is changed by this ruling. Books VI and VIII.4.6.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "tuiolet-hallowell",
         "steeliea-razorgrove",
         "dozo",
@@ -5741,7 +5742,7 @@
         "emrys-ashcombe",
         "dozo",
         "domo",
-        "barnaby-drath"
+        "barnaby-huckle"
       ]
     },
     {
@@ -5770,7 +5771,7 @@
         "kindley-acres",
         "auden-hallowell",
         "steeliea-razorgrove",
-        "barnaby-drath"
+        "barnaby-huckle"
       ]
     },
     {
@@ -5844,7 +5845,7 @@
         "tuiolet-hallowell",
         "elven-council",
         "ilyas-tehrun",
-        "barnaby-drath",
+        "barnaby-huckle",
         "felia-wynshade"
       ]
     },
@@ -5889,7 +5890,7 @@
         "serin-veyra",
         "felia-wynshade",
         "lycetta",
-        "barnaby-drath"
+        "barnaby-huckle"
       ]
     },
     {
@@ -5934,7 +5935,7 @@
       "affected_entities": [
         "ilyas-tehrun",
         "qadir-mell",
-        "barnaby-drath"
+        "barnaby-huckle"
       ]
     },
     {
@@ -5946,7 +5947,7 @@
       "affected_entities": [
         "ilyas-tehrun",
         "qadir-mell",
-        "barnaby-drath",
+        "barnaby-huckle",
         "man-in-white"
       ]
     },
@@ -5957,7 +5958,7 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author on the human inspector. Humans have short lives beside elves, and elves of all varieties, especially the longer-lived, always look down on humans as stupid. It is a stereotype with a basis in reality, since long lives give elves longer to acquire knowledge and wisdom. The inspector is an actual genius who knows many facts and many subjects. His quirky demeanor and his lack of any gloating or sense of superiority mask those abilities until circumstances push them to the surface. Elves find him very unsettling to talk to: they first treat him as any other human, and then he readily shows, without any seeming effort, that he is mentally on a par with most of them, and that his knowledge, intelligence, perceptiveness and ability are beyond most of them, which they have never had to deal with before. Book VI.",
       "affected_entities": [
-        "barnaby-drath"
+        "barnaby-huckle"
       ]
     },
     {
@@ -5967,7 +5968,7 @@
       "date": "2026-12-30",
       "decision": "Rulings of the author. The inspector eventually chases Ilyas Tehrun down into the Pit, where they unite, and he becomes a party member, as Steeliea is. There is a good deal of adventure through the Pit and back up through the city before everything is settled, so he has other facts and experiences to go on. The players first conquer Corisande Sorrel, who seems like the big villain. At the end, in what first feels like a feel-good scene, the inspector bumps into Serin Veyra at the coffee shop, and it seems a cute chance at romance for both quirky, likable characters. Part of the way through, he uses his genius to spot several innocuous things and suddenly puts the deeper plot together. Extended versions of her earlier scenes then play, which had seemed innocent, and the missing details expose her as the mastermind behind all of it. The feeling goes from cute to horror. Books VI and VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra",
         "corisande-sorrel",
         "ilyas-tehrun",
@@ -5982,7 +5983,7 @@
       "decision": "Rulings of the author on the end. The wiping of the inspector's mind stands. It is part of his tragedy: his main weapon is his mind, and the erasure in a sense damages it, though not permanently. Serin Veyra is caught off guard by him. In every other part of the plot dangerous, smart people double-cross one another and use delicate ploys to misdirect, and she is always ten steps ahead of everyone, with no concern greater than doing her job. He is the only one able to ascertain the full picture, at an unexpected moment, and it gives her her only real feeling of personal vulnerability. Perhaps the experience plants a small seed of change that Felia eventually waters. Book VIII.4.7.",
       "affected_entities": [
         "serin-veyra",
-        "barnaby-drath",
+        "barnaby-huckle",
         "felia-wynshade"
       ]
     },
@@ -5993,7 +5994,7 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author. The inspector of the Long Night is the human constable of Felia's story, recorded until now as Elias Drath. The name sounds too close to Ilyas and is to be changed in both stories; the new name is not chosen yet. Books VI and VIII.4.7, and the Operational Annexes when the name is chosen.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "felia-wynshade"
       ]
     },
@@ -6004,7 +6005,7 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author. The inspector's name is Barnaby Drath. The author is also weighing whether he becomes Serin Veyra's love interest in the later stories, the musician she meets, instead of the constable of LN39. That is not settled, and Ansel Varet's entry is unchanged. Books VI and VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra"
       ]
     },
@@ -6015,7 +6016,7 @@
       "date": "2026-12-30",
       "decision": "Rulings of the author on the coffee and on what comes after it. The luthier of the later stories, recorded as Ansel Varet, is Barnaby Drath, and takes that name; TR6's optional Varet lineage falls away. He knows what Serin did before she tells him, and stays by his own choice. At the end of the Ilyas game she and Barnaby meet by chance and not by design, and she has no plan to erase his memory. She knows who he is, because during his adventure with Ilyas she had to intervene at certain points, unknown to the player until the reveal. She feels totally secure that he could not put anything together. She finds him interesting, and now that he is not work she does not mind talking to him, after feeling some first attraction, and they work up to the first conversation minigame she wins. Then he unexpectedly ties together seemingly random points that would sound mad said aloud, and is entirely right. It throws her for the first time and makes her feel vulnerable, and it is the first point where her work crosses into her personal life in a way her mind lets her feel, because she had already gone over to being herself with him. She feels both the fear and the weight of a promising relationship found and at once crushed, and it hurts. She has to contain the fallout quickly, and because of the budding connection she feels bad about erasing his memory, instead of the cold detachment she normally feels for doing much worse. Books VI and VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra",
         "wren-callis",
         "felia-wynshade"
@@ -6028,7 +6029,7 @@
       "date": "2026-12-30",
       "decision": "Rulings of the author. While Serin takes a telephone call or the like, Barnaby Drath does one last unexpected clever thing that she does not catch, and it helps to establish the trail of bread crumbs that he follows later. His character partially resembles the human spirit. An elaborate system is at play in this world, of countless bureaucratic systems, corporate structures, greedy power brokers, shadowy intelligence agencies and powerful occult and supernatural forces, all doing things to bend the world to their visions of it, for all manner of good and bad reasons. His mind is complex and amazing, but his heart is simple. He takes simple joy in what he does, in the people he loves and in those around him, and his nature overcomes these vast obstacles through sheer human ability and pureness of heart and spirit. Books VI and VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra"
       ]
     },
@@ -6039,7 +6040,7 @@
       "date": "2026-12-30",
       "decision": "The author approves the card. While Serin is on the telephone Barnaby Drath asks the barista for a blank loyalty card and the loan of the date stamp, stamps it with her ten dates, and is back in his chair when she returns. He leaves himself a puzzle, because a message would be taken. In the scene the camera stays with her, and he is out of focus behind her at the counter; after her scenes have been played again the game plays one more, which is his. The Veil goes through his house, his office and his memory, and nobody thinks to ask the barista, who remembers it well: it was for a friend who was going to forget something. He orders only tea all through the game. At home, with his memory gone, his daughter finds the card in his coat and says that he does not drink coffee. He looks at ten coffees on ten days, says that he does not, and begins to smile. They could take what he knew, and not what he enjoys. Book VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra"
       ]
     },
@@ -6050,7 +6051,7 @@
       "date": "2026-12-30",
       "decision": "The author approves the account of Barnaby Drath's daughter. Her illness makes her see connections that are not there, such as that the house is watched or that the same man was on the tram twice. Most of the time she is wrong, and it frightens her. He never laughs and never argues, and checks the locks with her every time. His connections would sound mad said aloud and are right; hers sound the same and are not; and he is gentle with her partly because he knows how thin that line is. After his memory is taken she is right once: the Veil has been through the house and put everything back. He cannot remember why that would be true, checks the locks with her as always, and this time finds something. She wants to look after someone for once. The game opens on him comforting her and ends on her comforting him: he has lost a word, she waits with him until it comes, and she sets the card beside his breakfast. Her illness is no secret gift; what matters is that he took her seriously when she was wrong. Books VI and VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath"
+        "barnaby-huckle"
       ]
     },
     {
@@ -6060,7 +6061,7 @@
       "date": "2026-12-30",
       "decision": "The author approves the back door. What Barnaby Drath finds when he checks the locks, after his memory is taken, is that the back door no longer sticks. It has stuck for years, and he and his daughter have a routine for it, lift, push and turn, from every bad night she has had. The Veil put everything back perfectly and mended the one thing that was supposed to be broken, and only these two would notice, because of her illness. It is where the luthier begins, with his small imperfections and his distrust of a perfect system. The first *No* tells him that someone was there, and the second, over the card, where to start looking. The house was searched while she was out, so Serin's promise about her stays true. Book VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra"
       ]
     },
@@ -6071,7 +6072,7 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author on ages. Barnaby Drath is in his early thirties in A.V. 2321, so that he is somewhat younger when he and Serin Veyra meet again. He had his daughter at eighteen and she is fourteen during the game, which makes him thirty-two. This replaces the grown daughter of LN19. He is about fifty in Arc II (A.V. 2338 to 2345). Books VI and VIII.4.7.",
       "affected_entities": [
-        "barnaby-drath",
+        "barnaby-huckle",
         "serin-veyra"
       ]
     },
@@ -6118,8 +6119,18 @@
       "affected_entities": [
         "serin-veyra",
         "tuiolet-hallowell",
-        "barnaby-drath",
+        "barnaby-huckle",
         "corisande-sorrel"
+      ]
+    },
+    {
+      "id": "LN51",
+      "sequence": 114,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on names. The inspector, constable and luthier recorded as Barnaby Drath is Barnaby Huckle, and his daughter is Sylvie. The record of earlier rulings keeps the old name. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle"
       ]
     }
   ],
