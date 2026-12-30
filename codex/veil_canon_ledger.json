@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 100
+    "latest_ruling_sequence": 101
   },
   "cosmology": {
     "tiers": [
@@ -554,7 +554,8 @@
       },
       "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)",
       "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; nobody in the story learns what she is (LN27)",
-      "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)"
+      "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
+      "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)"
     },
     {
       "id": "echo",
@@ -1401,7 +1402,8 @@
       "household": "A grown daughter who has a mental illness, and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
       "era": "A.V. 2321",
-      "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)"
+      "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)",
+      "fate": "His memory of the case is erased; his mind, his main weapon, is damaged but not permanently (LN38)"
     }
   ],
   "orders": [
@@ -5959,6 +5961,18 @@
         "corisande-sorrel",
         "ilyas-tehrun",
         "steeliea-razorgrove"
+      ]
+    },
+    {
+      "id": "LN38",
+      "sequence": 101,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the end. The wiping of the inspector's mind stands. It is part of his tragedy: his main weapon is his mind, and the erasure in a sense damages it, though not permanently. Serin Veyra is caught off guard by him. In every other part of the plot dangerous, smart people double-cross one another and use delicate ploys to misdirect, and she is always ten steps ahead of everyone, with no concern greater than doing her job. He is the only one able to ascertain the full picture, at an unexpected moment, and it gives her her only real feeling of personal vulnerability. Perhaps the experience plants a small seed of change that Felia eventually waters. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "long-night-inspector",
+        "felia-wynshade"
       ]
     }
   ],
