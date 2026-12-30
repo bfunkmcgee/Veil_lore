@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 104
+    "latest_ruling_sequence": 105
   },
   "cosmology": {
     "tiers": [
@@ -1400,7 +1400,8 @@
         "LN39",
         "LN40",
         "LN41"
-      ]
+      ],
+      "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)"
     }
   ],
   "orders": [
@@ -6005,6 +6006,17 @@
         "serin-veyra",
         "wren-callis",
         "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN42",
+      "sequence": 105,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. While Serin takes a telephone call or the like, Barnaby Drath does one last unexpected clever thing that she does not catch, and it helps to establish the trail of bread crumbs that he follows later. His character partially resembles the human spirit. An elaborate system is at play in this world, of countless bureaucratic systems, corporate structures, greedy power brokers, shadowy intelligence agencies and powerful occult and supernatural forces, all doing things to bend the world to their visions of it, for all manner of good and bad reasons. His mind is complex and amazing, but his heart is simple. He takes simple joy in what he does, in the people he loves and in those around him, and his nature overcomes these vast obstacles through sheer human ability and pureness of heart and spirit. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-drath",
+        "serin-veyra"
       ]
     }
   ],
