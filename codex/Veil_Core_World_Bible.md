@@ -2702,7 +2702,7 @@ The **Elven Council** is not a government. The Crown governs, with all its might
 
 The Council keeps an elite paramilitary unit of **enforcers**. Its high society holds the green-skinned peoples, orcs, goblins and lizard-folk, to be lesser races. That is the Council's opinion and not the Codex's. Elven culture demands that a failure be assigned to someone, and the blame often falls on whoever tried to right a wrong and did not succeed. The High Council's instrument for this is the **shame ritual**, in which the top of an ear is ceremonially removed.
 
-**The quiet war [LN26].** In A.V. 2321 one hand set two houses of the High Council on each other. It used Tuiolet Hallowell to have a Sareth daughter taken, and right afterward let the Sareths know that a Hallowell had done it. The beheading of Auden Hallowell was the Sareths' answer. The result is a small civil war inside the High Council, and neither house knows who began it.
+**The quiet war [LN26].** In A.V. 2321 one hand set two houses of the High Council on each other. It was the peacemaker's, and behind hers, unknown to her, the Veil's (LN27). It used Tuiolet Hallowell to have a Sareth daughter taken, and right afterward let the Sareths know that a Hallowell had done it. The beheading of Auden Hallowell was the Sareths' answer. The result is a small civil war inside the High Council, and neither house knows who began it.
 
 ## V.4 Erevale and the Infinite North [C]
 Once a frontier rail junction, Erevale became the last civilized outpost before the impossible after Seraphim Zero unwrote the Caliphate's capital (A.V. 1983). It borders the **Glass Wound** — the region where reality was unwritten — and the **Infinite North**, where geometry, time, and self no longer obey fixed law. The Veil's most active northern station operates beneath a false outfitter. The Ops Watchboard (Book II appendix) tracks its live anomalies.
@@ -2808,6 +2808,8 @@ Female elf, twenty-two at the Whispers campaign's start (A.V. 2325; "13th Centur
 
 ## Serin Veyra [C/D — P1 confirmed]
 Elven; Raven archivist who survived a MirrorNet collapse and was re-assigned to operational command as an early Division 13 handler, coordinating operatives exhibiting resonance irregularities. **Ruling P1, now reinforced:** the game-state handler "Serin Valenne" is the same person; *Valenne* is her operational cover surname. The Division 13 handler and Felia's handler are one office: Serin took direct responsibility for Felia at age three and raised her as a mother would a daughter, behind an unbroken professional distance — a quiet, sustained violation of the Ascension Protocol's design, compounded mid–Arc I when she falsified the Division 13 irregularity screening that would have flagged Felia (CR1).
+
+**The Long Night [LN27].** In A.V. 2321, four years before she begins to wake, Serin ran the case behind the Long Night: the breaking of the High Council's power for the covert goals of the Crown. She did it without malice and without any grand design of her own. It was her job, and she plodded along with it, bought her coffee, sat in traffic and tried to make friends. She was at Auden Hallowell's funeral. In the Ilyas game she is the main villain from beginning to end, and nobody in it ever learns what she is (Book VIII.4.7 and VIII.4.8).
 
 **The handle [D]:** Serin's awakening mirrors Felia's rather than paralleling it — she changes by watching her protégé change, first finding it dangerous, then finding it familiar. Her realization arrives as an inversion of Felia's own: *if Felia is the blade of the knife, Serin is the handle* — the hand that guided every strike while pretending to stay clean. Felia learns that emotion isn't weakness; Serin learns that detachment isn't strength.
 
@@ -2937,9 +2939,22 @@ A dockside street gang of Eclipsera, hard-bitten and opportunistic. They took Ly
 ## Tuiolet Hallowell [R — LN16, LN17, LN20, LN23, LN25, LN26]
 The granddaughter of **Auden Hallowell**, of the High Council family. Some of Steeliea Razorgrove's intelligence points to Tuiolet Hallowell as the one behind Gobe\.Lynn's warning. For Steeliea it is a lead and not a finding. The lead is right (LN23), and the purpose is not yet known.
 
-**The kidnapping [LN25].** She arranged the taking of Lycetta for someone above her, a larger villain not yet named. A street gang could never have reached a Sareth by itself. Tuiolet used her inside connections to make the conditions for it: Lycetta where the Razor Owls could get to her, with as little security as possible, and the Owls told what they needed to know to take her with ease. She invited Lycetta out for the day, asked the Sareths to keep the guards few, as one High Council house to another, and then sent a note that she was ill. Lycetta waited alone, and the Owls came. The note is dated the day before (LN26).
+**The kidnapping [LN25].** She arranged the taking of Lycetta for someone above her, the peacemaker (below), and never knew that the Veil stood behind them both (LN27). A street gang could never have reached a Sareth by itself. Tuiolet used her inside connections to make the conditions for it: Lycetta where the Razor Owls could get to her, with as little security as possible, and the Owls told what they needed to know to take her with ease. She invited Lycetta out for the day, asked the Sareths to keep the guards few, as one High Council house to another, and then sent a note that she was ill. Lycetta waited alone, and the Owls came. The note is dated the day before (LN26).
 
 **The field [LN20, LN23].** She paid the men who met Ilyas Tehrun in the field on the Long Night. She knew that he would kill them all, and she wanted the five Razor Owls among them dead because of what they knew: that there had been a warning, and who it could be traced to.
+
+## Corisande Sorrel, the Peacemaker [P — LN27]
+*The name is a placeholder. That there is a peacemaker who enlisted Tuiolet, tipped off the Sareths and is the Veil's unknowing weapon is ruled (LN27); the rest is proposed.*
+
+An old elf, dry and funny, who always wears mourning, and nobody asks for whom. She has no seat on the High Council and has declined one for centuries, which is why every family trusts her to make its peace. She does not know that the Veil exists.
+
+**Who she is.** Centuries ago the High Council destroyed her family and gave it out as an accident. She was a child, and was listed among the dead. Now she comforts the houses that did it and helps them to destroy one another. The mourning is for them. She calls it peace, and that is the only lie she tells, because she tells it to herself.
+
+**How she works.** She introduces people, gives advice and writes letters by hand. She gives no orders. Everyone she uses has chosen what they did.
+
+**Her mistake.** She begged the Sareths to spare Lycetta, because she saw a girl whose family had declared her dead. It was no part of any plan, and it left a witness.
+
+**The Razorgroves.** The incident that shamed the house was its attempt to save hers. It was the only one that tried, and she has hated it for centuries for failing. Steeliea is the one who tells her.
 
 ## Dozo and Domo [R — LN18, LN20, LN24]
 Two machines, tall, armored and built for killing. **Tuiolet Hallowell** made them and keeps them as her bodyguards and enforcers. **Dozo** is the broad one, in slatted armor with tusks and flat gilt horns, and carries a long curved blade. **Domo** is the lean one, hooded, with horns like needles, and carries a glaive. Both weapons are steel with an edge of plasma.
@@ -3180,7 +3195,7 @@ Kestrel Squad's final playable sequence is not combat. It is **testimony** — e
 
 ## VIII.4 The Long Night — the Ilyas Game [G — ruling LN1]
 
-*Game state and design record of the Ilyas repository (github.com/bfunkmcgee/ilyas; working title Ragdoll Skirmish Lab), assessed at V95, commit 17f2970, on 2026-11-06. True within play and preserved as built. Its fiction is ratified into Books V, VI and VII by rulings LN2–LN10; what is designed and not yet built is LN11 [P], LN19 [P] (LN20 rules on parts of it) and LN22 [P]. Fiction, naming, factions and doctrine conform to the Codex; mechanics are the build's, which outranks any design text for them (the RM1/RM6 split).*
+*Game state and design record of the Ilyas repository (github.com/bfunkmcgee/ilyas; working title Ragdoll Skirmish Lab), assessed at V95, commit 17f2970, on 2026-11-06. True within play and preserved as built. Its fiction is ratified into Books V, VI and VII by rulings LN2–LN10; what is designed and not yet built is LN11 [P], LN19 [P] and LN22 [P] (LN20 and LN23 to LN27 rule on parts of them). Fiction, naming, factions and doctrine conform to the Codex; mechanics are the build's, which outranks any design text for them (the RM1/RM6 split).*
 
 ### VIII.4.1 The Game
 A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls on a 2.5D floor; dice decide each exchange, and the ragdolls act the result out. The look is black and gold, every figure lit along one edge. The story is a prologue, **The Long Night**, set in Eclipsera on one night of A.V. 2321, four years before the Crown glyph hesitates, so that it touches no ratified Arc I event; and **Act I, the Pit**, which follows it. Beside the story the build keeps the **skirmish lab**: free fights against the cast, with Amri Seln as an optional ally. The prologue's closing betrayal is the Veil's own subject at street level: an institution that decides what happened, and denies the rest.
@@ -3281,36 +3296,73 @@ Nobody explains the joke (LN18).
 
 **For the build.** *Proposed:* the field's dead have to be kept from the player's own fight, since every stage makes its room from nothing, and a chapter begun without that fight needs a set of its own. What he deduces should rest on what is the same for every player: the maize, the truck, the tracks, the tools and the tattoo.
 
-### VIII.4.7 The Hand Above Tuiolet [P — LN22]
-*That there is a larger villain above Tuiolet Hallowell, and that she arranged the kidnapping for them, is ruled (LN25). What is ruled about the virus and Gobe\.Lynn is in Book VI (LN21, LN24). The rest is proposed and waits for the author's word.*
+### VIII.4.7 The Hand Above Tuiolet [LN22, LN25, LN26, LN27]
+*What is marked with a ruling is ruled. What is marked as proposed waits for the author's word.*
 
-**Tuiolet's part.** She arranged the kidnapping for the one above her, from the inside (LN25, Book VI). *Proposed:* she took it for a ransom job that would embarrass the Sareths. When she heard of the raid she warned Gobe\.Lynn, so that they could not be caught and name her. Then Lycetta was found green, and for good, and she saw what she had helped to do. She sent the five who knew of the warning to die in the field (LN23), and wanted her grandfather dead because she had been promised his seat on the High Council.
+**What the story is [LN27].** The Veil orchestrated all of it, for the covert goals of the Crown, and the story shows what that looks like in human terms. In later stories and games the Veil are essentially the good people, and that stands. **Serin Veyra** ran the case. Only the player ever learns this. Ilyas, the inspector and the rest do not.
 
-**The double cross [LN26].** The one above her used Tuiolet to arrange the kidnapping and then, right after it, tipped off the Sareths: a Hallowell had done it, and not which. That is the hidden reason they sent Ilyas up the tower, and it began a small civil war on the High Council with Ilyas as the unwitting weapon. The outing, the note dated the day before, and Lycetta as the witness nobody has asked are ruled with it (Book VI).
+**The chain.** Serin, for the Veil. The peacemaker, who thinks that it is all her own revenge. Tuiolet, who thinks that she is climbing. Gobe\.Lynn, who thinks that it was their stunt. The Razor Owls, who were paid. Ilyas, who was sent. Each of them believes that they acted freely, and each was a weapon.
 
-**The one above her.** *Proposed:* a member of the High Council, not yet seen or named, who had the virus put into Gobe\.Lynn's hands and let them believe that it would wear off. One needle brought down three houses: the Sareths lost a daughter, the Hallowells lost Auden, and a Razorgrove took the blame. Tuiolet is being set up to take the next share of it, as Steeliea was.
+**The double cross [LN26].** The peacemaker used Tuiolet to arrange the kidnapping and then, right after it, tipped off the Sareths: a Hallowell had done it, and not which. That is the hidden reason they sent Ilyas up the tower, and it began a small civil war on the High Council with Ilyas as the unwitting weapon.
 
-**The peacemaker.** *Proposed:* in public the villain is the one who offers to make peace between the two houses. At the funeral this is the mourner who comforts the Hallowells and then takes the Sareths' hands, and the one Tuiolet is afraid of. Each house will sign something away for the sake of the peace.
+**Tuiolet's part [LN25].** She arranged the kidnapping from the inside. *Proposed:* she took it for a ransom job that would embarrass the Sareths. When she heard of the raid she warned Gobe\.Lynn, so that they could not be caught and name her. Then Lycetta was found green, and for good, and she saw what she had helped to do. She sent the five who knew of the warning to die in the field (LN23), and wanted her grandfather dead because she had been promised his seat on the High Council.
 
-**What Ilyas finds out.** *Proposed:* the Sareths told him that the tower was business, a matter of pistols in their streets. When he meets Lycetta in the Pit he learns that he killed a man over her, that she was alive all the while, and that the family knew it. They did not send him for love of her. They sent him because they had been insulted.
+**What the Veil did.** *Proposed:*
 
-**The calling card.** The cover story is dated before the crime.
+- **It found the peacemaker.** Serin was a Raven archivist, and noticed in the old records a dead child who was not dead. She never spoke to her. She saw to it that she had what she needed.
+- **It had the virus put into Gobe\.Lynn's hands**, and knew that it was permanent. The injectors that Felia later takes from the Razor Owls carry Veil bioware.
+- **It answered Steeliea's favor.** It could find Lycetta at once because it had known where she was all along. Steeliea asked the culprit for help.
+- **It did the sum.** A rival to the Crown was broken without a war that might have killed thousands. A few people signed for it, and most of the Veil never knew.
+
+**The calling card.** The cover story is dated before the crime, because the paperwork comes first.
 
 - **The field.** Kindley Acres' letter denying the men was written the day before they died.
 - **The outing.** Tuiolet's note that she is ill is dated the day before (LN26).
 - **Hallowell.** His obituary was set in type on the afternoon before the Long Night.
 - **Steeliea.** Her name was put forward for the shame ritual before her raid took place.
 
-**Other signs.**
+**Other signs.** *Proposed:*
 
-- **The needle.** Gobe\.Lynn signs everything they do, and the injector is not signed. They are a hacker and Tuiolet builds machines, so somebody else made what was in it. AstraCore, whose barcodes are on the crates the Razor Owls later carry, would fit.
-- **The funeral.** Tuiolet holds in her rage because of one mourner and not because of the crowd, and the inspector sees whom she looks at.
+- **The needle.** Gobe\.Lynn signs everything they do, and the injector is not signed.
 - **The warning.** At the ball Steeliea suspects Tuiolet of one thing only, the warning of her raid (LN16), and says no more than that someone knew she was coming. The five in the field are how it can be proved (LN23).
-- **Two halves of one mistake.** Steeliea suspects that Tuiolet warned Gobe\.Lynn, and she is right. Gobe\.Lynn is sure that Tuiolet tipped off Steeliea, and they are wrong (LN24). Steeliea could put them right, but only by giving away her tie to the Veil. Tuiolet's own warning is what convicts her in Gobe\.Lynn's eyes: she knew of the raid, so she must have arranged it.
-- **The message.** The author's idea: Tuiolet does not leave the ballroom before the fight. She goes up to the balcony to watch, and so she sees the hack. She understands it at once and the player does not, and her reaction is a clue for later. The machines' light turns green and their eyes yellow, which are Lycetta's colors. *Beside it:* Dozo says *Please settle your debts* and Domo says *Thank you for nothing*; she is frightened and not surprised, and looks round the room for whoever is doing it; she says under her breath, *That was not my doing*, which sounds like an excuse for the machines and is an answer to Gobe\.Lynn; and Steeliea, who knows that green, looks up and sees that Tuiolet knows it too.
-- **Gobe\.Lynn.** They are angry with the wrong person. Whoever gave them the virus lied to them, and once they see that, they will want the one above Tuiolet instead. It is pride and not remorse, so they may be of use to Ilyas or to the inspector and are never safe to trust.
+- **Two halves of one mistake.** Steeliea suspects that Tuiolet warned Gobe\.Lynn, and she is right. Gobe\.Lynn is sure that Tuiolet tipped off Steeliea, and they are wrong (LN24). The peacemaker cannot explain how Steeliea found the girl so fast, and blames Tuiolet as well. It was the Veil each time, and only Steeliea could say so, by giving away her tie to it.
+- **The hack.** The author's idea: Tuiolet does not leave the ballroom before the fight. She goes up to the balcony to watch, and so she sees the hack. She understands it at once and the player does not, and her reaction is a clue for later. The machines' light turns green and their eyes yellow, which are Lycetta's colors. *Beside it:* Dozo says *Please settle your debts* and Domo says *Thank you for nothing*; she is frightened and not surprised, and looks round the room for whoever is doing it; she says under her breath, *That was not my doing*; and Steeliea, who knows that green, looks up and sees that Tuiolet knows it too.
+- **Gobe\.Lynn.** They are angry with the wrong person. It is pride and not remorse, so they may be of use to Ilyas or to the inspector and are never safe to trust.
+
+**The funeral.** Serin is there (LN27). *Proposed:* she signs the book as S. Valenne. The peacemaker comforts the Hallowells and then takes the Sareths' hands, and is the one mourner Tuiolet is afraid of. The inspector notices Serin because she is the only person in the room he cannot read. He mentions his daughter.
+
+> **The inspector:** "Do you have children?"
+> **Serin:** "No."
+
+She pauses before it. It is the only time she hesitates in the game.
+
+**What Ilyas finds out.** *Proposed:* the Sareths told him that the tower was business, a matter of pistols in their streets. When he meets Lycetta in the Pit he learns that he killed a man over her, that she was alive all the while, and that the family knew it. They did not send him for love of her. They sent him because they had been insulted.
+
+**The end.** *Proposed:* Serin files one page. *Objective met. Losses negligible.* Ilyas is a line in it. The farm hand in the field is one laborer, with his name spelled wrong. Everything in it is true, because the first document she ever falsifies is the one that clears Felia, four years later (CR1). One line has no reason given: she recommends that Lycetta be left alive. She turns off the lamp and goes home, where Felia, who is eighteen, asks how her day was. *Uneventful.* Then it is early morning at the inspector's house. He comforts his daughter and feeds the dog, as in his first scene, and remembers nothing. His daughter remembers, and because of her illness nobody believes her.
 
 **Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here.
+
+### VIII.4.8 The Woman at Perch Coffee [LN27]
+*The author's design. What is marked as proposed waits for his word.*
+
+From time to time, and without warning, the story jumps to the life of a woman the audience does not know. It is never said what she does or whom she works for. She is a professional woman who seems lonely. She enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and to find love. There are tiny clues throughout. At the end of a story about remarkable and fantastic people she turns out to have been the main villain the entire time: no malice and no grand scheme, a woman doing her job and plodding along.
+
+**The loyalty card.** *Proposed:* each of her scenes is one coffee and one stamp on a Perch card, and each stamp falls on a step of the case. The last one fills the card, and the prize is a charm of Pip the wren. It is the bracelet she still wears in Felia's story.
+
+**Scenes.** *Proposed:*
+
+| Scene | What we see | The clue |
+| --- | --- | --- |
+| Coffee | She fills in a form at the counter. The barista tells her she has the date wrong | It is tomorrow's date. She does not correct it |
+| Traffic | She is stuck, late and mildly annoyed. The radio says there has been an accident at the checkpoint | She has already called ahead to say so |
+| A date | He is kind, and asks what she does. *Records.* His cousin was a constable at the checkpoint | She says the right words, a moment too soon. He does not call again |
+| A birthday | She brings a cake to a colleague's party that the colleague's son can eat, because of his allergy | Nobody had told her about the allergy, and the room goes quiet |
+| The funeral | The player knows her at once: it is the woman from the coffee shop | It seems to be a coincidence |
+| The last coffee | The card is full. She puts on the wren | The report is in her bag |
+
+**In play.** *Proposed:* small talk uses the same minigame as the insult match at the funeral, and she loses every time. Steeliea wins hers in front of the whole city.
+
+**What to keep to.** *Proposed:* the player should like her and want things to go well for her. Each scene is under a minute, has one clue, and says nothing about it. She does not laugh, since her first laugh belongs to a later story, and she shows no guilt, because she does not know that there is anything to feel. She is not named until the end.
 
 ---
 
@@ -3806,6 +3858,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 
 **LN26 — The double cross.** Rulings of the author. The larger villain who enlisted Tuiolet Hallowell to orchestrate the taking of Lycetta double-crossed the Hallowells right afterward by tipping off the Sareths that a Hallowell was behind it, and not which one. That is the hidden reason the Sareths sent Ilyas Tehrun to kill Auden Hallowell. It created a small civil war on the High Council, with Ilyas as the perfect unwitting weapon, and it settles what LN4 means for the High Council. LN4's quarrel over the pistols stands beside it. The outing is fixed: Tuiolet invited Lycetta, asked for few guards, and sent a note that she was ill, dated the day before. Lycetta knows who invited her and is the witness nobody has asked, because her family gave her out as dead; if Tuiolet learned that she was alive, she would send Dozo and Domo for her. Books V, VI and VIII.4.7.
 
+**LN27 — The day job.** Rulings of the author. The Veil orchestrated the events of the Ilyas story for the covert goals of the Crown, and the story is a lesson in what that looks like in human terms; in later stories and games the Veil are essentially the good people. Serin Veyra, Felia's handler, ran the case, as her day job. She is present at Auden Hallowell's funeral. From time to time the story jumps to slices of her life without saying what she does or whom she works for: a professional woman who seems lonely, who enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and find love, with tiny clues throughout. At the end she proves to have been the main villain the entire time, not out of malice or grand scheming but doing her job. The peacemaker is the larger villain of LN25 and LN26, who enlisted Tuiolet Hallowell and tipped off the Sareths. She is the Veil's unknowing weapon and does not know that the Veil exists. Her name and history are proposed. This replaces LN22's unnamed member of the High Council. Books V, VI, VIII.4.7 and VIII.4.8.
+
 ---
 
-# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; and who made the silver half of Steeliea's ear. Waiting on the author from LN19 [P] and LN20: the inspector's name; what his daughter's illness is and what she wants; who owns Kindley Acres, and whether the sixth man was really its hand; who the larger villain is, for whom Tuiolet arranged the taking of Lycetta (LN25), and whether it is they who gave Gobe\.Lynn the virus, which LN22 [P] gives to an unnamed member of the High Council; and why Tuiolet sent the warning.
+# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; and who made the silver half of Steeliea's ear. Waiting on the author from LN19 [P] and LN20: the inspector's name; what his daughter's illness is and what she wants; who owns Kindley Acres, and whether the sixth man was really its hand; and why Tuiolet sent the warning. From LN27: the peacemaker's name and history; whether her family is why the Razorgroves were shamed; whether the virus was the Veil's; the ending; and what Steeliea does if she learns whom she has been working for.

@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 89
+    "latest_ruling_sequence": 90
   },
   "cosmology": {
     "tiers": [
@@ -552,7 +552,8 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)"
+      "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)",
+      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; nobody in the story learns what she is (LN27)"
     },
     {
       "id": "echo",
@@ -1312,7 +1313,25 @@
       "grandfather": {
         "ref": "auden-hallowell"
       },
-      "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all, because the five Razor Owls among them knew of the warning (LN20, LN23)"
+      "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all, because the five Razor Owls among them knew of the warning (LN20, LN23)",
+      "worked_for": {
+        "ref": "corisande-sorrel"
+      }
+    },
+    {
+      "id": "corisande-sorrel",
+      "name": "Corisande Sorrel, the Peacemaker (placeholder name)",
+      "tag": "P",
+      "ruling": "LN27",
+      "status": {
+        "identity_status": "P",
+        "narrative_status": "P",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "elf",
+      "role": "Peacemaker to the High Council families; enlisted Tuiolet Hallowell and tipped off the Sareths; the Veil's unknowing weapon",
+      "knows": "Does not know that the Veil exists"
     },
     {
       "id": "dozo",
@@ -5789,6 +5808,22 @@
         "elven-council",
         "dozo",
         "domo"
+      ]
+    },
+    {
+      "id": "LN27",
+      "sequence": 90,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The Veil orchestrated the events of the Ilyas story for the covert goals of the Crown, and the story is a lesson in what that looks like in human terms; in later stories and games the Veil are essentially the good people. Serin Veyra, Felia's handler, ran the case, as her day job. She is present at Auden Hallowell's funeral. From time to time the story jumps to slices of her life without saying what she does or whom she works for: a professional woman who seems lonely, who enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and find love, with tiny clues throughout. At the end she proves to have been the main villain the entire time, not out of malice or grand scheming but doing her job. The peacemaker is the larger villain of LN25 and LN26, who enlisted Tuiolet Hallowell and tipped off the Sareths. She is the Veil's unknowing weapon and does not know that the Veil exists. Her name and history are proposed. This replaces LN22's unnamed member of the High Council. Books V, VI, VIII.4.7 and VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra",
+        "corisande-sorrel",
+        "tuiolet-hallowell",
+        "elven-council",
+        "ilyas-tehrun",
+        "long-night-inspector",
+        "felia-wynshade"
       ]
     }
   ],
