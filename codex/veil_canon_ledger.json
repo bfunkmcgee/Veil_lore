@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 105
+    "latest_ruling_sequence": 106
   },
   "cosmology": {
     "tiers": [
@@ -6014,6 +6014,17 @@
       "kind": "canon",
       "date": "2026-12-30",
       "decision": "Rulings of the author. While Serin takes a telephone call or the like, Barnaby Drath does one last unexpected clever thing that she does not catch, and it helps to establish the trail of bread crumbs that he follows later. His character partially resembles the human spirit. An elaborate system is at play in this world, of countless bureaucratic systems, corporate structures, greedy power brokers, shadowy intelligence agencies and powerful occult and supernatural forces, all doing things to bend the world to their visions of it, for all manner of good and bad reasons. His mind is complex and amazing, but his heart is simple. He takes simple joy in what he does, in the people he loves and in those around him, and his nature overcomes these vast obstacles through sheer human ability and pureness of heart and spirit. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-drath",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN43",
+      "sequence": 106,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves the card. While Serin is on the telephone Barnaby Drath asks the barista for a blank loyalty card and the loan of the date stamp, stamps it with her ten dates, and is back in his chair when she returns. He leaves himself a puzzle, because a message would be taken. In the scene the camera stays with her, and he is out of focus behind her at the counter; after her scenes have been played again the game plays one more, which is his. The Veil goes through his house, his office and his memory, and nobody thinks to ask the barista, who remembers it well: it was for a friend who was going to forget something. He orders only tea all through the game. At home, with his memory gone, his daughter finds the card in his coat and says that he does not drink coffee. He looks at ten coffees on ten days, says that he does not, and begins to smile. They could take what he knew, and not what he enjoys. Book VIII.4.7.",
       "affected_entities": [
         "barnaby-drath",
         "serin-veyra"
