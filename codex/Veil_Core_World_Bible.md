@@ -3377,13 +3377,13 @@ Nobody explains the joke (LN18).
 - **It answered Steeliea's favor.** It could find Lycetta at once because it had known where she was all along. Steeliea asked the culprit for help.
 - **It did the sum.** A rival to the Crown was broken without a war that might have killed thousands. A few people signed for it, and most of the Veil never knew.
 
-**Why, and how it was done [LN47, LN48, LN49].** It was a combined thing. A recent event, which the game shows, was about to give the High Council more power, and Serin used Sorrel to weaken it. The author leans to the power of money, made greater still on the back of Tuiolet Hallowell's breakthroughs in robotics and cybernetics. The Veil knew of Sorrel's corruption by the old god as well. The beauty of Serin's plot is that she moved all of these forces and problems so that they resolved themselves.
+**Why, and how it was done [LN47 to LN50].** It was a combined thing. A recent event, which the game shows, was about to give the High Council more power, and Serin used Sorrel to weaken it. The author leans to the power of money, made greater still on the back of Tuiolet Hallowell's breakthroughs in robotics and cybernetics. The Veil knew of Sorrel's corruption by the old god as well. The beauty of Serin's plot is that she moved all of these forces and problems so that they resolved themselves.
 
 **A hundred moves ahead [LN48].** This is a futuristic world, and machines are not quite commonplace in it but certainly exist, so there has to be something special about Tuiolet's. The Veil always works a hundred moves ahead. A development that at first seems innocuous can be to the Veil a ripple that upsets the balance of power a hundred years on. So what Serin was aiming at does not look like the start of an evil plot or of a grab for power. Only over a long span of time does the Veil see in it something that it does not want, and it makes the reveal at the end strike harder.
 
 **Almost boring [LN49].** The Veil's reasoning is nuanced, and it looks further ahead than a hundred years. What it turns on is a detail that is almost boring.
 
-*Proposed:*
+**Item four [LN50].** The author approves the joint, the meeting and what is said of them over the coffee.
 
 - **The coupling.** It is a small joint that lets the part of any machine fit any other. It is why Dozo and Domo come back every time, built again out of whatever is to hand, and how they fold into a chandelier, a sunhat and an umbrella. It takes to a living arm as well as to a machine. Nobody thinks of it as the invention, Tuiolet least of all, who is proud of the machines. The inspector has it in his hand at the funeral, when he mentions that the left hinge is sticking.
 - **The clause.** A patent in the Crown runs for the natural life of the inventor. It was written by people who lived to be seventy, and nobody has looked at it since. Tuiolet is an elf.
@@ -3391,10 +3391,6 @@ Nobody explains the joke (LN18).
 - **Why not change the clause.** Somebody would have to say why, and every elven house would read the reason and see what it had been missing.
 - **The committee.** A coupling is worth something only if everyone uses the same one. The Hallowells, who make things, and the Sareths, who move them, were to agree on it as the common standard, at a joint committee on couplings and fittings with Auden Hallowell in the chair, on the morning after the Long Night. It was item four. All that Serin needed was for two houses not to sit down in one room for a generation. By the time that anyone tries again there will be six other couplings.
 - **The notice.** *The meeting is postponed.* The player can see it from early on: on a board in the lobby of Hallowell Tower, on the radio while Serin sits in traffic, and at the funeral, where a man complains that he came in from out of town for it. It is dated the day before. It is one of the points that the inspector ties together.
-- **How she heard.** Lumen Vast's board is said to have a seat that is the Veil's (VII.4.4). It was a line in the minutes.
-- **Sorrel made the match.** The committee is her finest peace. It is how she came to be trusted in both houses at once.
-- **How each problem solves another.** Sorrel breaks the two houses. Ilyas breaks the Hallowells and is lost to the Sareths. Gobe\.Lynn, out of a grudge, turns the machines on the room in front of half of the committee, and nobody will vote for a Hallowell part after that. The Razor Owls die in the field. Sorrel shows herself in doing it, and Ilyas, Steeliea and the inspector deal with a god-touched woman whom the Veil never had to approach. Serin moved nobody. She found out what each of them wanted, and stood it in front of them.
-- **The date.** All of the paper in the case is dated the day before, and one page is not. On the form where Serin gives the date on which the harm begins, she has written A.V. 2680.
 - **She tells him.** He will not remember it, so over the last of the coffee she can answer him. He is the first person she has ever told the truth to about her work.
 
 > **Barnaby:** "All of this was to postpone a meeting."
@@ -3407,6 +3403,26 @@ Nobody explains the joke (LN18).
 > **Serin:** "Probably a problem."
 > **Barnaby:** "Probably."
 > **Serin:** "Sixty-one percent."
+
+**Why it came to her desk [LN50].** The consolidation of the elves' power and the corruption of an old god are reasons too. They look imminent and impressive, and it is explained later that threats of that kind are usually handled by lower means than putting Serin on them. The main reason that this case was raised to her desk was the joint, and the need for an elegant solution to it. The others were bonuses.
+
+*Proposed:*
+
+- **There is a department for that.** He asks about the rest of it as well.
+
+> **Barnaby:** "There was a god in that woman."
+> **Serin:** "Yes. We have a department for that."
+> **Barnaby:** "And the families?"
+> **Serin:** "There is one for that too."
+> **Barnaby:** "And the hinge?"
+> **Serin:** "That came to me."
+
+- **The slip.** In one of the longer scenes the case has a routing slip. The old god has gone to the Scarlet Inquisition, *local*. The Elven Council has gone to Raven, *routine*. The coupling has one name beside it and no order.
+- **Additional benefits.** Her report has a line for them. The greatest fight in the game is on it, in four words.
+- **How she heard.** Lumen Vast's board is said to have a seat that is the Veil's (VII.4.4). It was a line in the minutes.
+- **Sorrel made the match.** The committee is her finest peace. It is how she came to be trusted in both houses at once.
+- **How each problem solves another.** Sorrel breaks the two houses. Ilyas breaks the Hallowells and is lost to the Sareths. Gobe\.Lynn, out of a grudge, turns the machines on the room in front of half of the committee, and nobody will vote for a Hallowell part after that. The Razor Owls die in the field. Sorrel shows herself in doing it, and Ilyas, Steeliea and the inspector deal with a god-touched woman whom the Veil never had to approach. Serin moved nobody. She found out what each of them wanted, and stood it in front of them.
+- **The date.** All of the paper in the case is dated the day before, and one page is not. On the form where Serin gives the date on which the harm begins, she has written A.V. 2680.
 
 - **The piece that she did not place.** Everyone in it could be steered because everyone in it wanted something: money, a seat, revenge, their name back. The inspector wanted nothing but to understand it. He is in no one's plan, and it is why he is the one who sees it.
 
@@ -4052,6 +4068,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN48 — A hundred moves ahead.** Rulings of the author. The world is futuristic, and robots are perhaps not commonplace in it but definitely exist, so there has to be something more special about Tuiolet Hallowell's to justify the moves made over them. The Veil always operates a hundred moves ahead. A development that seems innocuous at first can be seen by the Veil as a ripple that could upset the balance of power a hundred years down the line. Part of it may make the reveal at the end more impactful: what Serin was targeting may not at first blush seem like the start of an evil plot or of a massive grab for power, and only on a long timeline does the Veil view it as something undesirable. This sets aside the contract for policing that was proposed beside LN47. What is special about the machines, and the sixth man's part in it, are proposed. Book VIII.4.7.
 
 **LN49 — Item four.** Ruling of the author. The Veil's reasoning has to be more nuanced, and to look further ahead, than people doing what well-mannered machines ask of them in a hundred years, and what it turns on is a detail that is almost boring. The manners as the reason, and the sixth man as Serin's target, which were proposed beside LN48, are set aside; he is the man of LN30 again. Proposed in their place: a coupling of Tuiolet Hallowell's, a patent that runs for the life of an inventor who is an elf, and a committee meeting that did not take place. Book VIII.4.7.
+
+**LN50 — Bonuses.** Rulings of the author. The coupling is the reason: Tuiolet Hallowell's joint, which lets the part of any machine fit any other; the patent that runs for the natural life of an inventor who is an elf; the forecast for about A.V. 2680, at sixty-one in a hundred; the committee that was to make it the common standard on the morning after the Long Night, item four, with Auden Hallowell in the chair; the notice that it is postponed; and what Serin Veyra tells Barnaby Drath of it over the coffee. The consolidation of the elves' power and the fight against an old god's corruption are also reasons, but it is explained later that such seemingly imminent and impressive threats are typically handled with lower means than having Serin work on them. The main reason that the case was escalated to her desk was the joints and the need for an elegant solution to that problem, and the others were just bonuses. Book VIII.4.7.
 
 ---
 

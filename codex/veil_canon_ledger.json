@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 112
+    "latest_ruling_sequence": 113
   },
   "cosmology": {
     "tiers": [
@@ -557,7 +557,7 @@
       "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
       "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)",
       "method_2321": "Moves forces and problems that already exist so that they resolve themselves (LN47)",
-      "motive_2321": "To weaken the High Council over an innocuous, almost boring detail that the Veil expects to upset the balance of power more than a hundred years on (LN47 to LN49)"
+      "motive_2321": "An elegant end to an almost boring problem: a coupling of Tuiolet Hallowell's, under a patent for the life of an elf, about to become the common standard. The power of the High Council and the old god's hold on Sorrel were bonuses (LN47 to LN50)"
     },
     {
       "id": "echo",
@@ -1299,7 +1299,8 @@
       "worked_for": {
         "ref": "corisande-sorrel"
       },
-      "species": "high elf"
+      "species": "high elf",
+      "invention": "A coupling that lets the part of any machine fit any other; she thinks that the machines are the invention (LN50)"
     },
     {
       "id": "corisande-sorrel",
@@ -6106,6 +6107,19 @@
       "affected_entities": [
         "serin-veyra",
         "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN50",
+      "sequence": 113,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The coupling is the reason: Tuiolet Hallowell's joint, which lets the part of any machine fit any other; the patent that runs for the natural life of an inventor who is an elf; the forecast for about A.V. 2680, at sixty-one in a hundred; the committee that was to make it the common standard on the morning after the Long Night, item four, with Auden Hallowell in the chair; the notice that it is postponed; and what Serin Veyra tells Barnaby Drath of it over the coffee. The consolidation of the elves' power and the fight against an old god's corruption are also reasons, but it is explained later that such seemingly imminent and impressive threats are typically handled with lower means than having Serin work on them. The main reason that the case was escalated to her desk was the joints and the need for an elegant solution to that problem, and the others were just bonuses. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "tuiolet-hallowell",
+        "barnaby-drath",
+        "corisande-sorrel"
       ]
     }
   ],
