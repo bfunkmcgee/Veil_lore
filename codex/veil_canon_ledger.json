@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 99
+    "latest_ruling_sequence": 100
   },
   "cosmology": {
     "tiers": [
@@ -1397,7 +1397,7 @@
         "unfiled": false
       },
       "species": "human",
-      "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night and meets Ilyas Tehrun in the Pit; not Emrys Ashcombe",
+      "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe",
       "household": "A grown daughter who has a mental illness, and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
       "era": "A.V. 2321",
@@ -5945,6 +5945,20 @@
       "decision": "Ruling of the author on the human inspector. Humans have short lives beside elves, and elves of all varieties, especially the longer-lived, always look down on humans as stupid. It is a stereotype with a basis in reality, since long lives give elves longer to acquire knowledge and wisdom. The inspector is an actual genius who knows many facts and many subjects. His quirky demeanor and his lack of any gloating or sense of superiority mask those abilities until circumstances push them to the surface. Elves find him very unsettling to talk to: they first treat him as any other human, and then he readily shows, without any seeming effort, that he is mentally on a par with most of them, and that his knowledge, intelligence, perceptiveness and ability are beyond most of them, which they have never had to deal with before. Book VI.",
       "affected_entities": [
         "long-night-inspector"
+      ]
+    },
+    {
+      "id": "LN37",
+      "sequence": 100,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The inspector eventually chases Ilyas Tehrun down into the Pit, where they unite, and he becomes a party member, as Steeliea is. There is a good deal of adventure through the Pit and back up through the city before everything is settled, so he has other facts and experiences to go on. The players first conquer Corisande Sorrel, who seems like the big villain. At the end, in what first feels like a feel-good scene, the inspector bumps into Serin Veyra at the coffee shop, and it seems a cute chance at romance for both quirky, likable characters. Part of the way through, he uses his genius to spot several innocuous things and suddenly puts the deeper plot together. Extended versions of her earlier scenes then play, which had seemed innocent, and the missing details expose her as the mastermind behind all of it. The feeling goes from cute to horror. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "long-night-inspector",
+        "serin-veyra",
+        "corisande-sorrel",
+        "ilyas-tehrun",
+        "steeliea-razorgrove"
       ]
     }
   ],
