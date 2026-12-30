@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 111
+    "latest_ruling_sequence": 112
   },
   "cosmology": {
     "tiers": [
@@ -557,7 +557,7 @@
       "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
       "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)",
       "method_2321": "Moves forces and problems that already exist so that they resolve themselves (LN47)",
-      "motive_2321": "To weaken the High Council over a development that looks innocuous and that the Veil expects to upset the balance of power a hundred years on (LN47, LN48)"
+      "motive_2321": "To weaken the High Council over an innocuous, almost boring detail that the Veil expects to upset the balance of power more than a hundred years on (LN47 to LN49)"
     },
     {
       "id": "echo",
@@ -6092,6 +6092,17 @@
       "kind": "canon",
       "date": "2026-12-30",
       "decision": "Rulings of the author. The world is futuristic, and robots are perhaps not commonplace in it but definitely exist, so there has to be something more special about Tuiolet Hallowell's to justify the moves made over them. The Veil always operates a hundred moves ahead. A development that seems innocuous at first can be seen by the Veil as a ripple that could upset the balance of power a hundred years down the line. Part of it may make the reveal at the end more impactful: what Serin was targeting may not at first blush seem like the start of an evil plot or of a massive grab for power, and only on a long timeline does the Veil view it as something undesirable. This sets aside the contract for policing that was proposed beside LN47. What is special about the machines, and the sixth man's part in it, are proposed. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN49",
+      "sequence": 112,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. The Veil's reasoning has to be more nuanced, and to look further ahead, than people doing what well-mannered machines ask of them in a hundred years, and what it turns on is a detail that is almost boring. The manners as the reason, and the sixth man as Serin's target, which were proposed beside LN48, are set aside; he is the man of LN30 again. Proposed in their place: a coupling of Tuiolet Hallowell's, a patent that runs for the life of an inventor who is an elf, and a committee meeting that did not take place. Book VIII.4.7.",
       "affected_entities": [
         "serin-veyra",
         "tuiolet-hallowell"
