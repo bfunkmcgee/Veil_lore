@@ -2971,12 +2971,16 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
 
-**How she is seen [LN56].** All elves look on her with respect and reverence. Her station is high, and she is never taken for the help. She gives off warmth and security. The player first meets her at Tuiolet's masked ball, in a cinematic entrance, and nobody explains who she is (LN54). She takes Ilyas's arm when a guard is about to unmask him, and walks him safely across the floor. *When did you last eat?* she asks. *Somebody asked me to dinner tonight*, he says. *I couldn't...* *...stay*, she says. *I know, dear.*
+**How she is seen [LN56].** All elves look on her with respect and reverence. Her station is high, and she is never taken for the help. She gives off warmth and security. The player first meets her at Tuiolet's masked ball, in a cinematic entrance, and nobody explains who she is (LN54).
+
+**The grand entrance [LN57].** The dance has just ended and the light is red. The grand door opens at the top of the staircase and the band stops. *Honored guests*, says the band leader. *The Peacemaker.* She comes out alone in her mourning, Tuiolet curtsies to the floor, and as she comes down the stair the light turns to gold ahead of her and the whole room kneels. Steeliea bows her head and means it. *Up, up, all of you*, she says. *You'll ruin your knees.* She stops between two old lords who are not speaking, and puts the hand of one in the hand of the other. Nobody in the room thinks to offer her a chair.
+
+**The walk [LN56].** She takes Ilyas's arm when a guard is about to unmask him, and walks him safely across the floor. *When did you last eat?* she asks. *Somebody asked me to dinner tonight*, he says. *I couldn't...* *...stay*, she says. *I know, dear.*
 
 **Why nobody sees her.** They bow to her, and the high families have never offered her a seat, and have never noticed that they did not. It does not occur to them that she could want anything. The Veil's file has her as harmless, in the families' own words. Serin is the one who read further.
 
@@ -6008,6 +6012,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN55 — She told both sides.** The author approves who warned Auden Hallowell. It was Corisande Sorrel. As a friend to both houses she told him that the Sareths might send someone, and it was true. He felt safe behind the men he had paid and did not cancel the ball. It answers the question that Barnaby Huckle carries away from the field. Books VI and VIII.4.6.
 
 **LN56 — The whole room bows.** Rulings of the author on the prologue. Corisande Sorrel has a cinematic introduction at the masked ball that exudes warmth and security. She is viewed with respect and reverence by all elves and has a high station, and is not viewed as help. Her walk across the floor on Ilyas Tehrun's arm is approved. So are the table laid for two with its empty vase, which he passes in the dining room of the Lantern, and Auden Hallowell's plea that he has a committee in the morning. Books VI and VIII.4.6.
+
+**LN57 — The grand entrance.** The author approves Corisande Sorrel's introduction. At Tuiolet Hallowell's masked ball she comes through the grand door at the top of the staircase, announced only as the Peacemaker, and the whole room kneels as she comes down. It is the cinematic introduction that she needed. Book VI.
 
 ---
 

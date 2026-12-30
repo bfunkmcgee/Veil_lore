@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 119
+    "latest_ruling_sequence": 120
   },
   "cosmology": {
     "tiers": [
@@ -6193,6 +6193,17 @@
       "affected_entities": [
         "corisande-sorrel",
         "auden-hallowell"
+      ]
+    },
+    {
+      "id": "LN57",
+      "sequence": 120,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves Corisande Sorrel's introduction. At Tuiolet Hallowell's masked ball she comes through the grand door at the top of the staircase, announced only as the Peacemaker, and the whole room kneels as she comes down. It is the cinematic introduction that she needed. Book VI.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "tuiolet-hallowell"
       ]
     }
   ],
