@@ -5169,7 +5169,7 @@ Nobody explains the joke (LN18).
 ### VIII.4.7 The Hand Above Tuiolet [P — LN22]
 *Proposed throughout, and waiting for the author's word. He has asked for signs that lead in time to a larger villain than Tuiolet Hallowell. What is ruled about the virus and Gobe\.Lynn is in Book VI (LN21).*
 
-**Tuiolet's part.** She was the go-between. She put Gobe\.Lynn and the Razor Owls together on behalf of someone else, and took it for a ransom job that would embarrass the Sareths. When Lycetta was found green for good, she saw what she had helped to do. She warned Gobe\.Lynn of the raid so that they could not be caught and name her, sent the five who knew of the warning to die in the field (LN23), and wanted her grandfather dead because she had been promised his seat on the High Council.
+**Tuiolet's part.** She was the go-between. She put Gobe\.Lynn and the Razor Owls together on behalf of someone else, and took it for a ransom job that would embarrass the Sareths. When she heard of the raid she warned Gobe\.Lynn, so that they could not be caught and name her. Then Lycetta was found green, and for good, and she saw what she had helped to do. She sent the five who knew of the warning to die in the field (LN23), and wanted her grandfather dead because she had been promised his seat on the High Council.
 
 **The one above her.** A member of the High Council, not yet seen or named, who had the virus put into Gobe\.Lynn's hands and let them believe that it would wear off. One needle brought down three houses: the Sareths lost a daughter, the Hallowells lost Auden, and a Razorgrove took the blame. Tuiolet is being set up to take the next share of it, as Steeliea was.
 
