@@ -2998,7 +2998,7 @@ Human; an inspector of the Eclipsera Constabulary in A.V. 2321, quirky and a gen
 
 *Proposed:*
 
-- **The telephone.** He does not leave her alone. A neighbor sits with her when he is out, and wherever he is he finds a telephone at her bedtime, and they check the locks together down the line: lift, push, then turn. He does it in the Pit too, with Ilyas waiting. By the end the player knows the door as well as they do.
+- **The telephone.** Wherever he is, he finds a telephone at her bedtime, and they check the locks together down the line: lift, push, then turn. He does it in the Pit too, with Ilyas waiting. By the end the player knows the door as well as they do.
 - **What he is asking.** The Veil took Felia when she was three. When he asks Serin about his daughter over the coffee, he is asking that she not be taken.
 - **Later.** She is eighteen in Felia's story, and in her thirties by Arc II, about the age that he is here. Wren Callis, whom he takes as an apprentice, is fourteen.
 
@@ -4006,4 +4006,4 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 
 ---
 
-# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; and who made the silver half of Steeliea's ear. Waiting on the author from LN19 [P] and LN20: the name of Barnaby Drath's daughter, and who and where her mother is; who owns Kindley Acres; and why Tuiolet sent the warning. From LN27: the peacemaker's name and history; whether her family is why the Razorgroves were shamed; whether the virus was the Veil's; the ending; and what Steeliea does if she learns whom she has been working for.
+# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; and who made the silver half of Steeliea's ear. Waiting on the author from LN19 [P] and LN20: the name of Barnaby Drath's daughter; who owns Kindley Acres; and why Tuiolet sent the warning. From LN27: the peacemaker's name and history; whether her family is why the Razorgroves were shamed; whether the virus was the Veil's; the ending; and what Steeliea does if she learns whom she has been working for.
