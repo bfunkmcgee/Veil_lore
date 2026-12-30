@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 87
+    "latest_ruling_sequence": 88
   },
   "cosmology": {
     "tiers": [
@@ -1265,7 +1265,8 @@
       "taken_by": {
         "ref": "razor-owls"
       },
-      "only_victim": "No other elf was turned green, and there is no string of taken or missing elves (LN21)"
+      "only_victim": "No other elf was turned green, and there is no string of taken or missing elves (LN21)",
+      "how_taken": "Tuiolet Hallowell used her inside connections so that she could be reached, with as little security as possible (LN25)"
     },
     {
       "id": "gobe-lynn",
@@ -1301,7 +1302,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Granddaughter of Auden Hallowell; behind the warning of Steeliea's raid that reached Gobe.Lynn, for a purpose not yet known; suspected of it by Steeliea and not proven",
+      "role": "Granddaughter of Auden Hallowell; arranged the taking of Lycetta from the inside for a larger villain not yet named (LN25), and sent the warning of Steeliea's raid that reached Gobe.Lynn (LN23); suspected of the warning by Steeliea and not proven",
       "affiliation": {
         "ref": "elven-council"
       },
@@ -1974,7 +1975,10 @@
         "unfiled": false
       },
       "allegiance": "none (a street gang that takes paid work)",
-      "notes": "Dockside street gang of Eclipsera; took Lycetta for Gobe.Lynn, who was warned of Steeliea Razorgrove's raid, pulled five of them out and left the rest to die; those five, dressed as field hands, died in the field on the Long Night, paid by Tuiolet Hallowell because of what they knew; the gang later moved stolen medical crates through Dock Tunnel B-12"
+      "notes": "Dockside street gang of Eclipsera; took Lycetta for Gobe.Lynn, who was warned of Steeliea Razorgrove's raid, pulled five of them out and left the rest to die; those five, dressed as field hands, died in the field on the Long Night, paid by Tuiolet Hallowell because of what they knew; the gang later moved stolen medical crates through Dock Tunnel B-12",
+      "inside_help": {
+        "ref": "tuiolet-hallowell"
+      }
     }
   ],
   "systems": {
@@ -5750,6 +5754,20 @@
         "dozo",
         "domo",
         "steeliea-razorgrove"
+      ]
+    },
+    {
+      "id": "LN25",
+      "sequence": 88,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on Tuiolet Hallowell's part in the taking of Lycetta. She was arranging the kidnapping for a larger villain, who is not yet named. A street gang like the Razor Owls could take a Sareth at all only because Tuiolet used her inside connections to set up the conditions: as little security as possible, and inside information that let the Owls take her with ease. The author's idea of how, not yet fixed, is a social outing that Tuiolet set up between herself and Lycetta. This settles what LN24 left open about her part. Who the larger villain is stays open; LN22 proposes it. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "lycetta",
+        "razor-owls",
+        "gobe-lynn",
+        "sareth-family"
       ]
     }
   ],
