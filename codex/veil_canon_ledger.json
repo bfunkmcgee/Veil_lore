@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 80
+    "latest_ruling_sequence": 81
   },
   "cosmology": {
     "tiers": [
@@ -1294,6 +1294,42 @@
       },
       "grandfather": {
         "ref": "auden-hallowell"
+      }
+    },
+    {
+      "id": "dozo",
+      "name": "Dozo",
+      "tag": "R",
+      "ruling": "LN18",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "role": "Machine; bodyguard and enforcer to Tuiolet Hallowell, always met beside Domo",
+      "look": "Broad; slatted armor, tusks, flat gilt horns; a long curved blade with an edge of plasma",
+      "state": "Rebuilt after each defeat, with the repairs showing",
+      "built_by": {
+        "ref": "tuiolet-hallowell"
+      }
+    },
+    {
+      "id": "domo",
+      "name": "Domo",
+      "tag": "R",
+      "ruling": "LN18",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "role": "Machine; bodyguard and enforcer to Tuiolet Hallowell, always met beside Dozo",
+      "look": "Tall and lean; a ribbed hood, needle horns, cable-wound limbs; a glaive with an edge of plasma",
+      "state": "Rebuilt after each defeat, with the repairs showing",
+      "built_by": {
+        "ref": "tuiolet-hallowell"
       }
     }
   ],
@@ -5541,6 +5577,18 @@
         "brukk-meshan",
         "aurel-strand",
         "dray-cross"
+      ]
+    },
+    {
+      "id": "LN18",
+      "sequence": 81,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Dozo and Domo are two machines, tall, armored and built for killing, made by Tuiolet Hallowell and kept as her bodyguards and enforcers. Dozo carries a long curved blade and Domo a glaive, steel weapons with edges of plasma. They speak with perfect courtesy, Dozo asking and Domo thanking, whatever they have been sent to do. They are recurring characters. Beaten, they are not finished: Tuiolet recovers and rebuilds them between appearances, and the repairs show. Wherever they are met they were there first, disguised as something ridiculous; the disguise comes before a fight and never after one. They were first met on the Long Night of A.V. 2321, hanging over the ballroom of her masked ball as two great chandeliers. The meaning of their names is a joke left for the reader and is never explained in the world.",
+      "affected_entities": [
+        "dozo",
+        "domo",
+        "tuiolet-hallowell"
       ]
     }
   ],
