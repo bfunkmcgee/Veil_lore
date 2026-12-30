@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 91
+    "latest_ruling_sequence": 92
   },
   "cosmology": {
     "tiers": [
@@ -5832,6 +5832,16 @@
       "kind": "canon",
       "date": "2026-12-30",
       "decision": "Rulings of the author on the woman at Perch Coffee (LN27). Her scenes are tied together by a Perch loyalty card: each scene is one coffee and one stamp, each stamp falls on a step of the case, and the full card earns the charm of Pip the wren that she still wears in Felia's story. The coffee with tomorrow's date, the traffic, the date with the constable's cousin, and her being recognized at the funeral stand as scenes. Her small talk uses the same minigame as Steeliea's insult match, and she loses every time. The player should like her; each scene is under a minute, follows something loud and never hints that it matters; and she does not laugh. The peacemaker's name and history and the ending stay proposed. Book VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN29",
+      "sequence": 92,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on where the woman at Perch Coffee comes in. She is not the game's first scene, which would be too odd. After a run of extreme and slightly stereotypical action scenes there is an inexplicable scene of this odd but very average seeming woman, and over time the audience comes to root for her as she tries to make her way through her mundane seeming life. Book VIII.4.8.",
       "affected_entities": [
         "serin-veyra"
       ]

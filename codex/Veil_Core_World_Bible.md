@@ -3338,14 +3338,16 @@ She pauses before it. It is the only time she hesitates in the game.
 
 **What Ilyas finds out.** *Proposed:* the Sareths told him that the tower was business, a matter of pistols in their streets. When he meets Lycetta in the Pit he learns that he killed a man over her, that she was alive all the while, and that the family knew it. They did not send him for love of her. They sent him because they had been insulted.
 
-**The end.** *Proposed:* Serin files one page. *Objective met. Losses negligible.* Ilyas is a line in it. The farm hand in the field is one laborer, with his name spelled wrong. Everything in it is true, because the first document she ever falsifies is the one that clears Felia, four years later (CR1). One line has no reason given: she recommends that Lycetta be left alive. She turns off the lamp and goes home, where Felia, who is eighteen, asks how her day was. *Uneventful.* Then it is early morning at the inspector's house. He comforts his daughter and feeds the dog, as in his first scene, and remembers nothing. His daughter remembers, and because of her illness nobody believes her.
+**The end.** *Proposed:* Serin files one page. *Objective met. Losses negligible.* Ilyas is a line in it. The farm hand in the field is one laborer, and his name is spelled wrong until she corrects it (VIII.4.8). Everything in it is true, because the first document she ever falsifies is the one that clears Felia, four years later (CR1). One line has no reason given: she recommends that Lycetta be left alive. She turns off the lamp and goes home, where Felia, who is eighteen, asks how her day was. *Uneventful.* Then it is early morning at the inspector's house. He comforts his daughter and feeds the dog, as in his first scene, and remembers nothing. His daughter remembers, and because of her illness nobody believes her.
 
 **Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here.
 
-### VIII.4.8 The Woman at Perch Coffee [LN27, LN28]
+### VIII.4.8 The Woman at Perch Coffee [LN27, LN28, LN29]
 *The author's design. What is marked as proposed waits for his word.*
 
 From time to time, and without warning, the story jumps to the life of a woman the audience does not know. It is never said what she does or whom she works for. She is a professional woman who seems lonely. She enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and to find love. There are tiny clues throughout. At the end of a story about remarkable and fantastic people she turns out to have been the main villain the entire time: no malice and no grand scheme, a woman doing her job and plodding along.
+
+**Where she comes in [LN29].** Not first. The game opens on Ilyas and runs through its extreme and slightly stereotypical action, and then there is an inexplicable scene of an odd but very average woman. Over time the audience comes to root for her as she tries to make her way through a mundane life. *Proposed:* her first scene is straight after the fall. He vows to come back *for every last one of them* and lands in the hay, and the next thing anybody says is *Name for the cup?*
 
 **The loyalty card [LN28].** Each of her scenes is one coffee and one stamp on a Perch card, and each stamp falls on a step of the case. The last one fills the card, and the prize is a charm of Pip the wren. It is the bracelet she still wears in Felia's story.
 
@@ -3354,7 +3356,7 @@ From time to time, and without warning, the story jumps to the life of a woman t
 | Scene | What we see | The clue |
 | --- | --- | --- |
 | Coffee | She fills in a form at the counter. The barista tells her she has the date wrong | It is tomorrow's date. She does not correct it |
-| Traffic | She is stuck, late and mildly annoyed. The radio says there has been an accident at the checkpoint | She has already called ahead to say so |
+| Traffic | She is stuck, late and mildly annoyed. Then the radio says that the road ahead is closed: the war between the houses has come into the street | She called ahead to say that she would be late before it happened |
 | A date | He is kind, and asks what she does. *Records.* His cousin was a constable at the checkpoint | She says the right words, a moment too soon. He does not call again |
 | A birthday | She brings a cake to a colleague's party that the colleague's son can eat, because of his allergy | Nobody had told her about the allergy, and the room goes quiet |
 | The funeral | The player knows her at once: it is the woman from the coffee shop | It seems to be a coincidence |
@@ -3365,6 +3367,8 @@ From time to time, and without warning, the story jumps to the life of a woman t
 **What to keep to [LN28].** The player should like her and want things to go well for her. Each scene is under a minute, has one clue, and says nothing about it. She does not laugh, since her first laugh belongs to a later story, and she shows no guilt, because she does not know that there is anything to feel. She is not named until the end.
 
 **Her name.** *Proposed:* at her first coffee the barista asks for a name for the cup. She asks whether it is required, and says that she will be standing here, so he writes *Here*. It is what they call her at the counter from then on. At the last coffee he asks again, and she says *Serin*.
+
+**The barista.** *Proposed:* he is the nearest she comes to a friend, and the audience wants it for her. Late in the story he is away for a few days. His brother has died, an accident on a farm. He is the sixth man's brother. She has the report in her bag with *one laborer* in it, and the name spelled wrong. At her first coffee she was told that a date was wrong, thanked him and did not change it. This time she uncaps her pen and puts the name right. She could not say why.
 
 ---
 
@@ -3863,6 +3867,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN27 — The day job.** Rulings of the author. The Veil orchestrated the events of the Ilyas story for the covert goals of the Crown, and the story is a lesson in what that looks like in human terms; in later stories and games the Veil are essentially the good people. Serin Veyra, Felia's handler, ran the case, as her day job. She is present at Auden Hallowell's funeral. From time to time the story jumps to slices of her life without saying what she does or whom she works for: a professional woman who seems lonely, who enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and find love, with tiny clues throughout. At the end she proves to have been the main villain the entire time, not out of malice or grand scheming but doing her job. The peacemaker is the larger villain of LN25 and LN26, who enlisted Tuiolet Hallowell and tipped off the Sareths. She is the Veil's unknowing weapon and does not know that the Veil exists. Her name and history are proposed. This replaces LN22's unnamed member of the High Council. Books V, VI, VIII.4.7 and VIII.4.8.
 
 **LN28 — The loyalty card.** Rulings of the author on the woman at Perch Coffee (LN27). Her scenes are tied together by a Perch loyalty card: each scene is one coffee and one stamp, each stamp falls on a step of the case, and the full card earns the charm of Pip the wren that she still wears in Felia's story. The coffee with tomorrow's date, the traffic, the date with the constable's cousin, and her being recognized at the funeral stand as scenes. Her small talk uses the same minigame as Steeliea's insult match, and she loses every time. The player should like her; each scene is under a minute, follows something loud and never hints that it matters; and she does not laugh. The peacemaker's name and history and the ending stay proposed. Book VIII.4.8.
+
+**LN29 — Where she comes in.** Ruling of the author on where the woman at Perch Coffee comes in. She is not the game's first scene, which would be too odd. After a run of extreme and slightly stereotypical action scenes there is an inexplicable scene of this odd but very average seeming woman, and over time the audience comes to root for her as she tries to make her way through her mundane seeming life. Book VIII.4.8.
 
 ---
 
