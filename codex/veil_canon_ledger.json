@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 92
+    "latest_ruling_sequence": 93
   },
   "cosmology": {
     "tiers": [
@@ -553,7 +553,8 @@
         "unfiled": false
       },
       "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)",
-      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; nobody in the story learns what she is (LN27)"
+      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; nobody in the story learns what she is (LN27)",
+      "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)"
     },
     {
       "id": "echo",
@@ -5844,6 +5845,17 @@
       "decision": "Ruling of the author on where the woman at Perch Coffee comes in. She is not the game's first scene, which would be too odd. After a run of extreme and slightly stereotypical action scenes there is an inexplicable scene of this odd but very average seeming woman, and over time the audience comes to root for her as she tries to make her way through her mundane seeming life. Book VIII.4.8.",
       "affected_entities": [
         "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN30",
+      "sequence": 93,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The barista's brother is the real farm hand killed in the field. By the end of a first play through, when the connection is known, it shows how cold and merciless Serin Veyra is about her work: she knows that her plans killed his brother and does not care in the slightest. She is totally emotionally detached from the consequences of her work, not because she is a bad person, but because it is the only way to mentally do that job. She feels nothing for the brother, but she is upset when the barista is not at work, because that interaction takes place outside her job and she therefore allows herself to feel it. This settles the sixth man of LN19 as a real farm hand. Book VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra",
+        "felia-wynshade"
       ]
     }
   ],
