@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 97
+    "latest_ruling_sequence": 98
   },
   "cosmology": {
     "tiers": [
@@ -5921,6 +5921,19 @@
         "ilyas-tehrun",
         "qadir-mell",
         "long-night-inspector"
+      ]
+    },
+    {
+      "id": "LN35",
+      "sequence": 98,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author, confirming what was proposed beside LN34. Ilyas has the flower on the lining of his coat beside the grenade. He carries Qadir across the street out of reach of the blast before he lays it in his mouth, and throws the grenade without looking because he cannot look. Others take the flower for a killer's signature, and the inspector takes it for grief, and learns from it that the killer was not born in the Crown. A second flower is in Qadir's breast pocket: each of them had come ready to set the other free. The inspector carries it into the Pit and lays it in front of Ilyas, who keeps it for the man in white. Whether the same flower, or an empty vase, stands on the table that Qadir set is open. Book VIII.4.6.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "qadir-mell",
+        "long-night-inspector",
+        "man-in-white"
       ]
     }
   ],
