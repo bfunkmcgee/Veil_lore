@@ -2914,12 +2914,14 @@ Her family abandoned her rather than suffer the indignity of a green-skinned elf
 
 She is the only one. No other elf was turned green, and there is no string of taken or missing elves behind her (LN21).
 
-## Gobe\.Lynn [R — LN14, LN20, LN21, LN23]
+## Gobe\.Lynn [R — LN14, LN20, LN21, LN23, LN24]
 An enigmatic and famous goblin hacker and terrorism broker, who worked through an organized group of human criminals, the **Razor Owls** (LN20), to take Lycetta. Gobe\.Lynn was not there when Steeliea's team came, as expected, and the Council's resources could neither find nor apprehend the goblin afterward. One broker, and not the species (TR2).
 
 **The stunt [LN21].** Turning a High Council daughter green was Gobe\.Lynn's own idea, and in their eyes an act of social justice: a way to shame the elves in public. Mischief and mayhem with a social slant is their calling card. They got the virus from someone else, and had no idea that it was permanent. It shocked them that it was, and it shocked them again that her family then threw Lycetta away.
 
 **The warning [LN23].** Word reached Gobe\.Lynn that Steeliea's team was coming. They pulled five of the Razor Owls out and left the rest to die.
+
+**The grudge [LN24].** The raid cost Gobe\.Lynn the ransom, and the stunt never came to anything. In their mind Tuiolet Hallowell set it up that way. They do not know of Steeliea's connection to the Veil, which is how the girl was really found, and they assume that Tuiolet tipped Steeliea off. On the Long Night they hacked Dozo and Domo in the middle of the ballroom fight: a playful piece of sabotage, and a message that Tuiolet is not safe from them even behind bodyguards she built with her own hands.
 
 **What they are [LN21].** The cause does not make them good. Gobe\.Lynn is a self-serving criminal, not above kidnapping and murder to further their own aims, and is written as one.
 
@@ -2931,12 +2933,12 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **The field [LN20, LN23].** She paid the men who met Ilyas Tehrun in the field on the Long Night. She knew that he would kill them all, and she wanted the five Razor Owls among them dead because of what they knew: that there had been a warning, and who it could be traced to.
 
-## Dozo and Domo [R — LN18, LN20]
+## Dozo and Domo [R — LN18, LN20, LN24]
 Two machines, tall, armored and built for killing. **Tuiolet Hallowell** made them and keeps them as her bodyguards and enforcers. **Dozo** is the broad one, in slatted armor with tusks and flat gilt horns, and carries a long curved blade. **Domo** is the lean one, hooded, with horns like needles, and carries a glaive. Both weapons are steel with an edge of plasma.
 
 They have beautiful manners. Dozo asks and Domo thanks, whatever they have been sent to do: *Please expose your neck and arteries for a painless demise. Thank you for your cooperation in your annihilation.* Nobody in the world remarks on what their names mean.
 
-**They come back.** Beaten, they are not finished. Tuiolet recovers them and builds them again, and the repairs show. **They are there first.** Wherever they are met, they were already in the room, disguised as something ridiculous. The disguise comes before a fight and never after one, though they may also be in disguise where no fight follows (LN20). They were first met on the Long Night of A.V. 2321, hanging over the ballroom of Tuiolet's masked ball as two great chandeliers.
+**They come back.** Beaten, they are not finished. Tuiolet recovers them and builds them again, and the repairs show. **They are there first.** Wherever they are met, they were already in the room, disguised as something ridiculous. The disguise comes before a fight and never after one, though they may also be in disguise where no fight follows (LN20). They were first met on the Long Night of A.V. 2321, hanging over the ballroom of Tuiolet's masked ball as two great chandeliers. In the fight that followed Gobe\.Lynn hacked them, to sabotage Tuiolet and to show her that they could (LN24).
 
 ## The Long Night's Inspector [P — LN19]
 *The author's design, not yet confirmed and not yet named; what was added beside it is marked as proposed. He is not Emrys Ashcombe, whom Kestrel Squad calls the Inspector.*
@@ -5142,7 +5144,7 @@ Amri Seln is Ilyas's partner in the skirmish lab and has no part in the story; D
 - **One of them has a gang tattoo.** The inspector digs into who they were. All but one prove to be known criminals, and the local farm company, **Kindley Acres**, has no record of them as employees.
 - *Proposed:* what he concludes about the man who killed them stays small at first. It was one man, with a strange blade, and these six were waiting for him. Who told Hallowell he was coming is the question he carries away.
 
-**Who the five were [LN20, LN23].** **Razor Owls** (Book VI), who had taken Lycetta for Gobe\.Lynn. When the warning of Steeliea's raid came, Gobe\.Lynn pulled these five out and left the rest to die. Tuiolet Hallowell paid them to attack Ilyas, knowing they would all die, because of what they knew about that warning (LN23). The Driver's line in the field, *Hallowell's paying*, is true, and the Hallowell is not the one Ilyas thinks. So the inspector's dead field hands and Steeliea's question are one mystery. *Proposed:* the tattoo is a small owl; Gobe\.Lynn holds the five against Tuiolet; and Ilyas, the Sareths' own man, never learns that he killed the men who took the Sareths' daughter.
+**Who the five were [LN20, LN23].** **Razor Owls** (Book VI), who had taken Lycetta for Gobe\.Lynn. When the warning of Steeliea's raid came, Gobe\.Lynn pulled these five out and left the rest to die. Tuiolet Hallowell paid them to attack Ilyas, knowing they would all die, because of what they knew about that warning (LN23). The Driver's line in the field, *Hallowell's paying*, is true, and the Hallowell is not the one Ilyas thinks. So the inspector's dead field hands and Steeliea's question are one mystery. *Proposed:* the tattoo is a small owl; and Ilyas, the Sareths' own man, never learns that he killed the men who took the Sareths' daughter.
 
 **The sixth man.** *Proposed:* a real farm hand, paid a day's wage to open the gate and make the others look right. **Kindley Acres**, the farm company (LN20), denies him too, and his widow has the pay slips. The company is a Lumen Vast business, as Hallowell Arms is (VII.4.4). The inspector is the one who has to tell the family.
 
@@ -5182,7 +5184,9 @@ Nobody explains the joke (LN18).
 - **The needle.** Gobe\.Lynn signs everything they do, and the injector is not signed. They are a hacker and Tuiolet builds machines, so somebody else made what was in it. AstraCore, whose barcodes are on the crates the Razor Owls later carry, would fit.
 - **The funeral.** Tuiolet holds in her rage because of one mourner and not because of the crowd, and the inspector sees whom she looks at.
 - **The warning.** At the ball Steeliea suspects Tuiolet of one thing only, the warning of her raid (LN16), and says no more than that someone knew she was coming. The five in the field are how it can be proved (LN23).
-- **Gobe\.Lynn.** They were lied to and used, and want whoever did it. It is pride and not remorse, so they may be of use to Ilyas or to the inspector and are never safe to trust.
+- **Two halves of one mistake.** Steeliea suspects that Tuiolet warned Gobe\.Lynn, and she is right. Gobe\.Lynn is sure that Tuiolet tipped off Steeliea, and they are wrong (LN24). Steeliea could put them right, but only by giving away her tie to the Veil. Tuiolet's own warning is what convicts her in Gobe\.Lynn's eyes: she knew of the raid, so she must have arranged it.
+- **The message.** The machines' light turns green and their eyes yellow under the hack, which are Lycetta's colors. Tuiolet has left the ballroom by then, so she finds the message when she rebuilds them: Dozo says *Please settle your debts*, and Domo says *Thank you for nothing*.
+- **Gobe\.Lynn.** They are angry with the wrong person. Whoever gave them the virus lied to them, and once they see that, they will want the one above Tuiolet instead. It is pride and not remorse, so they may be of use to Ilyas or to the inspector and are never safe to trust.
 
 **Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here.
 
@@ -5674,6 +5678,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 
 **LN23 — The warning, and why the five had to die.** Rulings of the author. Gobe\.Lynn was warned that Steeliea Razorgrove's team was coming for Lycetta, pulled five of the Razor Owls out and left the rest to die. That is why the five in the field were not there for the raid (LN20). Tuiolet Hallowell wanted those five killed because of what they knew: that there had been a warning, and who it could be traced to. It follows that the warning was Tuiolet's, which settles that much of LN16. Steeliea still has it only as a suspicion, and says no more at the ball than that someone knew she was coming. Why Tuiolet sent it is unruled; LN22 proposes a reason. Books VI, VIII.4.6 and VIII.4.7.
 
+**LN24 — Why Gobe\.Lynn hacks the machines.** Ruling of the author on why Gobe\.Lynn hacks Dozo and Domo during the ballroom fight. Gobe\.Lynn is angry with Tuiolet Hallowell because in their mind she set things up so that they did not get the ransom, and so that their social justice stunt never materialized. They are unaware of Steeliea Razorgrove's connection to the Veil, and assume that Tuiolet tipped Steeliea off. The hack is a way to sabotage Tuiolet playfully, and a message that she is not safe from them even with bodyguards made by her own hand. They are wrong about her: the Veil found the girl (LN14), and the warning that Tuiolet did send went to Gobe\.Lynn (LN23). It follows that the two had dealings over the kidnapping; what exactly her part was is still open, and LN22 proposes it. Books VI and VIII.4.7.
+
 ---
 
-# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4). Waiting on the author from LN19 [P] and LN20: the inspector's name; what his daughter's illness is and what she wants; who owns Kindley Acres, and whether the sixth man was really its hand; why Tuiolet sent the warning, and whether she was a go-between in the taking of Lycetta; and who gave Gobe\.Lynn the virus, which LN22 [P] gives to an unnamed member of the High Council.
+# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4). Waiting on the author from LN19 [P] and LN20: the inspector's name; what his daughter's illness is and what she wants; who owns Kindley Acres, and whether the sixth man was really its hand; why Tuiolet sent the warning, and what exactly her part was in the taking of Lycetta, since LN24 has Gobe\.Lynn hold her to a bargain over it; and who gave Gobe\.Lynn the virus, which LN22 [P] gives to an unnamed member of the High Council.

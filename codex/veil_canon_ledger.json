@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 86
+    "latest_ruling_sequence": 87
   },
   "cosmology": {
     "tiers": [
@@ -1287,7 +1287,8 @@
       "calling_card": "Mischief and mayhem with a social slant (LN21)",
       "nature": "A self-serving criminal, not above kidnapping and murder to further their own aims, whatever the cause (LN21)",
       "knows": "Got the virus from someone else and did not know it was permanent; shocked that it was, and that Lycetta was then thrown away (LN21)",
-      "warned": "Warned that Steeliea's team was coming; pulled five of the Razor Owls out and left the rest to die (LN23)"
+      "warned": "Warned that Steeliea's team was coming; pulled five of the Razor Owls out and left the rest to die (LN23)",
+      "grudge": "Believes Tuiolet Hallowell tipped off Steeliea and so cost them the ransom and the stunt; does not know of Steeliea's connection to the Veil (LN24)"
     },
     {
       "id": "tuiolet-hallowell",
@@ -1326,7 +1327,10 @@
       "built_by": {
         "ref": "tuiolet-hallowell"
       },
-      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)"
+      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)",
+      "hacked_by": {
+        "ref": "gobe-lynn"
+      }
     },
     {
       "id": "domo",
@@ -1345,7 +1349,10 @@
       "built_by": {
         "ref": "tuiolet-hallowell"
       },
-      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)"
+      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)",
+      "hacked_by": {
+        "ref": "gobe-lynn"
+      }
     },
     {
       "id": "long-night-inspector",
@@ -5729,6 +5736,20 @@
         "tuiolet-hallowell",
         "steeliea-razorgrove",
         "lycetta"
+      ]
+    },
+    {
+      "id": "LN24",
+      "sequence": 87,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on why Gobe.Lynn hacks Dozo and Domo during the ballroom fight. Gobe.Lynn is angry with Tuiolet Hallowell because in their mind she set things up so that they did not get the ransom, and so that their social justice stunt never materialized. They are unaware of Steeliea Razorgrove's connection to the Veil, and assume that Tuiolet tipped Steeliea off. The hack is a way to sabotage Tuiolet playfully, and a message that she is not safe from them even with bodyguards made by her own hand. They are wrong about her: the Veil found the girl (LN14), and the warning that Tuiolet did send went to Gobe.Lynn (LN23). It follows that the two had dealings over the kidnapping; what exactly her part was is still open, and LN22 proposes it. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "gobe-lynn",
+        "tuiolet-hallowell",
+        "dozo",
+        "domo",
+        "steeliea-razorgrove"
       ]
     }
   ],
