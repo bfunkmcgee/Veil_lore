@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 107
+    "latest_ruling_sequence": 108
   },
   "cosmology": {
     "tiers": [
@@ -553,7 +553,7 @@
         "unfiled": false
       },
       "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)",
-      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; nobody in the story learns what she is (LN27)",
+      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; only Barnaby Drath learns what she is, and it is taken from him (LN27, LN37, LN38)",
       "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
       "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)"
     },
@@ -1402,7 +1402,8 @@
         "LN41",
         "LN42",
         "LN43",
-        "LN44"
+        "LN44",
+        "LN45"
       ],
       "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)"
     }
@@ -6041,6 +6042,17 @@
       "decision": "The author approves the account of Barnaby Drath's daughter. Her illness makes her see connections that are not there, such as that the house is watched or that the same man was on the tram twice. Most of the time she is wrong, and it frightens her. He never laughs and never argues, and checks the locks with her every time. His connections would sound mad said aloud and are right; hers sound the same and are not; and he is gentle with her partly because he knows how thin that line is. After his memory is taken she is right once: the Veil has been through the house and put everything back. He cannot remember why that would be true, checks the locks with her as always, and this time finds something. She wants to look after someone for once. The game opens on him comforting her and ends on her comforting him: he has lost a word, she waits with him until it comes, and she sets the card beside his breakfast. Her illness is no secret gift; what matters is that he took her seriously when she was wrong. Books VI and VIII.4.7.",
       "affected_entities": [
         "barnaby-drath"
+      ]
+    },
+    {
+      "id": "LN45",
+      "sequence": 108,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves the back door. What Barnaby Drath finds when he checks the locks, after his memory is taken, is that the back door no longer sticks. It has stuck for years, and he and his daughter have a routine for it, lift, push and turn, from every bad night she has had. The Veil put everything back perfectly and mended the one thing that was supposed to be broken, and only these two would notice, because of her illness. It is where the luthier begins, with his small imperfections and his distrust of a perfect system. The first *No* tells him that someone was there, and the second, over the card, where to start looking. The house was searched while she was out, so Serin's promise about her stays true. Book VIII.4.7.",
+      "affected_entities": [
+        "barnaby-drath",
+        "serin-veyra"
       ]
     }
   ],
