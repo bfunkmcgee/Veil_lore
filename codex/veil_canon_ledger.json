@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 101
+    "latest_ruling_sequence": 102
   },
   "cosmology": {
     "tiers": [
@@ -5971,6 +5971,17 @@
       "decision": "Rulings of the author on the end. The wiping of the inspector's mind stands. It is part of his tragedy: his main weapon is his mind, and the erasure in a sense damages it, though not permanently. Serin Veyra is caught off guard by him. In every other part of the plot dangerous, smart people double-cross one another and use delicate ploys to misdirect, and she is always ten steps ahead of everyone, with no concern greater than doing her job. He is the only one able to ascertain the full picture, at an unexpected moment, and it gives her her only real feeling of personal vulnerability. Perhaps the experience plants a small seed of change that Felia eventually waters. Book VIII.4.7.",
       "affected_entities": [
         "serin-veyra",
+        "long-night-inspector",
+        "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN39",
+      "sequence": 102,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. The inspector of the Long Night is the human constable of Felia's story, recorded until now as Elias Drath. The name sounds too close to Ilyas and is to be changed in both stories; the new name is not chosen yet. Books VI and VIII.4.7, and the Operational Annexes when the name is chosen.",
+      "affected_entities": [
         "long-night-inspector",
         "felia-wynshade"
       ]
