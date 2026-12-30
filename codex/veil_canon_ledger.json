@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 88
+    "latest_ruling_sequence": 89
   },
   "cosmology": {
     "tiers": [
@@ -1031,7 +1031,8 @@
       "game": {
         "ref": "the-long-night"
       },
-      "state_after": "Right arm lost at the shoulder and the lattice dark under the null (LN5); in the Pit, fighting with the dagger in his left hand"
+      "state_after": "Right arm lost at the shoulder and the lattice dark under the null (LN5); in the Pit, fighting with the dagger in his left hand",
+      "unwitting": "The unwitting weapon by which the larger villain set the Sareths and the Hallowells at war (LN26)"
     },
     {
       "id": "auden-hallowell",
@@ -1052,7 +1053,8 @@
       "seat": {
         "ref": "hallowell-tower"
       },
-      "fate": "Beheaded in his office on the Long Night, A.V. 2321; of the game's two endings canon keeps this one (LN4)"
+      "fate": "Beheaded in his office on the Long Night, A.V. 2321; of the game's two endings canon keeps this one (LN4)",
+      "why": "The Sareths had been told that a Hallowell was behind the loss of their daughter, and not which (LN26)"
     },
     {
       "id": "man-in-white",
@@ -1266,7 +1268,8 @@
         "ref": "razor-owls"
       },
       "only_victim": "No other elf was turned green, and there is no string of taken or missing elves (LN21)",
-      "how_taken": "Tuiolet Hallowell used her inside connections so that she could be reached, with as little security as possible (LN25)"
+      "how_taken": "Tuiolet Hallowell invited her out, had the Sareths keep the guards few, and sent a note that she was ill; the note is dated the day before (LN25, LN26)",
+      "witness": "Knows who invited her; nobody has asked, because her family gave her out as dead (LN26)"
     },
     {
       "id": "gobe-lynn",
@@ -1947,7 +1950,8 @@
         {
           "ref": "sareth-family"
         }
-      ]
+      ],
+      "quiet_war": "A small civil war between the Sareths and the Hallowells since A.V. 2321, begun by a larger villain not yet named (LN26)"
     },
     {
       "id": "house-razorgrove",
@@ -5768,6 +5772,23 @@
         "razor-owls",
         "gobe-lynn",
         "sareth-family"
+      ]
+    },
+    {
+      "id": "LN26",
+      "sequence": 89,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The larger villain who enlisted Tuiolet Hallowell to orchestrate the taking of Lycetta double-crossed the Hallowells right afterward by tipping off the Sareths that a Hallowell was behind it, and not which one. That is the hidden reason the Sareths sent Ilyas Tehrun to kill Auden Hallowell. It created a small civil war on the High Council, with Ilyas as the perfect unwitting weapon, and it settles what LN4 means for the High Council. LN4's quarrel over the pistols stands beside it. The outing is fixed: Tuiolet invited Lycetta, asked for few guards, and sent a note that she was ill, dated the day before. Lycetta knows who invited her and is the witness nobody has asked, because her family gave her out as dead; if Tuiolet learned that she was alive, she would send Dozo and Domo for her. Books V, VI and VIII.4.7.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "lycetta",
+        "sareth-family",
+        "auden-hallowell",
+        "ilyas-tehrun",
+        "elven-council",
+        "dozo",
+        "domo"
       ]
     }
   ],
