@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 110
+    "latest_ruling_sequence": 111
   },
   "cosmology": {
     "tiers": [
@@ -556,7 +556,8 @@
       "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; only Barnaby Drath learns what she is, and it is taken from him (LN27, LN37, LN38)",
       "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
       "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)",
-      "method_2321": "Moves forces and problems that already exist so that they resolve themselves (LN47)"
+      "method_2321": "Moves forces and problems that already exist so that they resolve themselves (LN47)",
+      "motive_2321": "To weaken the High Council over a development that looks innocuous and that the Veil expects to upset the balance of power a hundred years on (LN47, LN48)"
     },
     {
       "id": "echo",
@@ -6081,6 +6082,17 @@
       "decision": "Rulings of the author on Corisande Sorrel and on why Serin Veyra ran the case. Part of Sorrel's behavior is influenced by one of the Old Gods, which has corrupted her. Serin's reason was a combined thing. She used Sorrel to weaken the elven High Council, because a recent event, to be shown in the game, would increase its power; the author leans to capitalist power, further consolidated on the back of cybernetic and robotic breakthroughs of Tuiolet Hallowell's, and leaves room for something else. In combination with it the Veil knew of Sorrel's corruption by the old god. Part of the beauty of Serin's plot is that she manipulated all of these forces and issues so that they resolved themselves. Which god it is, the contract for the machines, and how Sorrel is defeated are proposed. Books VI and VIII.4.7.",
       "affected_entities": [
         "corisande-sorrel",
+        "serin-veyra",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN48",
+      "sequence": 111,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The world is futuristic, and robots are perhaps not commonplace in it but definitely exist, so there has to be something more special about Tuiolet Hallowell's to justify the moves made over them. The Veil always operates a hundred moves ahead. A development that seems innocuous at first can be seen by the Veil as a ripple that could upset the balance of power a hundred years down the line. Part of it may make the reveal at the end more impactful: what Serin was targeting may not at first blush seem like the start of an evil plot or of a massive grab for power, and only on a long timeline does the Veil view it as something undesirable. This sets aside the contract for policing that was proposed beside LN47. What is special about the machines, and the sixth man's part in it, are proposed. Book VIII.4.7.",
+      "affected_entities": [
         "serin-veyra",
         "tuiolet-hallowell"
       ]
