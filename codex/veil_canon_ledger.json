@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 103
+    "latest_ruling_sequence": 104
   },
   "cosmology": {
     "tiers": [
@@ -545,7 +545,7 @@
       "tag": "C/D — P1 reinforced",
       "role": "Raven archivist; Division 13 handler; Felia's handler and mother-figure from age 3",
       "ruling": "P1 (provisional): game-state 'Serin Valenne' = cover surname",
-      "arc": "Mirrored awakening — 'the blade and the handle'; the origami bird; Perch charm bracelet; awakening with Ansel Varet; seagull laugh; sisterhood with Felia (platonic, ruled)",
+      "arc": "Mirrored awakening — 'the blade and the handle'; the origami bird; Perch charm bracelet; awakening with Barnaby Drath; seagull laugh; sisterhood with Felia (platonic, ruled)",
       "status": {
         "identity_status": "C",
         "narrative_status": "D",
@@ -585,30 +585,6 @@
           "ruling": "AR1",
           "summary": "note taught by the unwritten — testimony and breach in one; her post-saga road unwritten"
         }
-      }
-    },
-    {
-      "id": "ansel-varet",
-      "name": "Ansel Varet",
-      "tag": "R",
-      "role": "Luthier; symphony instrument repairer; Serin's awakening",
-      "theme": "Control as resonance, not rigidity",
-      "lineage_hook": "[P] possible descendant of Archivist Jonn Varé",
-      "rulings": [
-        "TR6"
-      ],
-      "status": {
-        "identity_status": "C",
-        "narrative_status": "R",
-        "game_state_status": "n/a",
-        "unfiled": false
-      },
-      "own_war": {
-        "ruling": "NF1",
-        "conflict": "Glassline harmonic synthesis replacing the Eclipsera symphony; argues against perfection, not synthesis; losing publicly",
-        "apprentice": "Wren Callis (14) — better than he was, believes in synthesis",
-        "note": "Not at leisure to fix Serin; half her learning is watching him lose",
-        "philosophy": "Agency is sacred, not imperfection (NF2) — 'When the system gets perfect enough, we stop noticing who made the choices.' Wren is genuinely right about synthesis: symphonies in poor districts, ruined hands performing, dying scores preserved."
       }
     },
     {
@@ -847,7 +823,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Ansel Varet's apprentice; pro-synthesis",
+      "role": "Barnaby Drath's apprentice; pro-synthesis",
       "ruling": "NF1"
     },
     {
@@ -1387,8 +1363,8 @@
       }
     },
     {
-      "id": "long-night-inspector",
-      "name": "Barnaby Drath, the Long Night's Inspector",
+      "id": "barnaby-drath",
+      "name": "Barnaby Drath",
       "tag": "R",
       "ruling": "LN19",
       "status": {
@@ -1398,12 +1374,33 @@
         "unfiled": false
       },
       "species": "human",
-      "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe",
+      "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe. In the later stories the luthier and symphony instrument repairer whom Serin comes to love",
       "household": "A grown daughter who has a mental illness, and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
       "era": "A.V. 2321",
       "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)",
-      "fate": "His memory of the case is erased; his mind, his main weapon, is damaged but not permanently (LN38)"
+      "fate": "His memory of the case is erased; his mind, his main weapon, is damaged but not permanently (LN38)",
+      "formerly": "Ansel Varet (the luthier) and Elias Drath (the constable), until LN41",
+      "theme": "Control as resonance, not rigidity",
+      "own_war": {
+        "ruling": "NF1",
+        "conflict": "Glassline harmonic synthesis replacing the Eclipsera symphony; argues against perfection, not synthesis; losing publicly",
+        "apprentice": "Wren Callis (14) — better than he was, believes in synthesis",
+        "note": "Not at leisure to fix Serin; half her learning is watching him lose",
+        "philosophy": "Agency is sacred, not imperfection (NF2) — 'When the system gets perfect enough, we stop noticing who made the choices.' Wren is genuinely right about synthesis: symphonies in poor districts, ruined hands performing, dying scores preserved."
+      },
+      "rulings": [
+        "TR6",
+        "NF1",
+        "NF2",
+        "LN19",
+        "LN36",
+        "LN37",
+        "LN38",
+        "LN39",
+        "LN40",
+        "LN41"
+      ]
     }
   ],
   "orders": [
@@ -5142,7 +5139,7 @@
       "affected_entities": [
         "rodar-akai",
         "tobbin-fenn",
-        "ansel-varet",
+        "barnaby-drath",
         "felia-wynshade",
         "sunrise-compact",
         "maera-sill",
@@ -5182,7 +5179,7 @@
         "tobbin-fenn",
         "serin-veyra",
         "rodar-akai",
-        "ansel-varet",
+        "barnaby-drath",
         "maera-sill",
         "corbin-ost",
         "sunrise-compact",
@@ -5703,7 +5700,7 @@
       "date": "2026-12-30",
       "decision": "PROVISIONAL: the author's design for the inspector of the Long Night, filed as proposed [P] until he confirms it, with what was proposed beside it marked as such. The author's: a human inspector of the Eclipsera Constabulary, a quirky genius who lives with his grown daughter, who has a mental illness, and a dog, is woken early on the morning after the Long Night and goes out to the field, where the dead lie exactly as the player left them. What look like field hands killed for no reason were the aggressors; one has a gang tattoo, all but one prove to be known criminals, and the local farm company has no record of them as employees. He sees that the night's violence is connected and likely has very powerful people behind it, and the story returns to him between Ilyas's chapters until he goes into the Pit and meets Ilyas. A few days after the fall, at Auden Hallowell's funeral, Tuiolet speaks and has a veiled exchange with Steeliea, with Dozo as her sunhat and Domo as her umbrella. Proposed: the funeral comes after Ilyas is found, since that scene is minutes after the fall; the five are Razor Owls, the last of the human criminals who took Lycetta for Gobe.Lynn, and Tuiolet paid them to stop a man she knew would kill them; the sixth is a real farm hand whom the company also denies, though his widow has the pay slips, and the company belongs to Lumen Vast; the five had charges dropped by one officer; Ashcombe is already running serious crimes in the same constabulary; the inspector is at the funeral; and the lit arm and Lycetta's trail lead him to the Pit. No ratified entry is changed by this ruling. Books VI and VIII.4.6.",
       "affected_entities": [
-        "long-night-inspector",
+        "barnaby-drath",
         "tuiolet-hallowell",
         "steeliea-razorgrove",
         "dozo",
@@ -5730,7 +5727,7 @@
         "emrys-ashcombe",
         "dozo",
         "domo",
-        "long-night-inspector"
+        "barnaby-drath"
       ]
     },
     {
@@ -5759,7 +5756,7 @@
         "kindley-acres",
         "auden-hallowell",
         "steeliea-razorgrove",
-        "long-night-inspector"
+        "barnaby-drath"
       ]
     },
     {
@@ -5833,7 +5830,7 @@
         "tuiolet-hallowell",
         "elven-council",
         "ilyas-tehrun",
-        "long-night-inspector",
+        "barnaby-drath",
         "felia-wynshade"
       ]
     },
@@ -5878,7 +5875,7 @@
         "serin-veyra",
         "felia-wynshade",
         "lycetta",
-        "long-night-inspector"
+        "barnaby-drath"
       ]
     },
     {
@@ -5923,7 +5920,7 @@
       "affected_entities": [
         "ilyas-tehrun",
         "qadir-mell",
-        "long-night-inspector"
+        "barnaby-drath"
       ]
     },
     {
@@ -5935,7 +5932,7 @@
       "affected_entities": [
         "ilyas-tehrun",
         "qadir-mell",
-        "long-night-inspector",
+        "barnaby-drath",
         "man-in-white"
       ]
     },
@@ -5946,7 +5943,7 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author on the human inspector. Humans have short lives beside elves, and elves of all varieties, especially the longer-lived, always look down on humans as stupid. It is a stereotype with a basis in reality, since long lives give elves longer to acquire knowledge and wisdom. The inspector is an actual genius who knows many facts and many subjects. His quirky demeanor and his lack of any gloating or sense of superiority mask those abilities until circumstances push them to the surface. Elves find him very unsettling to talk to: they first treat him as any other human, and then he readily shows, without any seeming effort, that he is mentally on a par with most of them, and that his knowledge, intelligence, perceptiveness and ability are beyond most of them, which they have never had to deal with before. Book VI.",
       "affected_entities": [
-        "long-night-inspector"
+        "barnaby-drath"
       ]
     },
     {
@@ -5956,7 +5953,7 @@
       "date": "2026-12-30",
       "decision": "Rulings of the author. The inspector eventually chases Ilyas Tehrun down into the Pit, where they unite, and he becomes a party member, as Steeliea is. There is a good deal of adventure through the Pit and back up through the city before everything is settled, so he has other facts and experiences to go on. The players first conquer Corisande Sorrel, who seems like the big villain. At the end, in what first feels like a feel-good scene, the inspector bumps into Serin Veyra at the coffee shop, and it seems a cute chance at romance for both quirky, likable characters. Part of the way through, he uses his genius to spot several innocuous things and suddenly puts the deeper plot together. Extended versions of her earlier scenes then play, which had seemed innocent, and the missing details expose her as the mastermind behind all of it. The feeling goes from cute to horror. Books VI and VIII.4.7.",
       "affected_entities": [
-        "long-night-inspector",
+        "barnaby-drath",
         "serin-veyra",
         "corisande-sorrel",
         "ilyas-tehrun",
@@ -5971,7 +5968,7 @@
       "decision": "Rulings of the author on the end. The wiping of the inspector's mind stands. It is part of his tragedy: his main weapon is his mind, and the erasure in a sense damages it, though not permanently. Serin Veyra is caught off guard by him. In every other part of the plot dangerous, smart people double-cross one another and use delicate ploys to misdirect, and she is always ten steps ahead of everyone, with no concern greater than doing her job. He is the only one able to ascertain the full picture, at an unexpected moment, and it gives her her only real feeling of personal vulnerability. Perhaps the experience plants a small seed of change that Felia eventually waters. Book VIII.4.7.",
       "affected_entities": [
         "serin-veyra",
-        "long-night-inspector",
+        "barnaby-drath",
         "felia-wynshade"
       ]
     },
@@ -5982,7 +5979,7 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author. The inspector of the Long Night is the human constable of Felia's story, recorded until now as Elias Drath. The name sounds too close to Ilyas and is to be changed in both stories; the new name is not chosen yet. Books VI and VIII.4.7, and the Operational Annexes when the name is chosen.",
       "affected_entities": [
-        "long-night-inspector",
+        "barnaby-drath",
         "felia-wynshade"
       ]
     },
@@ -5993,9 +5990,21 @@
       "date": "2026-12-30",
       "decision": "Ruling of the author. The inspector's name is Barnaby Drath. The author is also weighing whether he becomes Serin Veyra's love interest in the later stories, the musician she meets, instead of the constable of LN39. That is not settled, and Ansel Varet's entry is unchanged. Books VI and VIII.4.7.",
       "affected_entities": [
-        "long-night-inspector",
+        "barnaby-drath",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN41",
+      "sequence": 104,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the coffee and on what comes after it. The luthier of the later stories, recorded as Ansel Varet, is Barnaby Drath, and takes that name; TR6's optional Varet lineage falls away. He knows what Serin did before she tells him, and stays by his own choice. At the end of the Ilyas game she and Barnaby meet by chance and not by design, and she has no plan to erase his memory. She knows who he is, because during his adventure with Ilyas she had to intervene at certain points, unknown to the player until the reveal. She feels totally secure that he could not put anything together. She finds him interesting, and now that he is not work she does not mind talking to him, after feeling some first attraction, and they work up to the first conversation minigame she wins. Then he unexpectedly ties together seemingly random points that would sound mad said aloud, and is entirely right. It throws her for the first time and makes her feel vulnerable, and it is the first point where her work crosses into her personal life in a way her mind lets her feel, because she had already gone over to being herself with him. She feels both the fear and the weight of a promising relationship found and at once crushed, and it hurts. She has to contain the fallout quickly, and because of the budding connection she feels bad about erasing his memory, instead of the cold detachment she normally feels for doing much worse. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-drath",
         "serin-veyra",
-        "ansel-varet"
+        "wren-callis",
+        "felia-wynshade"
       ]
     }
   ],
