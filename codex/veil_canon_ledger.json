@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 93
+    "latest_ruling_sequence": 94
   },
   "cosmology": {
     "tiers": [
@@ -5856,6 +5856,19 @@
       "affected_entities": [
         "serin-veyra",
         "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN31",
+      "sequence": 94,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author, confirming what was proposed beside LN30. While the barista is away Serin says that her coffee tastes wrong, and believes that it is the coffee. When he is back and tells her of his brother she offers perfect condolences and asks how the name is spelled, which moves him; she had it wrong in her report and is correcting an error. The only thing in the conversation she feels anything about is whether he will be there tomorrow. The wall does not hold where Felia is concerned, who is her work and her home at once. It is why she pauses when the inspector asks whether she has children. She taught Felia to live behind the same wall, and in Felia's story it comes down for both of them. She spares Lycetta for a practical reason: her family has declared her dead, so nobody will listen to her. Books VIII.4.7 and VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra",
+        "felia-wynshade",
+        "lycetta",
+        "long-night-inspector"
       ]
     }
   ],
