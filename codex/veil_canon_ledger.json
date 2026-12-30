@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 90
+    "latest_ruling_sequence": 91
   },
   "cosmology": {
     "tiers": [
@@ -5824,6 +5824,16 @@
         "ilyas-tehrun",
         "long-night-inspector",
         "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN28",
+      "sequence": 91,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the woman at Perch Coffee (LN27). Her scenes are tied together by a Perch loyalty card: each scene is one coffee and one stamp, each stamp falls on a step of the case, and the full card earns the charm of Pip the wren that she still wears in Felia's story. The coffee with tomorrow's date, the traffic, the date with the constable's cousin, and her being recognized at the funeral stand as scenes. Her small talk uses the same minigame as Steeliea's insult match, and she loses every time. The player should like her; each scene is under a minute, follows something loud and never hints that it matters; and she does not laugh. The peacemaker's name and history and the ending stay proposed. Book VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra"
       ]
     }
   ],

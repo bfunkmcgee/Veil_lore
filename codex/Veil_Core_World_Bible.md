@@ -3342,14 +3342,14 @@ She pauses before it. It is the only time she hesitates in the game.
 
 **Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here.
 
-### VIII.4.8 The Woman at Perch Coffee [LN27]
+### VIII.4.8 The Woman at Perch Coffee [LN27, LN28]
 *The author's design. What is marked as proposed waits for his word.*
 
 From time to time, and without warning, the story jumps to the life of a woman the audience does not know. It is never said what she does or whom she works for. She is a professional woman who seems lonely. She enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and to find love. There are tiny clues throughout. At the end of a story about remarkable and fantastic people she turns out to have been the main villain the entire time: no malice and no grand scheme, a woman doing her job and plodding along.
 
-**The loyalty card.** *Proposed:* each of her scenes is one coffee and one stamp on a Perch card, and each stamp falls on a step of the case. The last one fills the card, and the prize is a charm of Pip the wren. It is the bracelet she still wears in Felia's story.
+**The loyalty card [LN28].** Each of her scenes is one coffee and one stamp on a Perch card, and each stamp falls on a step of the case. The last one fills the card, and the prize is a charm of Pip the wren. It is the bracelet she still wears in Felia's story.
 
-**Scenes.** *Proposed:*
+**Scenes [LN28].** The birthday and the wording of the last coffee are proposed.
 
 | Scene | What we see | The clue |
 | --- | --- | --- |
@@ -3360,9 +3360,11 @@ From time to time, and without warning, the story jumps to the life of a woman t
 | The funeral | The player knows her at once: it is the woman from the coffee shop | It seems to be a coincidence |
 | The last coffee | The card is full. She puts on the wren | The report is in her bag |
 
-**In play.** *Proposed:* small talk uses the same minigame as the insult match at the funeral, and she loses every time. Steeliea wins hers in front of the whole city.
+**In play [LN28].** Small talk uses the same minigame as the insult match at the funeral, and she loses every time. Steeliea wins hers in front of the whole city.
 
-**What to keep to.** *Proposed:* the player should like her and want things to go well for her. Each scene is under a minute, has one clue, and says nothing about it. She does not laugh, since her first laugh belongs to a later story, and she shows no guilt, because she does not know that there is anything to feel. She is not named until the end.
+**What to keep to [LN28].** The player should like her and want things to go well for her. Each scene is under a minute, has one clue, and says nothing about it. She does not laugh, since her first laugh belongs to a later story, and she shows no guilt, because she does not know that there is anything to feel. She is not named until the end.
+
+**Her name.** *Proposed:* at her first coffee the barista asks for a name for the cup. She asks whether it is required, and says that she will be standing here, so he writes *Here*. It is what they call her at the counter from then on. At the last coffee he asks again, and she says *Serin*.
 
 ---
 
@@ -3859,6 +3861,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN26 — The double cross.** Rulings of the author. The larger villain who enlisted Tuiolet Hallowell to orchestrate the taking of Lycetta double-crossed the Hallowells right afterward by tipping off the Sareths that a Hallowell was behind it, and not which one. That is the hidden reason the Sareths sent Ilyas Tehrun to kill Auden Hallowell. It created a small civil war on the High Council, with Ilyas as the perfect unwitting weapon, and it settles what LN4 means for the High Council. LN4's quarrel over the pistols stands beside it. The outing is fixed: Tuiolet invited Lycetta, asked for few guards, and sent a note that she was ill, dated the day before. Lycetta knows who invited her and is the witness nobody has asked, because her family gave her out as dead; if Tuiolet learned that she was alive, she would send Dozo and Domo for her. Books V, VI and VIII.4.7.
 
 **LN27 — The day job.** Rulings of the author. The Veil orchestrated the events of the Ilyas story for the covert goals of the Crown, and the story is a lesson in what that looks like in human terms; in later stories and games the Veil are essentially the good people. Serin Veyra, Felia's handler, ran the case, as her day job. She is present at Auden Hallowell's funeral. From time to time the story jumps to slices of her life without saying what she does or whom she works for: a professional woman who seems lonely, who enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and find love, with tiny clues throughout. At the end she proves to have been the main villain the entire time, not out of malice or grand scheming but doing her job. The peacemaker is the larger villain of LN25 and LN26, who enlisted Tuiolet Hallowell and tipped off the Sareths. She is the Veil's unknowing weapon and does not know that the Veil exists. Her name and history are proposed. This replaces LN22's unnamed member of the High Council. Books V, VI, VIII.4.7 and VIII.4.8.
+
+**LN28 — The loyalty card.** Rulings of the author on the woman at Perch Coffee (LN27). Her scenes are tied together by a Perch loyalty card: each scene is one coffee and one stamp, each stamp falls on a step of the case, and the full card earns the charm of Pip the wren that she still wears in Felia's story. The coffee with tomorrow's date, the traffic, the date with the constable's cousin, and her being recognized at the funeral stand as scenes. Her small talk uses the same minigame as Steeliea's insult match, and she loses every time. The player should like her; each scene is under a minute, follows something loud and never hints that it matters; and she does not laugh. The peacemaker's name and history and the ending stay proposed. Book VIII.4.8.
 
 ---
 
