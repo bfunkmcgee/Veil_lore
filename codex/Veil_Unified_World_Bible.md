@@ -2899,6 +2899,8 @@ Desert elf; the Sareth family's enforcer for thirty years, who looks early thirt
 ## Auden Hallowell [R — LN4, LN26]
 Silver-haired elf; son of **Perrin Hallowell**, who founded Hallowell Arms in A.V. 2212 (VII.4.4), and old enough to remember the stamping presses, which makes the Hallowells elves. He held one of the family's seats on the Lumen Vast board. In A.V. 2321 he was dumping warehouse-grade pistols into the underlevels at volume, through streets the Sareths consider theirs, and to protect the trade he had bought every Constabulary badge between the Sprawl's farm edge and his tower. He never fought; his sword-cane, *Fine Print*, stayed on the desk. When his head of security was down he told Ilyas to name a number, which Lumen Vast would double, and then he begged. He was beheaded in his office on the Long Night. Hallowell Arms settled the Gutter Dumping affair without admission after his death.
 
+**Who warned him [LN55].** He knew that an elf would come. Corisande Sorrel had told him, as a friend.
+
 **What he died for [LN26].** The Sareths had been told that a Hallowell was behind the loss of their daughter, and not which Hallowell. It was his granddaughter Tuiolet. *Please*, he said at the end. *I have grandchildren.*
 
 ## The Man in White [R — LN3, LN32]
@@ -2967,7 +2969,7 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
@@ -2985,6 +2987,8 @@ An old desert elf, dry and funny, who always wears mourning, and nobody asks for
 - **The ring.** She wears her parents' two wedding rings, melted into one in the fire. The god's sigil is two interlocked rings crushed into a single ellipse.
 
 **Ilyas.** She sent a desert elf to be thrown away by a high family, which is what was done to her own. She was born in the Crown and has never seen the desert, and he has.
+
+**The warning to Hallowell [LN55].** She was a friend to both houses, and she told Auden Hallowell that the Sareths might send someone. All of it was true, and he thanked her. He felt safe behind the men he had paid, and did not cancel the ball. She had told both sides, and Ilyas cut his way through Hallowell's hired men to the top of the tower.
 
 **How she works.** She introduces people, gives advice and writes letters by hand. She gives no orders. Everyone she uses has chosen what they did.
 
@@ -5223,7 +5227,7 @@ Amri Seln is Ilyas's partner in the skirmish lab and has no part in the story; D
 - **They attacked first.** *Proposed:* the maize is trampled where men stood waiting, three and three, with the stalks broken outward; their truck stands with its headlamps on the clearing and its battery dead by dawn; the rider's tracks come in, stop and leave, and he chased nobody.
 - **They carried the wrong tools.** In the build the six have two machetes, a crowbar, a felling axe, a trench knife and a boat hook off the river wharf.
 - **One of them has a gang tattoo.** The inspector digs into who they were. All but one prove to be known criminals, and the local farm company, **Kindley Acres**, has no record of them as employees.
-- *Proposed:* what he concludes about the man who killed them stays small at first. It was one man, with a strange blade, and these six were waiting for him. Who told Hallowell he was coming is the question he carries away.
+- *Proposed:* what he concludes about the man who killed them stays small at first. It was one man, with a strange blade, and these six were waiting for him. Who told Hallowell he was coming is the question he carries away. It was Sorrel (LN55).
 
 **Who the five were [LN20, LN23].** **Razor Owls** (Book VI), who had taken Lycetta for Gobe\.Lynn. When the warning of Steeliea's raid came, Gobe\.Lynn pulled these five out and left the rest to die. Tuiolet Hallowell paid them to attack Ilyas, knowing they would all die, because of what they knew about that warning (LN23). The Driver's line in the field, *Hallowell's paying*, is true, and the Hallowell is not the one Ilyas thinks. So the inspector's dead field hands and Steeliea's question are one mystery. *Proposed:* the tattoo is a small owl; and Ilyas, the Sareths' own man, never learns that he killed the men who took the Sareths' daughter.
 
@@ -5996,6 +6000,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN53 — His own arm.** The author approves what the heist is for: Ilyas Tehrun steals back his own arm. It follows that the joining, which LN11 [P] put at the end of Act I, comes after the heist. Book VIII.4.9.
 
 **LN54 — The prologue explains nothing.** Ruling of the author on how the story is told. There is no scene at the beginning that explains anything. Part of the storytelling device is that Barnaby Huckle's investigation uncovers the backstory. Books VIII.4.2 and VIII.4.6.
+
+**LN55 — She told both sides.** The author approves who warned Auden Hallowell. It was Corisande Sorrel. As a friend to both houses she told him that the Sareths might send someone, and it was true. He felt safe behind the men he had paid and did not cancel the ball. It answers the question that Barnaby Huckle carries away from the field. Books VI and VIII.4.6.
 
 ---
 

@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 117
+    "latest_ruling_sequence": 118
   },
   "cosmology": {
     "tiers": [
@@ -1322,7 +1322,8 @@
         "ref": "man-in-white"
       },
       "history": "A child of the first desert house to be offered a seat on the High Council, which the Council destroyed and gave out as an accident; listed among the dead (LN33)",
-      "old_god": "Partly influenced and corrupted by one of the Old Gods, which the Veil knew; it is not the hand behind the case (LN47). Proposed: Shai-Vel, cult title Meireth of the Hollow Hand"
+      "old_god": "Partly influenced and corrupted by one of the Old Gods, which the Veil knew; it is not the hand behind the case (LN47). Proposed: Shai-Vel, cult title Meireth of the Hollow Hand",
+      "told_both_sides": "Told the Sareths that a Hallowell had taken their daughter (LN26), and warned Auden Hallowell that they might send someone (LN55)"
     },
     {
       "id": "dozo",
@@ -6168,6 +6169,18 @@
       "affected_entities": [
         "barnaby-huckle",
         "ilyas-tehrun"
+      ]
+    },
+    {
+      "id": "LN55",
+      "sequence": 118,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves who warned Auden Hallowell. It was Corisande Sorrel. As a friend to both houses she told him that the Sareths might send someone, and it was true. He felt safe behind the men he had paid and did not cancel the ball. It answers the question that Barnaby Huckle carries away from the field. Books VI and VIII.4.6.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "auden-hallowell",
+        "barnaby-huckle"
       ]
     }
   ],
