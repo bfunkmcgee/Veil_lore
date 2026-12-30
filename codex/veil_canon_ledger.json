@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 98
+    "latest_ruling_sequence": 99
   },
   "cosmology": {
     "tiers": [
@@ -1388,11 +1388,11 @@
     {
       "id": "long-night-inspector",
       "name": "The Long Night's Inspector (unnamed)",
-      "tag": "P",
+      "tag": "R",
       "ruling": "LN19",
       "status": {
-        "identity_status": "P",
-        "narrative_status": "P",
+        "identity_status": "R",
+        "narrative_status": "R",
         "game_state_status": "n/a",
         "unfiled": false
       },
@@ -1400,7 +1400,8 @@
       "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night and meets Ilyas Tehrun in the Pit; not Emrys Ashcombe",
       "household": "A grown daughter who has a mental illness, and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
-      "era": "A.V. 2321"
+      "era": "A.V. 2321",
+      "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)"
     }
   ],
   "orders": [
@@ -5934,6 +5935,16 @@
         "qadir-mell",
         "long-night-inspector",
         "man-in-white"
+      ]
+    },
+    {
+      "id": "LN36",
+      "sequence": 99,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on the human inspector. Humans have short lives beside elves, and elves of all varieties, especially the longer-lived, always look down on humans as stupid. It is a stereotype with a basis in reality, since long lives give elves longer to acquire knowledge and wisdom. The inspector is an actual genius who knows many facts and many subjects. His quirky demeanor and his lack of any gloating or sense of superiority mask those abilities until circumstances push them to the surface. Elves find him very unsettling to talk to: they first treat him as any other human, and then he readily shows, without any seeming effort, that he is mentally on a par with most of them, and that his knowledge, intelligence, perceptiveness and ability are beyond most of them, which they have never had to deal with before. Book VI.",
+      "affected_entities": [
+        "long-night-inspector"
       ]
     }
   ],
