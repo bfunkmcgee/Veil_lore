@@ -3259,6 +3259,8 @@ A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls 
 ### VIII.4.2 The Long Night
 *From an hour before midnight to just past it: eleven numbered stages and three interludes.*
 
+**It explains nothing [LN54].** No scene at the beginning, or anywhere in the prologue, tells the player why any of it is happening. That is part of how the story is told: Barnaby Huckle's investigation uncovers the backstory (VIII.4.6).
+
 | Stage | Where and when | What waits there |
 | --- | --- | --- |
 | Sundown | The road outside the Sprawl, at sundown | No fight: he rides down toward the farms |
@@ -3319,7 +3321,7 @@ Amri Seln is Ilyas's partner in the skirmish lab and has no part in the story; D
 ### VIII.4.6 The Inspector's Chapters [P — LN19]
 *Designed and not yet built. What is marked as proposed was added beside the author's design in discussion and waits for his word; the rest is his.*
 
-**The shape.** After the fall the story turns to the inspector (Book VI), and from then on it returns to him between Ilyas's chapters as he goes through the crime scenes of the Long Night. He puts together more of the plot and of the wider world that led to it, until he decides that he has to go into the Pit. There the two stories meet in the present.
+**The shape.** After the fall the story turns to the inspector (Book VI), and from then on it returns to him between Ilyas's chapters as he goes through the crime scenes of the Long Night. He puts together more of the plot and of the wider world that led to it, until he decides that he has to go into the Pit. There the two stories meet in the present. The backstory comes out through his investigation, and not before it (LN54).
 
 **The order.** *Proposed:* the fall; the inspector at dawn, in the field; Ilyas found; Hallowell's funeral, a few days on; then the back room, three weeks later. The author's first order put the funeral before Ilyas is found, but Act I's first scene is minutes after the fall, with his shoulder pumping blood. After that the two stories can run forward together with no need to go back in time.
 
@@ -4099,6 +4101,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN52 — The arm that says please.** Rulings of the author. After a showdown with Ilyas Tehrun, Tuiolet Hallowell is knocked down a peg, and then she and Ilyas become allies as they try to unravel the greater mystery. During the course of the game there is a mission in which they join forces for a heist of sorts, and in it Dozo becomes Ilyas's arm. What they steal, why it can be only Dozo, and that the joining of LN11 would come after it are proposed. Books VI and VIII.4.9.
 
 **LN53 — His own arm.** The author approves what the heist is for: Ilyas Tehrun steals back his own arm. It follows that the joining, which LN11 [P] put at the end of Act I, comes after the heist. Book VIII.4.9.
+
+**LN54 — The prologue explains nothing.** Ruling of the author on how the story is told. There is no scene at the beginning that explains anything. Part of the storytelling device is that Barnaby Huckle's investigation uncovers the backstory. Books VIII.4.2 and VIII.4.6.
 
 ---
 

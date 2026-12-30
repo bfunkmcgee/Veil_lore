@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 116
+    "latest_ruling_sequence": 117
   },
   "cosmology": {
     "tiers": [
@@ -6157,6 +6157,17 @@
       "affected_entities": [
         "ilyas-tehrun",
         "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN54",
+      "sequence": 117,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on how the story is told. There is no scene at the beginning that explains anything. Part of the storytelling device is that Barnaby Huckle's investigation uncovers the backstory. Books VIII.4.2 and VIII.4.6.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "ilyas-tehrun"
       ]
     }
   ],
