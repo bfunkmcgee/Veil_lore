@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 81
+    "latest_ruling_sequence": 82
   },
   "cosmology": {
     "tiers": [
@@ -1331,6 +1331,23 @@
       "built_by": {
         "ref": "tuiolet-hallowell"
       }
+    },
+    {
+      "id": "long-night-inspector",
+      "name": "The Long Night's Inspector (unnamed)",
+      "tag": "P",
+      "ruling": "LN19",
+      "status": {
+        "identity_status": "P",
+        "narrative_status": "P",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "human",
+      "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night and meets Ilyas Tehrun in the Pit; not Emrys Ashcombe",
+      "household": "A grown daughter who has a mental illness, and a dog",
+      "method": "Reads scenes; from very little he sees that apparently random violence is connected",
+      "era": "A.V. 2321"
     }
   ],
   "orders": [
@@ -5589,6 +5606,24 @@
         "dozo",
         "domo",
         "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN19",
+      "sequence": 82,
+      "kind": "provisional",
+      "date": "2026-12-30",
+      "decision": "PROVISIONAL: the author's design for the inspector of the Long Night, filed as proposed [P] until he confirms it, with what was proposed beside it marked as such. The author's: a human inspector of the Eclipsera Constabulary, a quirky genius who lives with his grown daughter, who has a mental illness, and a dog, is woken early on the morning after the Long Night and goes out to the field, where the dead lie exactly as the player left them. What look like field hands killed for no reason were the aggressors; one has a gang tattoo, all but one prove to be known criminals, and the local farm company has no record of them as employees. He sees that the night's violence is connected and likely has very powerful people behind it, and the story returns to him between Ilyas's chapters until he goes into the Pit and meets Ilyas. A few days after the fall, at Auden Hallowell's funeral, Tuiolet speaks and has a veiled exchange with Steeliea, with Dozo as her sunhat and Domo as her umbrella. Proposed: the funeral comes after Ilyas is found, since that scene is minutes after the fall; the five are Razor Owls, the last of the human criminals who took Lycetta for Gobe.Lynn, and Tuiolet paid them to stop a man she knew would kill them; the sixth is a real farm hand whom the company also denies, though his widow has the pay slips, and the company belongs to Lumen Vast; the five had charges dropped by one officer; Ashcombe is already running serious crimes in the same constabulary; the inspector is at the funeral; and the lit arm and Lycetta's trail lead him to the Pit. No ratified entry is changed by this ruling. Books VI and VIII.4.6.",
+      "affected_entities": [
+        "long-night-inspector",
+        "tuiolet-hallowell",
+        "steeliea-razorgrove",
+        "dozo",
+        "domo",
+        "lycetta",
+        "gobe-lynn",
+        "emrys-ashcombe",
+        "ilyas-tehrun"
       ]
     }
   ],

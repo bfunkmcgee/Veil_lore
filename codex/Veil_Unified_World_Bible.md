@@ -2923,6 +2923,17 @@ They have beautiful manners. Dozo asks and Domo thanks, whatever they have been 
 
 **They come back.** Beaten, they are not finished. Tuiolet recovers them and builds them again, and the repairs show. **They are there first.** Wherever they are met, they were already in the room, disguised as something ridiculous. The disguise comes before a fight and never after one. They were first met on the Long Night of A.V. 2321, hanging over the ballroom of Tuiolet's masked ball as two great chandeliers.
 
+## The Long Night's Inspector [P — LN19]
+*The author's design, not yet confirmed and not yet named; what was added beside it is marked as proposed. He is not Emrys Ashcombe, whom Kestrel Squad calls the Inspector.*
+
+Human; an inspector of the Eclipsera Constabulary in A.V. 2321, quirky and a genius. His grown daughter, who has a mental illness, lives with him, and so does a dog. On the morning after the Long Night he is woken early with word of the constables slaughtered at the checkpoint and of the other violence that crossed the city. He comforts his daughter, feeds the dog and goes out to the field at the farm edge.
+
+**Method.** He reads scenes. From very little he sees that what looks like random violence is connected, and likely has very powerful people behind it. *Proposed:* Emrys Ashcombe, who by KC5's dates was already running serious crimes in the same constabulary, reads people, and knows which doors he is not going to knock on. This man knocks.
+
+**What stands in his way.** *Proposed:* Auden Hallowell had bought every badge between the farm edge and his tower (LN4), so the inspector's own department has reason to want the night left alone.
+
+**Where it leads.** He works through the crime scenes of the Long Night until they send him down into the Pit, where he meets Ilyas Tehrun. His chapters are set out in Book VIII.4.6. *Proposed:* finding Ilyas could tell the man in white that he is alive.
+
 ## Echo [C]
 The child discovered in A.V. 2325 when the Crown glyph failed to behave; fluent older-than-Mos speech in sleep; remembers something of previous Kings. Entered the Infinite North, indirectly activated Sanctum Requiel, returned carrying a thorn made of glass and memory, and resang the First Verse *with a new note*, stabilizing the Crownmark without Council anointment. The Shepherds knelt and did not speak the word King — only "Let the cycle hold." Whether she is a new Crown, a counter-Crown, reincarnated harmonic memory, or the world's attempt to change its own key remains the open question of the modern era — sharpened by the unminuted matter of her name (see Rhen-Vel, Book I). **Ruling AR1 resolves EC1's open question:** her new note was taught to her inside the Wound by *the unwritten* — the voices Seraphim Zero devoured — true testimony and unwitting breach in one act. Her resolve to unsing herself, and Felia's refusal of that trade, are the hinge of Arc I (Book IX). **Her own voice is preserved in RAV-A0-V6-007 (Book IV.3)** — the interview fragments and copybook marginalia Archivist-Prime Nareth refused to destroy.
 
@@ -5037,7 +5048,7 @@ Kestrel Squad's final playable sequence is not combat. It is **testimony** — e
 
 ## VIII.4 The Long Night — the Ilyas Game [G — ruling LN1]
 
-*Game state and design record of the Ilyas repository (github.com/bfunkmcgee/ilyas; working title Ragdoll Skirmish Lab), assessed at V95, commit 17f2970, on 2026-11-06. True within play and preserved as built. Its fiction is ratified into Books V, VI and VII by rulings LN2–LN10; what is designed and not yet built is LN11 [P]. Fiction, naming, factions and doctrine conform to the Codex; mechanics are the build's, which outranks any design text for them (the RM1/RM6 split).*
+*Game state and design record of the Ilyas repository (github.com/bfunkmcgee/ilyas; working title Ragdoll Skirmish Lab), assessed at V95, commit 17f2970, on 2026-11-06. True within play and preserved as built. Its fiction is ratified into Books V, VI and VII by rulings LN2–LN10; what is designed and not yet built is LN11 [P] and LN19 [P]. Fiction, naming, factions and doctrine conform to the Codex; mechanics are the build's, which outranks any design text for them (the RM1/RM6 split).*
 
 ### VIII.4.1 The Game
 A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls on a 2.5D floor; dice decide each exchange, and the ragdolls act the result out. The look is black and gold, every figure lit along one edge. The story is a prologue, **The Long Night**, set in Eclipsera on one night of A.V. 2321, four years before the Crown glyph hesitates, so that it touches no ratified Arc I event; and **Act I, the Pit**, which follows it. Beside the story the build keeps the **skirmish lab**: free fights against the cast, with Amri Seln as an optional ally. The prologue's closing betrayal is the Veil's own subject at street level: an institution that decides what happened, and denies the rest.
@@ -5101,6 +5112,38 @@ A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls 
 | Doran | Varn | V-name crowding |
 
 Amri Seln is Ilyas's partner in the skirmish lab and has no part in the story; Doran and Kessa are lobby security in the lab only.
+
+### VIII.4.6 The Inspector's Chapters [P — LN19]
+*Designed and not yet built. What is marked as proposed was added beside the author's design in discussion and waits for his word; the rest is his.*
+
+**The shape.** After the fall the story turns to the inspector (Book VI), and from then on it returns to him between Ilyas's chapters as he goes through the crime scenes of the Long Night. He puts together more of the plot and of the wider world that led to it, until he decides that he has to go into the Pit. There the two stories meet in the present.
+
+**The order.** *Proposed:* the fall; the inspector at dawn, in the field; Ilyas found; Hallowell's funeral, a few days on; then the back room, three weeks later. The author's first order put the funeral before Ilyas is found, but Act I's first scene is minutes after the fall, with his shoulder pumping blood. After that the two stories can run forward together with no need to go back in time.
+
+**The field.** The dead lie exactly as the player left them, and the clearing is now a crime scene. At first sight six field hands with tools were killed without mercy and for no reason. The inspector sees that they were the aggressors, and then that they may not have been field hands at all.
+
+- **They attacked first.** *Proposed:* the maize is trampled where men stood waiting, three and three, with the stalks broken outward; their truck stands with its headlamps on the clearing and its battery dead by dawn; the rider's tracks come in, stop and leave, and he chased nobody.
+- **They carried the wrong tools.** In the build the six have two machetes, a crowbar, a felling axe, a trench knife and a boat hook off the river wharf.
+- **One of them has a gang tattoo.** The inspector digs into who they were. All but one prove to be known criminals, and the local farm company has no record of them as employees.
+- *Proposed:* what he concludes about the man who killed them stays small at first. It was one man, with a strange blade, and these six were waiting for him. Who told Hallowell he was coming is the question he carries away.
+
+**Who the five were.** *Proposed:* **Razor Owls**, the dockside gang of Felia's Dock Tunnel B-12 contract, with a small owl for the tattoo, and the last of the human criminals who took Lycetta for Gobe\.Lynn (LN14), a gang canon has not named. They could tie Tuiolet Hallowell to that crime, so she paid them to stop a man she knew would kill them. The Driver's line in the field, *Hallowell's paying*, then has a second meaning. It would also give Gobe\.Lynn a grudge against Tuiolet.
+
+**The sixth man.** *Proposed:* a real farm hand, paid a day's wage to open the gate and make the others look right. The farm company denies him too, and his widow has the pay slips. The company is a Lumen Vast business, as Hallowell Arms is (VII.4.4). The inspector is the one who has to tell the family.
+
+**The second chapter.** *Proposed:* the records, the company's denial and the widow come a day or two after the field. The five all had charges dropped by the same officer, and that is how the inspector learns his own department is bought.
+
+**The funeral.** A few days after the Long Night, Tuiolet gives a small speech at Auden Hallowell's funeral and has a veiled exchange with Steeliea Razorgrove, who is there too. Dozo is the large sunhat Tuiolet is wearing and Domo is her umbrella. As Tuiolet passes Steeliea with a snide remark, a robotic arm comes out of the umbrella and slaps Steeliea on the backside.
+
+> **Domo:** "Thank you."
+> **Tuiolet:** "Please, we are in public!"
+> **Dozo:** "But I did nothing wrong!!"
+
+Nobody explains the joke (LN18). *Proposed:* Domo's glaive is the umbrella's pole and Dozo's blade the hatpin; the repairs from the ballroom show; Steeliea has the last word; she and Tuiolet each know the other was at the ball, and neither can say so; and the inspector stands at the back, the only one who sees the umbrella's hand.
+
+**The way into the Pit.** *Proposed:* he follows the lit arm, which Tarr's men are to sell (LN11), and the trail of Lycetta, who is alive there.
+
+**For the build.** *Proposed:* the field's dead have to be kept from the player's own fight, since every stage makes its room from nothing, and a chapter begun without that fight needs a set of its own. What he deduces should rest on what is the same for every player: the maize, the truck, the tracks, the tools and the tattoo.
 
 ---
 
@@ -5580,6 +5623,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 
 **LN18 — Dozo and Domo.** Dozo and Domo are two machines, tall, armored and built for killing, made by Tuiolet Hallowell and kept as her bodyguards and enforcers. Dozo carries a long curved blade and Domo a glaive, steel weapons with edges of plasma. They speak with perfect courtesy, Dozo asking and Domo thanking, whatever they have been sent to do. They are recurring characters. Beaten, they are not finished: Tuiolet recovers and rebuilds them between appearances, and the repairs show. Wherever they are met they were there first, disguised as something ridiculous; the disguise comes before a fight and never after one. They were first met on the Long Night of A.V. 2321, hanging over the ballroom of her masked ball as two great chandeliers. The meaning of their names is a joke left for the reader and is never explained in the world. Book VI.
 
+**LN19 — PROVISIONAL: The Long Night's inspector.** The author's design for the inspector of the Long Night, filed as proposed [P] until he confirms it, with what was proposed beside it marked as such. The author's: a human inspector of the Eclipsera Constabulary, a quirky genius who lives with his grown daughter, who has a mental illness, and a dog, is woken early on the morning after the Long Night and goes out to the field, where the dead lie exactly as the player left them. What look like field hands killed for no reason were the aggressors; one has a gang tattoo, all but one prove to be known criminals, and the local farm company has no record of them as employees. He sees that the night's violence is connected and likely has very powerful people behind it, and the story returns to him between Ilyas's chapters until he goes into the Pit and meets Ilyas. A few days after the fall, at Auden Hallowell's funeral, Tuiolet speaks and has a veiled exchange with Steeliea, with Dozo as her sunhat and Domo as her umbrella. Proposed: the funeral comes after Ilyas is found, since that scene is minutes after the fall; the five are Razor Owls, the last of the human criminals who took Lycetta for Gobe\.Lynn, and Tuiolet paid them to stop a man she knew would kill them; the sixth is a real farm hand whom the company also denies, though his widow has the pay slips, and the company belongs to Lumen Vast; the five had charges dropped by one officer; Ashcombe is already running serious crimes in the same constabulary; the inspector is at the funeral; and the lit arm and Lycetta's trail lead him to the Pit. No ratified entry is changed by this ruling. Books VI and VIII.4.6.
+
 ---
 
-# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4).
+# CURRENT OPEN CANON QUESTIONS Dray Cross name unratified (alternate Vellin Cross not recommended — ninth V-name). Rodar's Act V talisman unratified (dock hook proposed). The older dock hand of Last Shift: named Levy veteran of the Northwall cordon with a possible link to Voss's family, or texture — unruled (the Poisoned River war is too long past for a living human veteran). Unruled from LN13 to LN17: the incident that shamed the Razorgroves; who made the silver half of Steeliea's ear; and what it means for the High Council that one of its families, the Sareths, had a member of another beheaded (LN4). Waiting on the author from LN19 [P]: the inspector's name; what his daughter's illness is and what she wants; whether the five are Razor Owls and took Lycetta; whether Tuiolet paid them; the farm company's name and owner; whether Ashcombe was among the badges Hallowell bought; and whether the machines may be in disguise at the funeral with no fight to follow, since LN18 has the disguise come before one.
