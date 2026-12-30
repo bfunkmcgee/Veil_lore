@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 95
+    "latest_ruling_sequence": 97
   },
   "cosmology": {
     "tiers": [
@@ -1095,7 +1095,8 @@
       "fate": "Fell in the street outside his own front door on the Long Night, A.V. 2321",
       "site": {
         "ref": "lantern-bistro"
-      }
+      },
+      "rite": "Ilyas laid the ceremonial flower in his mouth and wished him freedom in the afterlife (LN34)"
     },
     {
       "id": "kade",
@@ -1324,11 +1325,11 @@
     {
       "id": "corisande-sorrel",
       "name": "Corisande Sorrel, the Peacemaker (placeholder name)",
-      "tag": "P",
+      "tag": "R",
       "ruling": "LN27",
       "status": {
-        "identity_status": "P",
-        "narrative_status": "P",
+        "identity_status": "R",
+        "narrative_status": "R",
         "game_state_status": "n/a",
         "unfiled": false
       },
@@ -1337,7 +1338,8 @@
       "knows": "Does not know that the Veil exists",
       "brother": {
         "ref": "man-in-white"
-      }
+      },
+      "history": "A child of the first desert house to be offered a seat on the High Council, which the Council destroyed and gave out as an accident; listed among the dead (LN33)"
     },
     {
       "id": "dozo",
@@ -5892,6 +5894,33 @@
         "lycetta",
         "auden-hallowell",
         "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN33",
+      "sequence": 96,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author, confirming what was proposed beside LN32. The Sareths took the cup from the desert elves they hire and made the family drink first. Ilyas and Qadir were the only two people in the Sprawl who could talk to each other of home. That desert elves are made for fighting by nature is the high families' opinion and not the Codex's. White is what the desert wears for its dead. Sorrel is a desert elf. The high families never offered her a seat and never noticed; hers was the first desert house to be offered one, and was destroyed for it; she is right about what was done, and the Veil had the proof and made use of her. Books V and VI.",
+      "affected_entities": [
+        "sareth-family",
+        "ilyas-tehrun",
+        "qadir-mell",
+        "corisande-sorrel",
+        "man-in-white",
+        "elven-council"
+      ]
+    },
+    {
+      "id": "LN34",
+      "sequence": 97,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. Desert-elf warriors hold an old belief that if one desert elf kills another, the one killed will serve the killer in the afterlife, unless the killer places a special ceremonial flower in the mouth of the dead, which sets them free to enter their heaven properly. Ilyas Tehrun thought ahead and brought the rare flower with him. After he kills Qadir Mell he places it in his mouth and wishes him freedom in the afterlife. Later the flower is a clue for the inspector when he examines Qadir's body. Books V, VI and VIII.4.6.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "qadir-mell",
+        "long-night-inspector"
       ]
     }
   ],
