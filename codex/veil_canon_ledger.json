@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 94
+    "latest_ruling_sequence": 95
   },
   "cosmology": {
     "tiers": [
@@ -1047,7 +1047,7 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "high elf",
       "role": "Son of Perrin Hallowell, founder of Hallowell Arms; Lumen Vast board member; the target of the Long Night",
       "company": "Hallowell Arms Company (armory: hallowell-arms), a Lumen Vast Holdings brand since A.V. 2301",
       "trade": "The Gutter Dumping trade into the underlevels; every Constabulary badge between the farm edge and his tower bought",
@@ -1069,13 +1069,14 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "role": "The Sareth family's cleaner; never named; fired the null-rim round on the roof of Hallowell Tower",
+      "role": "Never named; appeared among the Sareths on the Long Night only and was not theirs; fired the null-rim round on the roof of Hallowell Tower; Corisande Sorrel's brother (LN32)",
       "affiliation": {
-        "ref": "sareth-family"
+        "ref": "corisande-sorrel"
       },
       "weapon": {
         "ref": "null-rim-round"
-      }
+      },
+      "species": "desert elf"
     },
     {
       "id": "qadir-mell",
@@ -1088,7 +1089,7 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "desert elf",
       "role": "Ran the Lantern Bistro for Hallowell; Ilyas's oldest friend, who drank from the Sareth cup the same year and kept the family's stop under the Lantern for decades until Hallowell bought him",
       "kit": "Last Orders, a coral-inlaid greataxe",
       "fate": "Fell in the street outside his own front door on the Long Night, A.V. 2321",
@@ -1255,7 +1256,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "high elf",
       "role": "Young daughter of the Sareth family of the High Council, kidnapped for Gobe.Lynn, changed by a genetic virus and publicly declared dead",
       "look": "Green skin and eyes that glow yellow; otherwise elven",
       "state": "Alive; stripped of name and family and cast out to the Pit",
@@ -1307,7 +1308,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Granddaughter of Auden Hallowell; arranged the taking of Lycetta from the inside for a larger villain not yet named (LN25), and sent the warning of Steeliea's raid that reached Gobe.Lynn (LN23); suspected of the warning by Steeliea and not proven",
+      "role": "Granddaughter of Auden Hallowell; arranged the taking of Lycetta from the inside for the peacemaker (LN25, LN27), and sent the warning of Steeliea's raid that reached Gobe.Lynn (LN23); suspected of the warning by Steeliea and not proven",
       "affiliation": {
         "ref": "elven-council"
       },
@@ -1317,7 +1318,8 @@
       "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all, because the five Razor Owls among them knew of the warning (LN20, LN23)",
       "worked_for": {
         "ref": "corisande-sorrel"
-      }
+      },
+      "species": "high elf"
     },
     {
       "id": "corisande-sorrel",
@@ -1330,9 +1332,12 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "desert elf",
       "role": "Peacemaker to the High Council families; enlisted Tuiolet Hallowell and tipped off the Sareths; the Veil's unknowing weapon",
-      "knows": "Does not know that the Veil exists"
+      "knows": "Does not know that the Veil exists",
+      "brother": {
+        "ref": "man-in-white"
+      }
     },
     {
       "id": "dozo",
@@ -1910,11 +1915,11 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "allegiance": "none (a syndicate of Confederacy expatriates)",
+      "allegiance": "none (a syndicate of high elves; a High Council family)",
       "base": {
         "ref": "cistern-quarter"
       },
-      "notes": "Desert-elf syndicate running Eclipsera's underlevel smuggling; members swear on the family's cup, a criminal echo of the Cupbearers' Oath; owns the Sareth line; keeps a helicopter; its cleaner is the man in white"
+      "notes": "High-elf syndicate running Eclipsera's underlevel smuggling, which employs desert elves (LN32); members swear on the family's cup, a criminal echo of the Cupbearers' Oath; owns the Sareth line; keeps a helicopter"
     },
     {
       "id": "noon-company",
@@ -5869,6 +5874,24 @@
         "felia-wynshade",
         "lycetta",
         "long-night-inspector"
+      ]
+    },
+    {
+      "id": "LN32",
+      "sequence": 95,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the two elven peoples, the Sareths and the man in white. The desert elves are dark-skinned. The self-proclaimed high elves come historically from the north and the temperate plains and are fair-skinned. Many high families employ desert elves as enforcers, for what they call their natural durability and martial prowess. Most of the desert elves in the game were born in the Crown and have never lived in or been to the Confederacy; Ilyas Tehrun is a notable exception, and so is Qadir Mell. The Sareths are high elves who employ Ilyas, which amends LN3: they are not a desert-elf syndicate of Confederacy expatriates. The man in white appeared working for the Sareths on the Long Night only, and Ilyas had never seen him before; he is tied to the peacemaker, Corisande Sorrel, and not to the Sareths, which amends LN3 to LN5 on whose man he was and on who had Ilyas shot. Sorrel and he are brother and sister, and desert elves. The author holds this last lightly. Books V, VI and VIII.4.7.",
+      "affected_entities": [
+        "sareth-family",
+        "ilyas-tehrun",
+        "qadir-mell",
+        "man-in-white",
+        "corisande-sorrel",
+        "elven-council",
+        "lycetta",
+        "auden-hallowell",
+        "tuiolet-hallowell"
       ]
     }
   ],
