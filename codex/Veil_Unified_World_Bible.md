@@ -2901,6 +2901,8 @@ Silver-haired elf; son of **Perrin Hallowell**, who founded Hallowell Arms in A.
 
 **Who warned him [LN55].** He knew that an elf would come. Corisande Sorrel had told him, as a friend.
 
+**His plea [LN56].** *I have a committee in the morning*, he says, among the rest of it. He chairs it (VIII.4.7), and nobody has told him that it was postponed the day before.
+
 **What he died for [LN26].** The Sareths had been told that a Hallowell was behind the loss of their daughter, and not which Hallowell. It was his granddaughter Tuiolet. *Please*, he said at the end. *I have grandchildren.*
 
 ## The Man in White [R — LN3, LN32]
@@ -2969,12 +2971,14 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
 
-**Why nobody sees her.** The high families have never offered her a seat, and have never noticed that they did not. It does not occur to them that she could want anything. The Veil's file has her as harmless, in the families' own words. Serin is the one who read further.
+**How she is seen [LN56].** All elves look on her with respect and reverence. Her station is high, and she is never taken for the help. She gives off warmth and security. The player first meets her at Tuiolet's masked ball, in a cinematic entrance, and nobody explains who she is (LN54). She takes Ilyas's arm when a guard is about to unmask him, and walks him safely across the floor. *When did you last eat?* she asks. *Somebody asked me to dinner tonight*, he says. *I couldn't...* *...stay*, she says. *I know, dear.*
+
+**Why nobody sees her.** They bow to her, and the high families have never offered her a seat, and have never noticed that they did not. It does not occur to them that she could want anything. The Veil's file has her as harmless, in the families' own words. Serin is the one who read further.
 
 **Who she is.** Centuries ago hers was the first desert house to be offered a seat on the High Council. The Council destroyed the family instead and gave it out as an accident. She and her brother were children, and were listed among the dead. Now she comforts the houses that did it and helps them to destroy one another. The mourning is for them. She calls it peace, and that is the only lie she tells, because she tells it to herself. What was done to her family was real, and she is right about it. The Veil had the proof in its archive, and made use of her with it.
 
@@ -5242,7 +5246,7 @@ Amri Seln is Ilyas's partner in the skirmish lab and has no part in the story; D
 - **What the inspector sees.** Grief. The body was moved to safety and laid straight. The killer loved this man, knew before he came that he might have to kill him, and hoped not to. None of the other dead has a flower.
 - **What it tells him.** A desert-elf constable born in the Crown is ashamed not to know what it is: his grandmother would have. So the killer is not from here. In a city of twenty-nine million that leaves a handful.
 - **The second flower.** There is another in Qadir's breast pocket. He had set the table in case Ilyas came to eat, and he had brought a flower in case he did not. Each of them had come ready to set the other free.
-- **The table.** *Proposed, from the author's thought of the same flower standing on a table in the restaurant:* one table in the dining room is laid for two, and on it is a small vase with water in it and nothing else. Ilyas stops at it for a moment and says nothing about the vase. Qadir had taken the flower out of it when he went to wait at the door. The stem in his pocket was cut that evening and is still wet, which is how the inspector knows that there was a table.
+- **The table [LN56].** From the author's thought of the same flower standing on a table in the restaurant: one table in the dining room is laid for two, and on it is a small vase with water in it and nothing else. Ilyas stops at it for a moment and says nothing about the vase. Qadir had taken the flower out of it when he went to wait at the door. The stem in his pocket was cut that evening and is still wet, which is how the inspector knows that there was a table.
 - **Where it goes.** The inspector chases Ilyas down into the Pit, carries Qadir's flower with him, and lays it on the table in front of him. *He had one too.* It is how they meet. Ilyas keeps it, and at the end he has one flower, and the man in white.
 - **The ones without.** Ilyas has killed other desert elves on that night and in thirty years, and gave them nothing.
 
@@ -6002,6 +6006,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN54 — The prologue explains nothing.** Ruling of the author on how the story is told. There is no scene at the beginning that explains anything. Part of the storytelling device is that Barnaby Huckle's investigation uncovers the backstory. Books VIII.4.2 and VIII.4.6.
 
 **LN55 — She told both sides.** The author approves who warned Auden Hallowell. It was Corisande Sorrel. As a friend to both houses she told him that the Sareths might send someone, and it was true. He felt safe behind the men he had paid and did not cancel the ball. It answers the question that Barnaby Huckle carries away from the field. Books VI and VIII.4.6.
+
+**LN56 — The whole room bows.** Rulings of the author on the prologue. Corisande Sorrel has a cinematic introduction at the masked ball that exudes warmth and security. She is viewed with respect and reverence by all elves and has a high station, and is not viewed as help. Her walk across the floor on Ilyas Tehrun's arm is approved. So are the table laid for two with its empty vase, which he passes in the dining room of the Lantern, and Auden Hallowell's plea that he has a committee in the morning. Books VI and VIII.4.6.
 
 ---
 

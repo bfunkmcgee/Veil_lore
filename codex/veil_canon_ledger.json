@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 118
+    "latest_ruling_sequence": 119
   },
   "cosmology": {
     "tiers": [
@@ -1323,7 +1323,8 @@
       },
       "history": "A child of the first desert house to be offered a seat on the High Council, which the Council destroyed and gave out as an accident; listed among the dead (LN33)",
       "old_god": "Partly influenced and corrupted by one of the Old Gods, which the Veil knew; it is not the hand behind the case (LN47). Proposed: Shai-Vel, cult title Meireth of the Hollow Hand",
-      "told_both_sides": "Told the Sareths that a Hallowell had taken their daughter (LN26), and warned Auden Hallowell that they might send someone (LN55)"
+      "told_both_sides": "Told the Sareths that a Hallowell had taken their daughter (LN26), and warned Auden Hallowell that they might send someone (LN55)",
+      "standing": "Viewed with respect and reverence by all elves; of high station; warm, and people feel safe with her (LN56)"
     },
     {
       "id": "dozo",
@@ -6181,6 +6182,17 @@
         "corisande-sorrel",
         "auden-hallowell",
         "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN56",
+      "sequence": 119,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the prologue. Corisande Sorrel has a cinematic introduction at the masked ball that exudes warmth and security. She is viewed with respect and reverence by all elves and has a high station, and is not viewed as help. Her walk across the floor on Ilyas Tehrun's arm is approved. So are the table laid for two with its empty vase, which he passes in the dining room of the Lantern, and Auden Hallowell's plea that he has a committee in the morning. Books VI and VIII.4.6.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "auden-hallowell"
       ]
     }
   ],
