@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 106
+    "latest_ruling_sequence": 107
   },
   "cosmology": {
     "tiers": [
@@ -1375,7 +1375,7 @@
       },
       "species": "human",
       "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe. In the later stories the luthier and symphony instrument repairer whom Serin comes to love",
-      "household": "A grown daughter who has a mental illness, and a dog",
+      "household": "A grown daughter, whose illness makes her see connections that are not there and who wants to look after someone for once (LN44), and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
       "era": "A.V. 2321",
       "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)",
@@ -1399,7 +1399,10 @@
         "LN38",
         "LN39",
         "LN40",
-        "LN41"
+        "LN41",
+        "LN42",
+        "LN43",
+        "LN44"
       ],
       "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)"
     }
@@ -6028,6 +6031,16 @@
       "affected_entities": [
         "barnaby-drath",
         "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN44",
+      "sequence": 107,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves the account of Barnaby Drath's daughter. Her illness makes her see connections that are not there, such as that the house is watched or that the same man was on the tram twice. Most of the time she is wrong, and it frightens her. He never laughs and never argues, and checks the locks with her every time. His connections would sound mad said aloud and are right; hers sound the same and are not; and he is gentle with her partly because he knows how thin that line is. After his memory is taken she is right once: the Veil has been through the house and put everything back. He cannot remember why that would be true, checks the locks with her as always, and this time finds something. She wants to look after someone for once. The game opens on him comforting her and ends on her comforting him: he has lost a word, she waits with him until it comes, and she sets the card beside his breakfast. Her illness is no secret gift; what matters is that he took her seriously when she was wrong. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-drath"
       ]
     }
   ],
