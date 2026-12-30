@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 108
+    "latest_ruling_sequence": 109
   },
   "cosmology": {
     "tiers": [
@@ -1375,7 +1375,7 @@
       },
       "species": "human",
       "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe. In the later stories the luthier and symphony instrument repairer whom Serin comes to love",
-      "household": "A grown daughter, whose illness makes her see connections that are not there and who wants to look after someone for once (LN44), and a dog",
+      "household": "A daughter of fourteen, born when he was eighteen, whose illness makes her see connections that are not there and who wants to look after someone for once (LN44, LN46), and a dog",
       "method": "Reads scenes; from very little he sees that apparently random violence is connected",
       "era": "A.V. 2321",
       "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)",
@@ -1403,9 +1403,14 @@
         "LN42",
         "LN43",
         "LN44",
-        "LN45"
+        "LN45",
+        "LN46"
       ],
-      "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)"
+      "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)",
+      "ages": {
+        "long_night": 32,
+        "arc2": "about fifty (49 to 56)"
+      }
     }
   ],
   "orders": [
@@ -6050,6 +6055,17 @@
       "kind": "canon",
       "date": "2026-12-30",
       "decision": "The author approves the back door. What Barnaby Drath finds when he checks the locks, after his memory is taken, is that the back door no longer sticks. It has stuck for years, and he and his daughter have a routine for it, lift, push and turn, from every bad night she has had. The Veil put everything back perfectly and mended the one thing that was supposed to be broken, and only these two would notice, because of her illness. It is where the luthier begins, with his small imperfections and his distrust of a perfect system. The first *No* tells him that someone was there, and the second, over the card, where to start looking. The house was searched while she was out, so Serin's promise about her stays true. Book VIII.4.7.",
+      "affected_entities": [
+        "barnaby-drath",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN46",
+      "sequence": 109,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on ages. Barnaby Drath is in his early thirties in A.V. 2321, so that he is somewhat younger when he and Serin Veyra meet again. He had his daughter at eighteen and she is fourteen during the game, which makes him thirty-two. This replaces the grown daughter of LN19. He is about fifty in Arc II (A.V. 2338 to 2345). Books VI and VIII.4.7.",
       "affected_entities": [
         "barnaby-drath",
         "serin-veyra"
