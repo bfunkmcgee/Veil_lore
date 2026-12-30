@@ -2965,7 +2965,7 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **The field [LN20, LN23].** She paid the men who met Ilyas Tehrun in the field on the Long Night. She knew that he would kill them all, and she wanted the five Razor Owls among them dead because of what they knew: that there had been a warning, and who it could be traced to.
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
@@ -2973,6 +2973,14 @@ An old desert elf, dry and funny, who always wears mourning, and nobody asks for
 **Why nobody sees her.** The high families have never offered her a seat, and have never noticed that they did not. It does not occur to them that she could want anything. The Veil's file has her as harmless, in the families' own words. Serin is the one who read further.
 
 **Who she is.** Centuries ago hers was the first desert house to be offered a seat on the High Council. The Council destroyed the family instead and gave it out as an accident. She and her brother were children, and were listed among the dead. Now she comforts the houses that did it and helps them to destroy one another. The mourning is for them. She calls it peace, and that is the only lie she tells, because she tells it to herself. What was done to her family was real, and she is right about it. The Veil had the proof in its archive, and made use of her with it.
+
+**The old god [LN47].** Part of what she does is the influence of one of the Old Gods (Book I, I.2), which has corrupted her. The Veil knew it. It does not make her wrong about what was done to her family, and it is not the hand behind the case.
+
+*Proposed:*
+
+- **Which one.** Shai-Vel, the Chord That Would Not Release, whom the street calls Meireth of the Hollow Hand: the steward of bonds, whose sin was to turn a bond into ownership. It never lies to her. It only will not let the grief end. Anyone else would have healed centuries ago. Nobody in the game says the god's true name.
+- **She finishes people's sentences**, and is always right (X.5). At first it seems kind. *I never meant for her to be*, says Tuiolet. *Left like that*, says Sorrel. *I know, dear.*
+- **The ring.** She wears her parents' two wedding rings, melted into one in the fire. The god's sigil is two interlocked rings crushed into a single ellipse.
 
 **Ilyas.** She sent a desert elf to be thrown away by a high family, which is what was done to her own. She was born in the Crown and has never seen the desert, and he has.
 
@@ -3369,6 +3377,16 @@ Nobody explains the joke (LN18).
 - **It answered Steeliea's favor.** It could find Lycetta at once because it had known where she was all along. Steeliea asked the culprit for help.
 - **It did the sum.** A rival to the Crown was broken without a war that might have killed thousands. A few people signed for it, and most of the Veil never knew.
 
+**Why, and how it was done [LN47].** It was a combined thing. A recent event, which the game shows, was about to give the High Council more power, and Serin used Sorrel to weaken it. The author leans to the power of money, made greater still on the back of Tuiolet Hallowell's breakthroughs in robotics and cybernetics. The Veil knew of Sorrel's corruption by the old god as well. The beauty of Serin's plot is that she moved all of these forces and problems so that they resolved themselves.
+
+*Proposed:*
+
+- **The contract.** The city is about to hand its policing to Tuiolet's machines. Auden Hallowell has bought badges for years, and now he will not need to. The Hallowells build them, and the Sareths pay for them and move them. Two houses that have never trusted each other are about to own the law in Eclipsera together, and would never need the Crown again. That is why Tuiolet and Lycetta were friends in public.
+- **The ball is the launch.** Half of the guests are buyers. Dozo and Domo, hanging over them as chandeliers, are what is for sale.
+- **Sorrel made the match.** The partnership is her finest peace. It is how she came to be trusted in both houses at once.
+- **How each problem solves another.** Sorrel breaks the two houses. Ilyas breaks the Hallowells and is lost to the Sareths. Gobe\.Lynn, out of a grudge, turns the machines on the room in front of everyone who had come to buy them, and nobody will put them on a street corner after that. The Razor Owls die in the field. Sorrel shows herself in doing it, and Ilyas, Steeliea and the inspector deal with a god-touched woman whom the Veil never had to approach. Serin moved nobody. She found out what each of them wanted, and stood it in front of them.
+- **The piece that she did not place.** Everyone in it could be steered because everyone in it wanted something: money, a seat, revenge, their name back. The inspector wanted nothing but to understand it. He is in no one's plan, and it is why he is the one who sees it.
+
 **The calling card.** The cover story is dated before the crime, because the paperwork comes first.
 
 - **The field.** Kindley Acres' letter denying the men was written the day before they died.
@@ -3394,6 +3412,8 @@ She pauses before it. It is the only time she hesitates in the game.
 **What Ilyas finds out.** *Proposed:* the Sareths told him that the tower was business, a matter of pistols in their streets. When he meets Lycetta in the Pit he learns that he killed a man over her, that she was alive all the while, and that the family knew it. They did not send him for love of her. They sent him because they had been insulted.
 
 **The end [LN37, LN38, LN41].** The players defeat Sorrel, who has seemed to be the great villain. Afterward comes what looks like a feel-good scene. The inspector bumps into Serin at the coffee shop and they begin to talk, and it seems a cute chance at romance for two quirky and likable people. Part of the way through, his genius catches on several innocuous things, and he suddenly puts the whole of the deeper plot together. Then earlier scenes of hers play again in longer versions. They had seemed innocent, and the missing details show her as the mastermind behind all of it. The feeling goes from sweetness to horror.
+
+*Proposed, how Sorrel is defeated:* she and the man in white fight together, in perfect time with each other, as those whom Shai-Vel has touched do (X.5.1). He falls first, and she will not let him go. Her dead family begin to speak through her, and she is on the way to becoming a Griefknot (Book X). Hitting her does nothing. By the old belief of the desert the dead man now serves the one who killed him, and Ilyas lays the last wellflower in his mouth (V.3.5). *By the old law he's mine now. And I let him go.* The rite releases, and the god is the one that never does, so she has no answer to it. What is left is a very tired old woman. For the inspector it is a rescue, and he treats it as one.
 
 **By chance [LN41].** They meet by chance and not by design. She has no plan to erase his memory, or any plan at all. She knows who he is, because during his adventure with Ilyas she had to intervene at certain points, which the player does not learn until the reveal. She feels quite secure: there is no way that he could put anything together. She finds him interesting, and now that he is not work she does not mind talking to him, and feels a first attraction. They work up to the first conversation minigame that she wins, and the players say *aww*.
 
@@ -3434,7 +3454,7 @@ She pauses before it. It is the only time she hesitates in the game.
 - **The file.** Serin's report is one page. *Objective met. Losses negligible.* Everything in it is true (CR1). She turns off the lamp and goes home, where Felia, who is eighteen, asks how her day was. *Uneventful*, she says, and it is the first time that it is a lie.
 - **The credits** begin to run over the coffee, as if the game were done, and stop when he stops smiling.
 
-**Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here.
+**Kept out.** Kael Tharanis and the Concord belong to Arc I, four years later, and are not the hand here. Neither is the old god that has corrupted Sorrel (LN47): it shaped her, and Serin ran the case.
 
 ### VIII.4.8 The Woman at Perch Coffee [LN27 to LN31]
 *The author's design. What is marked as proposed waits for his word.*
@@ -4003,6 +4023,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN45 — The back door.** The author approves the back door. What Barnaby Drath finds when he checks the locks, after his memory is taken, is that the back door no longer sticks. It has stuck for years, and he and his daughter have a routine for it, lift, push and turn, from every bad night she has had. The Veil put everything back perfectly and mended the one thing that was supposed to be broken, and only these two would notice, because of her illness. It is where the luthier begins, with his small imperfections and his distrust of a perfect system. The first *No* tells him that someone was there, and the second, over the card, where to start looking. The house was searched while she was out, so Serin's promise about her stays true. Book VIII.4.7.
 
 **LN46 — Thirty-two and fourteen.** Ruling of the author on ages. Barnaby Drath is in his early thirties in A.V. 2321, so that he is somewhat younger when he and Serin Veyra meet again. He had his daughter at eighteen and she is fourteen during the game, which makes him thirty-two. This replaces the grown daughter of LN19. He is about fifty in Arc II (A.V. 2338 to 2345). Books VI and VIII.4.7.
+
+**LN47 — They resolve themselves.** Rulings of the author on Corisande Sorrel and on why Serin Veyra ran the case. Part of Sorrel's behavior is influenced by one of the Old Gods, which has corrupted her. Serin's reason was a combined thing. She used Sorrel to weaken the elven High Council, because a recent event, to be shown in the game, would increase its power; the author leans to capitalist power, further consolidated on the back of cybernetic and robotic breakthroughs of Tuiolet Hallowell's, and leaves room for something else. In combination with it the Veil knew of Sorrel's corruption by the old god. Part of the beauty of Serin's plot is that she manipulated all of these forces and issues so that they resolved themselves. Which god it is, the contract for the machines, and how Sorrel is defeated are proposed. Books VI and VIII.4.7.
 
 ---
 
