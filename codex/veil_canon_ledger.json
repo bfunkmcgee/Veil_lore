@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 82
+    "latest_ruling_sequence": 83
   },
   "cosmology": {
     "tiers": [
@@ -1003,7 +1003,8 @@
         "corven-sayle": "Ashcombe is Sayle's camouflage; he worked out Division 13 weeks early and said nothing"
       },
       "as_soldier": "Poor with a rifle; the squad arranges itself to keep him alive; permadeath applies and losing him kills the intelligence layer",
-      "closed_case": "A.V. 2319 Eclipsera file closed as ordinary crime — an underpass, a row of cups, three deaths blamed on exposure. It was a Hushfolk working. He does not know."
+      "closed_case": "A.V. 2319 Eclipsera file closed as ordinary crime — an underpass, a row of cups, three deaths blamed on exposure. It was a Hushfolk working. He does not know.",
+      "bought_badges": "Never bought by Hallowell; knew that other officers were, and largely chose to ignore it as part of a machine of society he could not fix (LN20)"
     },
     {
       "id": "ilyas-tehrun",
@@ -1260,7 +1261,10 @@
       "born_to": {
         "ref": "sareth-family"
       },
-      "era": "Taken and cast out before the Long Night, A.V. 2321"
+      "era": "Taken and cast out before the Long Night, A.V. 2321",
+      "taken_by": {
+        "ref": "razor-owls"
+      }
     },
     {
       "id": "gobe-lynn",
@@ -1275,7 +1279,10 @@
       },
       "species": "goblin",
       "role": "Enigmatic and famous hacker and terrorism broker; behind the kidnapping of Lycetta",
-      "state": "At large"
+      "state": "At large",
+      "worked_through": {
+        "ref": "razor-owls"
+      }
     },
     {
       "id": "tuiolet-hallowell",
@@ -1294,7 +1301,8 @@
       },
       "grandfather": {
         "ref": "auden-hallowell"
-      }
+      },
+      "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all (LN20)"
     },
     {
       "id": "dozo",
@@ -1312,7 +1320,8 @@
       "state": "Rebuilt after each defeat, with the repairs showing",
       "built_by": {
         "ref": "tuiolet-hallowell"
-      }
+      },
+      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)"
     },
     {
       "id": "domo",
@@ -1330,7 +1339,8 @@
       "state": "Rebuilt after each defeat, with the repairs showing",
       "built_by": {
         "ref": "tuiolet-hallowell"
-      }
+      },
+      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)"
     },
     {
       "id": "long-night-inspector",
@@ -1797,6 +1807,20 @@
         "ref": "eclipsera"
       },
       "notes": "Run by Qadir Mell for Hallowell; the family's stop on the Sareth line lies beneath it, reached by a private lift behind a tiled wall in the kitchen"
+    },
+    {
+      "id": "kindley-acres",
+      "name": "Kindley Acres",
+      "tag": "R",
+      "ruling": "LN20",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "type": "farm company at the Sprawl's farm edge, outside Eclipsera",
+      "notes": "The field of the Long Night is its land; it has no record of the dead men as employees. Its owner is unruled"
     }
   ],
   "factions_modern": [
@@ -1925,6 +1949,20 @@
       },
       "allegiance": "not recorded",
       "notes": "A noble line of knight-like protectors, officially shamed over an incident a few hundred years ago and still held in high regard by many across the land"
+    },
+    {
+      "id": "razor-owls",
+      "name": "The Razor Owls",
+      "tag": "R",
+      "ruling": "LN20",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "G",
+        "unfiled": false
+      },
+      "allegiance": "none (a street gang that takes paid work)",
+      "notes": "Dockside street gang of Eclipsera; took Lycetta for Gobe.Lynn; those absent from Steeliea Razorgrove's raid lived, and five of them, dressed as field hands, died in the field on the Long Night, paid by Tuiolet Hallowell; later moved stolen medical crates through Dock Tunnel B-12"
     }
   ],
   "systems": {
@@ -5624,6 +5662,25 @@
         "gobe-lynn",
         "emrys-ashcombe",
         "ilyas-tehrun"
+      ]
+    },
+    {
+      "id": "LN20",
+      "sequence": 83,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on what LN19 left open. The five criminals in the field were Razor Owls, the dockside gang. The Razor Owls took Lycetta for Gobe.Lynn, and these men lived because they were not there when Steeliea Razorgrove's team came. Tuiolet Hallowell paid them to attack Ilyas Tehrun, knowing that they would all die. The farm company is Kindley Acres. Emrys Ashcombe was never bought by Hallowell: his ethics and moral code would not allow it. He knew that others were, and largely chose to ignore it as part of a machine of society he could not fix; LN4's every badge between the farm edge and the tower therefore means the officers who worked that ground. Dozo and Domo may be in disguise where no fight follows, which widens LN18. At Hallowell's funeral the author's plan is an insult-trading minigame in place of a fight: the machines stay in their covert forms, lose to Steeliea and are hurt in their pride, and Tuiolet has to contain her rage in public. LN19 otherwise stands as proposed. Books V, VI and VIII.4.6.",
+      "affected_entities": [
+        "razor-owls",
+        "kindley-acres",
+        "tuiolet-hallowell",
+        "lycetta",
+        "gobe-lynn",
+        "steeliea-razorgrove",
+        "emrys-ashcombe",
+        "dozo",
+        "domo",
+        "long-night-inspector"
       ]
     }
   ],
