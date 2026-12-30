@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 115
+    "latest_ruling_sequence": 116
   },
   "cosmology": {
     "tiers": [
@@ -1013,7 +1013,8 @@
         "ref": "the-long-night"
       },
       "state_after": "Right arm lost at the shoulder and the lattice dark under the null (LN5); in the Pit, fighting with the dagger in his left hand",
-      "unwitting": "The unwitting weapon by which the larger villain set the Sareths and the Hallowells at war (LN26)"
+      "unwitting": "The unwitting weapon by which the larger villain set the Sareths and the Hallowells at war (LN26)",
+      "arm": "Lost in the fall; the scrap arm; Dozo, for the heist; then his own again, stolen back in it (LN52, LN53)"
     },
     {
       "id": "auden-hallowell",
@@ -6145,6 +6146,17 @@
         "tuiolet-hallowell",
         "ilyas-tehrun",
         "dozo"
+      ]
+    },
+    {
+      "id": "LN53",
+      "sequence": 116,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves what the heist is for: Ilyas Tehrun steals back his own arm. It follows that the joining, which LN11 [P] put at the end of Act I, comes after the heist. Book VIII.4.9.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "tuiolet-hallowell"
       ]
     }
   ],

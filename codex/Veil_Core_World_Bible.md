@@ -3291,7 +3291,7 @@ A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls 
 | 8. The yard at night | The Sump's yard | Tea on the back step; the old ways tried, and gone |
 | 9. Short Hand | The Sump's yard, a week of mornings | Five lessons, and a bout to three touches against Tamm |
 
-*Designed and not yet built: beats 3 to 5, the scrap arm, the Pump King's prize and the joining (LN11 [P]).*
+*Designed and not yet built: beats 3 to 5, the scrap arm and the Pump King's prize (LN11 [P]). The joining moves to after the heist (LN53, VIII.4.9).*
 
 ### VIII.4.4 Mechanics [G]
 - **Tempo and balance.** Every action costs tempo, and a fighter's footing is kept in balance pips that blows, shoves and sweeps knock away. Rooms are furnished, and what breaks in a fight goes on the bill.
@@ -3533,21 +3533,24 @@ From time to time, and without warning, the story jumps to the life of a woman t
 - **The day he is back [LN31].** He tells her why. *I am sorry for your loss*, she says, perfectly. Then she asks how his brother's name is spelled, and writes it down, and he is moved, because nobody else has asked. She had it wrong in the report. At her first coffee she was told that a date was wrong and did not change it, because it was not wrong. This is an error, so she corrects it. Then she asks whether he will be there tomorrow, and that is the only thing in the conversation that matters to her.
 - **Where the wall does not hold [LN31].** Felia is her work and her home at once. It is why she pauses when the inspector asks whether she has children: she does not know from which side to answer. She has taught Felia to live behind the same wall. In Felia's story it comes down for both of them.
 
-### VIII.4.9 The Heist [LN52]
+### VIII.4.9 The Heist [LN52, LN53]
 *The author's idea. What is marked as proposed waits for his word.*
 
 During the course of the game, after their showdown, Ilyas Tehrun and Tuiolet Hallowell join forces for a heist of sorts, in which **Dozo becomes Ilyas's arm**. They are allies by then, trying to unravel the greater mystery.
 
+**What they steal [LN53].** His own arm. Tarr's men took it from the spike, still lit, and sold it as the only intact Noon lattice that anyone can buy (LN11). So the joining, which LN11 put at the end of Act I, comes after the heist. The order of his arms is none, then the scrap arm that Nim made him, then Dozo, and then his own.
+
 *Proposed:*
 
-- **What they steal.** His own arm. Tarr's men took it from the spike, still lit, and sold it as the only intact Noon lattice that anyone can buy (LN11). It is in a vault of Lumen Vast's, and Tuiolet is a Hallowell and knows the building. She wants the paper that shows who promised her the seat. He needs an arm to steal his arm.
+- **Who bought it.** Tuiolet did. A gilded arm is the finest thing that anyone who joins machines to people could hope to own. She did not know whose it was. *You bought my arm*, he says. *It was a very good price*, she says. She locked it in the family's vault, and since her fall her own keys no longer open the building, so she is robbing herself. He needs an arm to steal his arm.
+- **What she is after.** The paper that shows who promised her the seat is in the same vault.
+- **Whole again.** He faces the man in white with both arms, for the first time since the man in white shot him.
 - **Why Dozo.** The null in him kills any cell wired in near him (VII.0.1), so no arm that money can buy has ever worked on him. The scrap arm has no cell, and is broken in the showdown. Tuiolet's coupling takes to anything. The player spends the best mission of the game with the reason for the whole case bolted to his shoulder, and nobody remarks on it.
 - **The clock.** The null reaches Dozo too, only more slowly. He has about an hour. He gets slower and quieter, and stays polite. At the end he goes dark. They come back, and he does.
 - **Please and thank you.** Dozo asks before every blow. Domo, who has come as Tuiolet's umbrella, thanks them after it. *Please hold still.* *Thank you for holding still.* Ilyas tells the arm to be quiet, and it apologizes.
 - **What they find.** His arm, and one box of paper from the Hallowell files. It is the minutes of a committee on couplings and fittings. Everyone is disappointed but Barnaby Huckle, who takes it home to read. Item four is in the player's hands from then on.
 - **The lucky break.** The guard on the last door has been called away. It was Serin. She knew what was in the box, and could not imagine that anyone would read it.
 - **No forgiveness.** Steeliea lost half of an ear over what Tuiolet did, and Lycetta lost far more. They work with her, and do not forgive her. Tuiolet is found at fault by the High Council for the fall of her house, and has the shame ritual done to her as Steeliea did.
-- **The order of the arms.** None; the scrap arm, which Nim made him; Dozo, whom Tuiolet lent him; and then his own. LN11 puts the joining at the end of Act I. It would move to after the heist, so that he is whole again for the first time when he meets the man in white.
 
 ---
 
@@ -4094,6 +4097,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN51 — Huckle and Sylvie.** Ruling of the author on names. The inspector, constable and luthier recorded as Barnaby Drath is Barnaby Huckle, and his daughter is Sylvie. The record of earlier rulings keeps the old name. Books VI and VIII.4.7.
 
 **LN52 — The arm that says please.** Rulings of the author. After a showdown with Ilyas Tehrun, Tuiolet Hallowell is knocked down a peg, and then she and Ilyas become allies as they try to unravel the greater mystery. During the course of the game there is a mission in which they join forces for a heist of sorts, and in it Dozo becomes Ilyas's arm. What they steal, why it can be only Dozo, and that the joining of LN11 would come after it are proposed. Books VI and VIII.4.9.
+
+**LN53 — His own arm.** The author approves what the heist is for: Ilyas Tehrun steals back his own arm. It follows that the joining, which LN11 [P] put at the end of Act I, comes after the heist. Book VIII.4.9.
 
 ---
 
