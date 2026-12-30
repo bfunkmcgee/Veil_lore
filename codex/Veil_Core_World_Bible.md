@@ -2958,12 +2958,14 @@ An enigmatic and famous goblin hacker and terrorism broker, who worked through a
 ## The Razor Owls [R — LN20, LN23, LN25]
 A dockside street gang of Eclipsera, hard-bitten and opportunistic. They took Lycetta for Gobe\.Lynn, which they could do only because Tuiolet Hallowell had opened the way from the inside (LN25). Gobe\.Lynn was warned that Steeliea Razorgrove's team was coming, pulled five of them out and left the rest to die (LN23). On the Long Night of A.V. 2321 those five, dressed as field hands, met Ilyas Tehrun in a field of **Kindley Acres**, at the Sprawl's farm edge, and he killed them. The gang outlived them, and was moving stolen medical crates through Dock Tunnel B-12 when Felia met it.
 
-## Tuiolet Hallowell [R — LN16, LN17, LN20, LN23, LN25, LN26]
+## Tuiolet Hallowell [R — LN16, LN17, LN20, LN23, LN25, LN26, LN50, LN52]
 The granddaughter of **Auden Hallowell**, of the High Council family. Some of Steeliea Razorgrove's intelligence points to Tuiolet Hallowell as the one behind Gobe\.Lynn's warning. For Steeliea it is a lead and not a finding. The lead is right (LN23), and the purpose is not yet known.
 
 **The kidnapping [LN25].** She arranged the taking of Lycetta for someone above her, the peacemaker (below), and never knew that the Veil stood behind them both (LN27). A street gang could never have reached a Sareth by itself. Tuiolet used her inside connections to make the conditions for it: Lycetta where the Razor Owls could get to her, with as little security as possible, and the Owls told what they needed to know to take her with ease. She invited Lycetta out for the day, asked the Sareths to keep the guards few, as one High Council house to another, and then sent a note that she was ill. Lycetta waited alone, and the Owls came. The note is dated the day before (LN26).
 
 **The field [LN20, LN23].** She paid the men who met Ilyas Tehrun in the field on the Long Night. She knew that he would kill them all, and she wanted the five Razor Owls among them dead because of what they knew: that there had been a warning, and who it could be traced to.
+
+**Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
 ## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
@@ -2990,12 +2992,14 @@ An old desert elf, dry and funny, who always wears mourning, and nobody asks for
 
 **The Razorgroves.** The incident that shamed the house was its attempt to save hers. It was the only one that tried, and she has hated it for centuries for failing. Her brother knew. Steeliea is the one who tells her.
 
-## Dozo and Domo [R — LN18, LN20, LN24]
+## Dozo and Domo [R — LN18, LN20, LN24, LN50, LN52]
 Two machines, tall, armored and built for killing. **Tuiolet Hallowell** made them and keeps them as her bodyguards and enforcers. **Dozo** is the broad one, in slatted armor with tusks and flat gilt horns, and carries a long curved blade. **Domo** is the lean one, hooded, with horns like needles, and carries a glaive. Both weapons are steel with an edge of plasma.
 
 They have beautiful manners. Dozo asks and Domo thanks, whatever they have been sent to do: *Please expose your neck and arteries for a painless demise. Thank you for your cooperation in your annihilation.* Nobody in the world remarks on what their names mean.
 
 **They come back.** Beaten, they are not finished. Tuiolet recovers them and builds them again, and the repairs show. **They are there first.** Wherever they are met, they were already in the room, disguised as something ridiculous. The disguise comes before a fight and never after one, though they may also be in disguise where no fight follows (LN20). They were first met on the Long Night of A.V. 2321, hanging over the ballroom of Tuiolet's masked ball as two great chandeliers. In the fight that followed Gobe\.Lynn hacked them, to sabotage Tuiolet and to show her that they could (LN24).
+
+**The arm [LN52].** In the heist that Ilyas and Tuiolet carry out together, Dozo becomes Ilyas's right arm (Book VIII.4.9).
 
 ## Barnaby Huckle, the Long Night's Inspector [R — LN19, LN27, LN36, LN37, LN40, LN42 to LN46, LN51]
 *What was added beside the author's design is marked as proposed. He is not Emrys Ashcombe, whom Kestrel Squad calls the Inspector.*
@@ -3528,6 +3532,22 @@ From time to time, and without warning, the story jumps to the life of a woman t
 - **The days he is away [LN31].** Somebody else makes her coffee, the same way. She says that it tastes wrong and leaves it. She believes that it is the coffee.
 - **The day he is back [LN31].** He tells her why. *I am sorry for your loss*, she says, perfectly. Then she asks how his brother's name is spelled, and writes it down, and he is moved, because nobody else has asked. She had it wrong in the report. At her first coffee she was told that a date was wrong and did not change it, because it was not wrong. This is an error, so she corrects it. Then she asks whether he will be there tomorrow, and that is the only thing in the conversation that matters to her.
 - **Where the wall does not hold [LN31].** Felia is her work and her home at once. It is why she pauses when the inspector asks whether she has children: she does not know from which side to answer. She has taught Felia to live behind the same wall. In Felia's story it comes down for both of them.
+
+### VIII.4.9 The Heist [LN52]
+*The author's idea. What is marked as proposed waits for his word.*
+
+During the course of the game, after their showdown, Ilyas Tehrun and Tuiolet Hallowell join forces for a heist of sorts, in which **Dozo becomes Ilyas's arm**. They are allies by then, trying to unravel the greater mystery.
+
+*Proposed:*
+
+- **What they steal.** His own arm. Tarr's men took it from the spike, still lit, and sold it as the only intact Noon lattice that anyone can buy (LN11). It is in a vault of Lumen Vast's, and Tuiolet is a Hallowell and knows the building. She wants the paper that shows who promised her the seat. He needs an arm to steal his arm.
+- **Why Dozo.** The null in him kills any cell wired in near him (VII.0.1), so no arm that money can buy has ever worked on him. The scrap arm has no cell, and is broken in the showdown. Tuiolet's coupling takes to anything. The player spends the best mission of the game with the reason for the whole case bolted to his shoulder, and nobody remarks on it.
+- **The clock.** The null reaches Dozo too, only more slowly. He has about an hour. He gets slower and quieter, and stays polite. At the end he goes dark. They come back, and he does.
+- **Please and thank you.** Dozo asks before every blow. Domo, who has come as Tuiolet's umbrella, thanks them after it. *Please hold still.* *Thank you for holding still.* Ilyas tells the arm to be quiet, and it apologizes.
+- **What they find.** His arm, and one box of paper from the Hallowell files. It is the minutes of a committee on couplings and fittings. Everyone is disappointed but Barnaby Huckle, who takes it home to read. Item four is in the player's hands from then on.
+- **The lucky break.** The guard on the last door has been called away. It was Serin. She knew what was in the box, and could not imagine that anyone would read it.
+- **No forgiveness.** Steeliea lost half of an ear over what Tuiolet did, and Lycetta lost far more. They work with her, and do not forgive her. Tuiolet is found at fault by the High Council for the fall of her house, and has the shame ritual done to her as Steeliea did.
+- **The order of the arms.** None; the scrap arm, which Nim made him; Dozo, whom Tuiolet lent him; and then his own. LN11 puts the joining at the end of Act I. It would move to after the heist, so that he is whole again for the first time when he meets the man in white.
 
 ---
 
@@ -4072,6 +4092,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN50 — Bonuses.** Rulings of the author. The coupling is the reason: Tuiolet Hallowell's joint, which lets the part of any machine fit any other; the patent that runs for the natural life of an inventor who is an elf; the forecast for about A.V. 2680, at sixty-one in a hundred; the committee that was to make it the common standard on the morning after the Long Night, item four, with Auden Hallowell in the chair; the notice that it is postponed; and what Serin Veyra tells Barnaby Drath of it over the coffee. The consolidation of the elves' power and the fight against an old god's corruption are also reasons, but it is explained later that such seemingly imminent and impressive threats are typically handled with lower means than having Serin work on them. The main reason that the case was escalated to her desk was the joints and the need for an elegant solution to that problem, and the others were just bonuses. Book VIII.4.7.
 
 **LN51 — Huckle and Sylvie.** Ruling of the author on names. The inspector, constable and luthier recorded as Barnaby Drath is Barnaby Huckle, and his daughter is Sylvie. The record of earlier rulings keeps the old name. Books VI and VIII.4.7.
+
+**LN52 — The arm that says please.** Rulings of the author. After a showdown with Ilyas Tehrun, Tuiolet Hallowell is knocked down a peg, and then she and Ilyas become allies as they try to unravel the greater mystery. During the course of the game there is a mission in which they join forces for a heist of sorts, and in it Dozo becomes Ilyas's arm. What they steal, why it can be only Dozo, and that the joining of LN11 would come after it are proposed. Books VI and VIII.4.9.
 
 ---
 

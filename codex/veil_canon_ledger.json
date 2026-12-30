@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 114
+    "latest_ruling_sequence": 115
   },
   "cosmology": {
     "tiers": [
@@ -1300,7 +1300,8 @@
         "ref": "corisande-sorrel"
       },
       "species": "high elf",
-      "invention": "A coupling that lets the part of any machine fit any other; she thinks that the machines are the invention (LN50)"
+      "invention": "A coupling that lets the part of any machine fit any other; she thinks that the machines are the invention (LN50)",
+      "later": "Knocked down a peg after a showdown with Ilyas Tehrun, and then his ally in unraveling the greater mystery (LN52)"
     },
     {
       "id": "corisande-sorrel",
@@ -1342,7 +1343,8 @@
       "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)",
       "hacked_by": {
         "ref": "gobe-lynn"
-      }
+      },
+      "heist": "Dozo becomes Ilyas's arm in the heist he carries out with Tuiolet (LN52)"
     },
     {
       "id": "domo",
@@ -6131,6 +6133,18 @@
       "decision": "Ruling of the author on names. The inspector, constable and luthier recorded as Barnaby Drath is Barnaby Huckle, and his daughter is Sylvie. The record of earlier rulings keeps the old name. Books VI and VIII.4.7.",
       "affected_entities": [
         "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN52",
+      "sequence": 115,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. After a showdown with Ilyas Tehrun, Tuiolet Hallowell is knocked down a peg, and then she and Ilyas become allies as they try to unravel the greater mystery. During the course of the game there is a mission in which they join forces for a heist of sorts, and in it Dozo becomes Ilyas's arm. What they steal, why it can be only Dozo, and that the joining of LN11 would come after it are proposed. Books VI and VIII.4.9.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "ilyas-tehrun",
+        "dozo"
       ]
     }
   ],
