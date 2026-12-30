@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 102
+    "latest_ruling_sequence": 103
   },
   "cosmology": {
     "tiers": [
@@ -1388,7 +1388,7 @@
     },
     {
       "id": "long-night-inspector",
-      "name": "The Long Night's Inspector (unnamed)",
+      "name": "Barnaby Drath, the Long Night's Inspector",
       "tag": "R",
       "ruling": "LN19",
       "status": {
@@ -5984,6 +5984,18 @@
       "affected_entities": [
         "long-night-inspector",
         "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN40",
+      "sequence": 103,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. The inspector's name is Barnaby Drath. The author is also weighing whether he becomes Serin Veyra's love interest in the later stories, the musician she meets, instead of the constable of LN39. That is not settled, and Ansel Varet's entry is unchanged. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "long-night-inspector",
+        "serin-veyra",
+        "ansel-varet"
       ]
     }
   ],
