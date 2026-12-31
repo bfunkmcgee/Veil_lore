@@ -3032,7 +3032,7 @@ They have beautiful manners. Dozo asks and Domo thanks, whatever they have been 
 
 **The arm [LN52].** In the heist that Ilyas and Tuiolet carry out together, Dozo becomes Ilyas's right arm (Book VIII.4.9).
 
-## Barnaby Huckle, the Long Night's Inspector [R — LN19, LN27, LN36, LN37, LN40, LN42 to LN46, LN51, LN60, LN61]
+## Barnaby Huckle, the Long Night's Inspector [R — LN19, LN27, LN36, LN37, LN40, LN42 to LN46, LN51, LN60 to LN62]
 *What was added beside the author's design is marked as proposed. He is not Emrys Ashcombe, whom Kestrel Squad calls the Inspector.*
 
 Human; an inspector of the Eclipsera Constabulary in A.V. 2321, quirky and a genius. He is thirty-two (LN46), very young for the rank. His daughter **Sylvie**, who is fourteen and has a mental illness, lives with him, and so does a dog. He was eighteen when she was born. On the morning after the Long Night he is woken early with word of the constables slaughtered at the checkpoint and of the other violence that crossed the city. He comforts his daughter, feeds the dog and goes out to the field at the farm edge.
@@ -3051,21 +3051,36 @@ Human; an inspector of the Eclipsera Constabulary in A.V. 2321, quirky and a gen
 
 **How he fights [LN60, LN61].** He is clever, and he is also a capable and serious fighter. He carries a reinforced tactical cane that gives an electric shock at its point, because he tries not to kill, and because Ilyas already has the sword. He fights by geometry, as a school of swordsmen would with the point of a blade.
 
+**The cane is a trick [LN62].** He does not need it to walk. It makes him look weak, and he makes use of that.
+
 *Proposed:*
 
 - **The tip.** Two short steel prongs, like the end of a tuning fork. The spark jumps between them, and it hums. He taps things with it and listens.
 - **How it goes.** He stands upright and hardly moves, with one hand behind his back. He stops smiling. At first he only defends, because he is studying. Then he says one calm thing and ends it. *You drop your left shoulder after the second cut.* He is a human among people who are far stronger than he is, and he wins by being exactly right.
-- **The third setting.** There are three on the collar of the cane. The third is covered with a sticking plaster, and he has never used it.
 - **Beside Ilyas.** The null in Ilyas kills a cell that is near him (VII.0.1), so when the two of them stand too close the cane is only a stick.
 - **Against machines.** It is the best thing that anybody in the party has for Dozo and Domo, and when Dozo is Ilyas's arm he has to be careful where he points it. *Please do not*, says the arm.
 - **The living.** The people whom he beats can be questioned afterward. The dead cannot answer.
 - **Where it comes from.** A dueling school of centuries ago, made by humans for fighting elves.
 
+**When Sylvie is taken [LN62].** At a certain point Sylvie is kidnapped. His anger takes over, and he becomes lethal. He puts the cane aside for an old police revolver, and uses it with an efficiency that is almost inhuman: several shots in quick succession, incredibly accurate, turned off whatever is around him, and setting off chain reactions.
+
+*Proposed:*
+
+- **The holster.** He takes the flask of tea out of it, sets it down carefully, and puts the revolver in. He says nothing, and nobody makes a joke.
+- **The gun.** A Pattern 33 of Ilbright and Sarn's, the constable's revolver (VII.4.1). It has six rounds in it.
+- **The same geometry.** It is what he has done all along with the point of a cane. The room goes quiet, the lines appear across it from wall to pipe to lamp to man, and the player lays them. Then all six go at once.
+- **Why he carries a cane.** *Where did you learn that?* asks Ilyas, who has killed for thirty years and is shaken by it. *I never learned it*, says Barnaby. *That's why I carry a stick.*
+- **It came on a good day.** Sylvie had not been afraid that morning, and they had not checked the locks. So LN44 stands, and she is right once and not here.
+- **Who took her.** The Razor Owls, whom he had identified from the field. They have done it before. Lycetta, the first girl that they took, knows where they would keep her.
+- **Afterward.** He unloads it and cannot make his hands stop. He puts the tea back in the holster.
+- **What he forgets.** When his memory is taken this goes with it. Sylvie saw it, and remembers, and never tells him. It is how she looks after him.
+- **What he is asking.** When he asks Serin about his daughter over the coffee (VIII.4.7), she has been taken once already.
+
 **A human among elves [LN36].** Humans live short lives, and elves of every kind, the long-lived ones most of all, look down on them as stupid. It is a stereotype with a basis in reality: a long life gives an elf far more time to gather knowledge and wisdom. The inspector is an actual genius. He knows a great many facts on a great many subjects, and his quirky manner and his complete lack of gloating or of any sense of superiority hide it until circumstances push it to the surface. Elves find him very unsettling to talk to. They begin by treating him as they would any human, and then he shows, without seeming to try, that he is the equal of most of them, and that in knowledge, intelligence, perception and ability he is beyond most of them. They have never had to deal with that before.
 
 *Proposed:*
 
-- **It is not an act.** He is not playing the fool to catch anyone. He is interested in whatever is in front of him, and assumes that everybody else is too. He never says that he is clever and never corrects anyone in order to win.
+- **It is not an act.** He is not playing the fool to catch anyone. The cane is the one lie he tells (LN62). He is interested in whatever is in front of him, and assumes that everybody else is too. He never says that he is clever and never corrects anyone in order to win.
 - **How it goes.** Condescension; then an aside in which he knows more about the elf's own subject than the elf does; then silence. At the funeral he admires Tuiolet's umbrella, and mentions that the left hinge is sticking.
 - **The one who was not surprised.** Every elf he meets is startled by him but one. Corisande Sorrel takes him seriously from the first word, because she has been underestimated all her life and knows what it looks like. It is how he comes to notice her.
 
@@ -4164,6 +4179,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN60 — The blunt sabre.** Rulings of the author on Barnaby Huckle's look and how he fights. He is bald, and wears a police uniform modeled on German military officers' uniforms with the long coats. His holster holds a flask of tea, one of his buttons does not match and was sewn on by Sylvie, and a tuning fork hangs from his watch chain. He is smart, and is also a capable and serious fighter. His weapon is an officer's sabre, in a style built on geometry, and the sword is blunt, because he tries not to kill. Book VI.
 
 **LN61 — The cane.** Ruling of the author, in place of the blunt sabre of LN60. Ilyas Tehrun and Barnaby Huckle both using a sword might be a little too much. Barnaby fights in the same style, built on geometry, with a tactical reinforced cane that can deliver electric shocks at its point. Book VI.
+
+**LN62 — The revolver.** Rulings of the author on Barnaby Huckle. He does not need the cane, and exploits that it makes him look weak. At a certain point Sylvie is kidnapped. His anger takes over and he becomes lethal, switching to an old police revolver that he uses with almost inhuman efficiency: he can fire multiple shots quickly with incredible accuracy, ricochet them all around the environment and cause chain reactions. Who takes her, and when, is not yet ruled. Book VI.
 
 ---
 

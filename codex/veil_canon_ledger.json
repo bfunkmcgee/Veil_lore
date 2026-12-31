@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 124
+    "latest_ruling_sequence": 125
   },
   "cosmology": {
     "tiers": [
@@ -1420,7 +1420,8 @@
         "LN46",
         "LN51",
         "LN60",
-        "LN61"
+        "LN61",
+        "LN62"
       ],
       "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)",
       "ages": {
@@ -1428,7 +1429,7 @@
         "arc2": "about fifty (49 to 56)"
       },
       "look": "Bald; a police uniform with a long officer's greatcoat; a flask of tea in the holster, one mismatched button sewn on by Sylvie, a tuning fork on his watch chain (LN60)",
-      "kit": "A reinforced tactical cane that gives an electric shock at its point (LN61; a blunt sabre in LN60)"
+      "kit": "A reinforced tactical cane that gives an electric shock at its point, which he does not need for walking and uses to look weak; an old police revolver when Sylvie is taken (LN61, LN62)"
     }
   ],
   "orders": [
@@ -6253,6 +6254,16 @@
       "kind": "canon",
       "date": "2026-12-30",
       "decision": "Ruling of the author, in place of the blunt sabre of LN60. Ilyas Tehrun and Barnaby Huckle both using a sword might be a little too much. Barnaby fights in the same style, built on geometry, with a tactical reinforced cane that can deliver electric shocks at its point. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN62",
+      "sequence": 125,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on Barnaby Huckle. He does not need the cane, and exploits that it makes him look weak. At a certain point Sylvie is kidnapped. His anger takes over and he becomes lethal, switching to an old police revolver that he uses with almost inhuman efficiency: he can fire multiple shots quickly with incredible accuracy, ricochet them all around the environment and cause chain reactions. Who takes her, and when, is not yet ruled. Book VI.",
       "affected_entities": [
         "barnaby-huckle"
       ]
