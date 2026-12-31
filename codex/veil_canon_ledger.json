@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 123
+    "latest_ruling_sequence": 124
   },
   "cosmology": {
     "tiers": [
@@ -1419,7 +1419,8 @@
         "LN45",
         "LN46",
         "LN51",
-        "LN60"
+        "LN60",
+        "LN61"
       ],
       "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)",
       "ages": {
@@ -1427,7 +1428,7 @@
         "arc2": "about fifty (49 to 56)"
       },
       "look": "Bald; a police uniform with a long officer's greatcoat; a flask of tea in the holster, one mismatched button sewn on by Sylvie, a tuning fork on his watch chain (LN60)",
-      "kit": "A blunt officer's sabre, because he tries not to kill (LN60)"
+      "kit": "A reinforced tactical cane that gives an electric shock at its point (LN61; a blunt sabre in LN60)"
     }
   ],
   "orders": [
@@ -6242,6 +6243,16 @@
       "kind": "canon",
       "date": "2026-12-30",
       "decision": "Rulings of the author on Barnaby Huckle's look and how he fights. He is bald, and wears a police uniform modeled on German military officers' uniforms with the long coats. His holster holds a flask of tea, one of his buttons does not match and was sewn on by Sylvie, and a tuning fork hangs from his watch chain. He is smart, and is also a capable and serious fighter. His weapon is an officer's sabre, in a style built on geometry, and the sword is blunt, because he tries not to kill. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN61",
+      "sequence": 124,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author, in place of the blunt sabre of LN60. Ilyas Tehrun and Barnaby Huckle both using a sword might be a little too much. Barnaby fights in the same style, built on geometry, with a tactical reinforced cane that can deliver electric shocks at its point. Book VI.",
       "affected_entities": [
         "barnaby-huckle"
       ]
