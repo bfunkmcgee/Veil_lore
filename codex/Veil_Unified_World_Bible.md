@@ -2704,10 +2704,10 @@ The Council keeps an elite paramilitary unit of **enforcers**. Its high society 
 
 **The quiet war [LN26].** In A.V. 2321 one hand set two houses of the High Council on each other. It was the peacemaker's, and behind hers, unknown to her, the Veil's (LN27). It used Tuiolet Hallowell to have a Sareth daughter taken, and right afterward let the Sareths know that a Hallowell had done it. The beheading of Auden Hallowell was the Sareths' answer. The result is a small civil war inside the High Council, and neither house knows who began it.
 
-### V.3.5 High Elves and Desert Elves [R — rulings LN32 to LN34, LN59]
+### V.3.5 High Elves and Desert Elves [R — rulings LN32 to LN34, LN59, LN63]
 **The high elves** call themselves that. Historically they come from the north and the temperate plains, and they are fair-skinned. The families of the High Council are theirs. *Proposed:* fair covers a range, from pale to a warm light brown, and desert elves call them plains elves.
 
-**The desert elves** are dark-skinned, and their nation is the Desert Elf Confederacy (V.5). Most of the desert elves in the Ilyas story were born in the Crown and have never lived in the Confederacy or been there. Ilyas Tehrun is a notable exception, and so is Qadir Mell.
+**The desert elves** have pitch-black skin, not brown (LN63), and their nation is the Desert Elf Confederacy (V.5). Most of the desert elves in the Ilyas story were born in the Crown and have never lived in the Confederacy or been there. Ilyas Tehrun is a notable exception, and so is Qadir Mell.
 
 **The hired hand.** Many of the high families employ desert elves as enforcers, and say that it is for their natural durability and martial prowess. That is the families' opinion and not the Codex's, as with the green-skinned peoples (V.3.4). The two peoples do not differ in strength. The Rangers trained some, and for the rest it is the one door the high families leave open. Desert elves are also engineers, physicians and diplomats, and the Confederacy leads the world in battery-tech.
 
@@ -2919,8 +2919,24 @@ Never named. He appeared among the Sareths on the Long Night and at no other tim
 - **What the Sareths know.** They sent the helicopter to bring Ilyas home, and it never came back. When they open the case one pistol is gone. They did not fire the round, but they had bought it for Ilyas thirty years before. Sorrel, a guest at their table, knew where it was kept.
 - **What he kept from her.** He is old enough to remember that the Razorgroves tried to save them. He never told her, because hating them had kept her going.
 
-## Qadir Mell [R — LN8, LN32, LN34]
+## Qadir Mell [R — LN8, LN32, LN34, LN63]
 Desert elf, and born there, as Ilyas was; Ilyas's oldest friend. They were the only two people in the Sprawl who could talk to each other of home. The two drank from the Sareth cup in the same year, and for decades Qadir kept the family's stop on the Sareth line beneath the Lantern Bistro, on Lamplight Street, until Hallowell bought him: *thirty years, and the family never once filled mine. Hallowell did.* On the Long Night he waited alone on the steps of his own front door, with a table set inside in case Ilyas had come to eat. Ilyas had thought ahead too, and had brought the flower (V.3.5). When Qadir was dead he laid it in his mouth and wished him freedom in the afterlife (LN34). He fought with *Last Orders*, a coral-inlaid greataxe, and fell in the street. His floor and his kitchen fought on without him: Brask, his second, with *Reservation*, a winged spear with a lavender ribbon; Iyla, his knife, with *Corkscrew*, a wavy dagger; and behind the swing door the head chef Orrin with *Butcher's Bill*, the sous-chef Hesk with *Cold Cut*, and his quickest knife, Odile, with the knife she named *Eighty-Six*.
+
+**What they say on Lamplight Street [LN63].** Ilyas jokes with strangers, and never with Qadir. Nobody tells the player what *one* is until the flower.
+
+> **Qadir:** "Ilyas. I set your table. I hoped you'd come to eat."
+> **Ilyas:** "What did you make?"
+> **Qadir:** "Lamb. The way they do it at home."
+> **Ilyas:** "You never get it right."
+> **Qadir:** "No. But you always finish it."
+> **Ilyas:** "We drank from the same cup, Qadir."
+> **Qadir:** "Thirty years, and the family never once filled mine. Hallowell did."
+> **Qadir:** "Did you bring one?"
+> **Ilyas:** "Yes."
+> **Qadir:** "Good. Then I've nothing to worry about."
+> **Qadir:** "Last orders, old friend."
+
+In the fight Qadir says that he kept Ilyas's table for thirty years. *It was the only one I ever sat at*, says Ilyas. When he has laid the flower in Qadir's mouth he says, *Go home, Qadir.*
 
 ## Sable [R — LN8, LN58]
 Elf; she heads the lobby's security at Hallowell Tower, in a long silver coat and platinum hair, with *Clearance*, a silver-hilted longsword. She and Ilyas Tehrun were lovers once. The prologue only hints at it, and nobody says so (LN54).
@@ -5216,6 +5232,8 @@ A turn-based melee RPG in one browser page. Fighters are procedural 2D ragdolls 
 
 **It explains nothing [LN54].** No scene at the beginning, or anywhere in the prologue, tells the player why any of it is happening. That is part of how the story is told: Barnaby Huckle's investigation uncovers the backstory (VIII.4.6).
 
+**Two lines that follow from it [LN63].** At the farm edge Ilyas looks at Hallowell Tower and says, *Every floor lit. Somebody's up late.* He does not know that he is expected, or that there is a ball. When he first sees Tuiolet Hallowell there he says who she is and no more: *Tuiolet Hallowell. The old man's granddaughter.* What else there is to know of her, the guests say.
+
 | Stage | Where and when | What waits there |
 | --- | --- | --- |
 | Sundown | The road outside the Sprawl, at sundown | No fight: he rides down toward the farms |
@@ -6074,6 +6092,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN61 — The cane.** Ruling of the author, in place of the blunt sabre of LN60. Ilyas Tehrun and Barnaby Huckle both using a sword might be a little too much. Barnaby fights in the same style, built on geometry, with a tactical reinforced cane that can deliver electric shocks at its point. Book VI.
 
 **LN62 — The revolver.** Rulings of the author on Barnaby Huckle. He does not need the cane, and exploits that it makes him look weak. At a certain point Sylvie is kidnapped. His anger takes over and he becomes lethal, switching to an old police revolver that he uses with almost inhuman efficiency: he can fire multiple shots quickly with incredible accuracy, ricochet them all around the environment and cause chain reactions. Who takes her, and when, is not yet ruled. Book VI.
+
+**LN63 — Did you bring one?** Rulings of the author. The conversation between Ilyas Tehrun and Qadir Mell on Lamplight Street is approved as rewritten, without jokes, and so is what Ilyas says when he lays the flower in Qadir's mouth. In the field he says of Hallowell Tower that every floor is lit and that somebody is up late, and no longer that Hallowell knows he is coming. At the ball he no longer explains who Tuiolet Hallowell is beyond her name and her grandfather. The skin of the desert elves is pitch black, as Ilyas's is, and not brown. Books V.3.5, VI and VIII.4.2.
 
 ---
 

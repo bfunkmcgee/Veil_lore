@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 125
+    "latest_ruling_sequence": 126
   },
   "cosmology": {
     "tiers": [
@@ -6266,6 +6266,19 @@
       "decision": "Rulings of the author on Barnaby Huckle. He does not need the cane, and exploits that it makes him look weak. At a certain point Sylvie is kidnapped. His anger takes over and he becomes lethal, switching to an old police revolver that he uses with almost inhuman efficiency: he can fire multiple shots quickly with incredible accuracy, ricochet them all around the environment and cause chain reactions. Who takes her, and when, is not yet ruled. Book VI.",
       "affected_entities": [
         "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN63",
+      "sequence": 126,
+      "kind": "canon",
+      "date": "2026-12-31",
+      "decision": "Rulings of the author. The conversation between Ilyas Tehrun and Qadir Mell on Lamplight Street is approved as rewritten, without jokes, and so is what Ilyas says when he lays the flower in Qadir's mouth. In the field he says of Hallowell Tower that every floor is lit and that somebody is up late, and no longer that Hallowell knows he is coming. At the ball he no longer explains who Tuiolet Hallowell is beyond her name and her grandfather. The skin of the desert elves is pitch black, as Ilyas's is, and not brown. Books V.3.5, VI and VIII.4.2.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "qadir-mell",
+        "tuiolet-hallowell",
+        "corisande-sorrel"
       ]
     }
   ],
