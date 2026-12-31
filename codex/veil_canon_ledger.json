@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 122
+    "latest_ruling_sequence": 123
   },
   "cosmology": {
     "tiers": [
@@ -1418,13 +1418,16 @@
         "LN44",
         "LN45",
         "LN46",
-        "LN51"
+        "LN51",
+        "LN60"
       ],
       "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)",
       "ages": {
         "long_night": 32,
         "arc2": "about fifty (49 to 56)"
-      }
+      },
+      "look": "Bald; a police uniform with a long officer's greatcoat; a flask of tea in the holster, one mismatched button sewn on by Sylvie, a tuning fork on his watch chain (LN60)",
+      "kit": "A blunt officer's sabre, because he tries not to kill (LN60)"
     }
   ],
   "orders": [
@@ -6231,6 +6234,16 @@
       "decision": "Rulings of the author on what Corisande Sorrel wears. Her ring is confirmed: it is her parents' two wedding rings, melted into one in the fire. Two bands run together under her finger, and over it two loops, each through the other, are crushed into an oval. The wellflower is worked in thread on her mourning. It was her mother's pattern, and she stitches it without knowing what it means. The ring has the shape of the sigil of Shai-Vel, and which of the Old Gods has corrupted her stays proposed. Books V and VI.",
       "affected_entities": [
         "corisande-sorrel"
+      ]
+    },
+    {
+      "id": "LN60",
+      "sequence": 123,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on Barnaby Huckle's look and how he fights. He is bald, and wears a police uniform modeled on German military officers' uniforms with the long coats. His holster holds a flask of tea, one of his buttons does not match and was sewn on by Sylvie, and a tuning fork hangs from his watch chain. He is smart, and is also a capable and serious fighter. His weapon is an officer's sabre, in a style built on geometry, and the sword is blunt, because he tries not to kill. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
       ]
     }
   ],
