@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 126
+    "latest_ruling_sequence": 127
   },
   "cosmology": {
     "tiers": [
@@ -6280,6 +6280,13 @@
         "tuiolet-hallowell",
         "corisande-sorrel"
       ]
+    },
+    {
+      "id": "LN64",
+      "sequence": 127,
+      "kind": "continuity",
+      "date": "2026-12-31",
+      "decision": "Correction of LN8, which had Iyla and Brask in each other's place. Iyla is Qadir Mell's second, a tall woman in a violet coat, and carries Reservation, the winged spear with a lavender ribbon. Brask is his knife, a small man, and carries Corkscrew, the wavy dagger. The author put it right in the game on 24 December 2026. Books VI and VIII.4.2."
     }
   ],
   "rulings_legacy_strings": {
