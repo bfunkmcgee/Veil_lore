@@ -662,7 +662,7 @@ medics.
 Recent Developments: Completed Asset Recovery; negotiated black contract Echo of Flesh and 
 notified Serin before committing; learned of AstraCore–Veil nanite ties.
 Active Threads: The Mall Killer; AstraCore necro‑biotech rumors.
-Relationships: Handler Serin Veyra (protective/cagey); Constable Elias Drath (uncertain ally).
+Relationships: Handler Serin Veyra (protective/cagey); Constable Barnaby Huckle (uncertain ally).
 “Felia’s precision in combat grows sharper. Her movements now flow like liquid shadow; her trigger
 work—cold and sure. The Veil may not know it yet, but their young assassin is becoming something
 far more dangerous.”
@@ -870,7 +870,7 @@ Role: Corporate security drone manufacturer / AI security grid
 Affiliation: AstraCore contracted / proprietary systems used in SkyTier Mall
 Personality: Non-human (logical, adaptive)
 Status: Active — deployed across SkyTier Mall security layers.
-Elias Drath (reference)
+Barnaby Huckle (reference)
 Role: Human constable previously referenced as a potential ally
 Affiliation: City Constabulary (uncertain alignment)
 Status: Active/Unknown — possible future contact; not yet engaged in current missions.

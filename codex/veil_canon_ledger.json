@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 80
+    "latest_ruling_sequence": 126
   },
   "cosmology": {
     "tiers": [
@@ -545,14 +545,19 @@
       "tag": "C/D — P1 reinforced",
       "role": "Raven archivist; Division 13 handler; Felia's handler and mother-figure from age 3",
       "ruling": "P1 (provisional): game-state 'Serin Valenne' = cover surname",
-      "arc": "Mirrored awakening — 'the blade and the handle'; the origami bird; Perch charm bracelet; awakening with Ansel Varet; seagull laugh; sisterhood with Felia (platonic, ruled)",
+      "arc": "Mirrored awakening — 'the blade and the handle'; the origami bird; Perch charm bracelet; awakening with Barnaby Huckle; seagull laugh; sisterhood with Felia (platonic, ruled)",
       "status": {
         "identity_status": "C",
         "narrative_status": "D",
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)"
+      "arc1_beat": "Falsified Felia's Division 13 irregularity screening — first betrayal of office for love (CR1)",
+      "long_night": "Ran the case behind the Long Night, A.V. 2321, for the covert goals of the Crown; the main villain of the Ilyas game, without malice, doing her job; present at Auden Hallowell's funeral; only Barnaby Huckle learns what she is, and it is taken from him (LN27, LN37, LN38)",
+      "the_wall": "In A.V. 2321 totally detached from the consequences of her work, because it is the only way to do the job; outside the job she allows herself to feel (LN30)",
+      "caught": "The inspector alone ever sees the full picture, at a moment she did not expect: her only real feeling of personal vulnerability in the story, and perhaps the seed that Felia later waters (LN38)",
+      "method_2321": "Moves forces and problems that already exist so that they resolve themselves (LN47)",
+      "motive_2321": "An elegant end to an almost boring problem: a coupling of Tuiolet Hallowell's, under a patent for the life of an elf, about to become the common standard. The power of the High Council and the old god's hold on Sorrel were bonuses (LN47 to LN50)"
     },
     {
       "id": "echo",
@@ -582,30 +587,6 @@
           "ruling": "AR1",
           "summary": "note taught by the unwritten — testimony and breach in one; her post-saga road unwritten"
         }
-      }
-    },
-    {
-      "id": "ansel-varet",
-      "name": "Ansel Varet",
-      "tag": "R",
-      "role": "Luthier; symphony instrument repairer; Serin's awakening",
-      "theme": "Control as resonance, not rigidity",
-      "lineage_hook": "[P] possible descendant of Archivist Jonn Varé",
-      "rulings": [
-        "TR6"
-      ],
-      "status": {
-        "identity_status": "C",
-        "narrative_status": "R",
-        "game_state_status": "n/a",
-        "unfiled": false
-      },
-      "own_war": {
-        "ruling": "NF1",
-        "conflict": "Glassline harmonic synthesis replacing the Eclipsera symphony; argues against perfection, not synthesis; losing publicly",
-        "apprentice": "Wren Callis (14) — better than he was, believes in synthesis",
-        "note": "Not at leisure to fix Serin; half her learning is watching him lose",
-        "philosophy": "Agency is sacred, not imperfection (NF2) — 'When the system gets perfect enough, we stop noticing who made the choices.' Wren is genuinely right about synthesis: symphonies in poor districts, ruined hands performing, dying scores preserved."
       }
     },
     {
@@ -844,7 +825,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Ansel Varet's apprentice; pro-synthesis",
+      "role": "Barnaby Huckle's apprentice; pro-synthesis",
       "ruling": "NF1"
     },
     {
@@ -1003,7 +984,8 @@
         "corven-sayle": "Ashcombe is Sayle's camouflage; he worked out Division 13 weeks early and said nothing"
       },
       "as_soldier": "Poor with a rifle; the squad arranges itself to keep him alive; permadeath applies and losing him kills the intelligence layer",
-      "closed_case": "A.V. 2319 Eclipsera file closed as ordinary crime — an underpass, a row of cups, three deaths blamed on exposure. It was a Hushfolk working. He does not know."
+      "closed_case": "A.V. 2319 Eclipsera file closed as ordinary crime — an underpass, a row of cups, three deaths blamed on exposure. It was a Hushfolk working. He does not know.",
+      "bought_badges": "Never bought by Hallowell; knew that other officers were, and largely chose to ignore it as part of a machine of society he could not fix (LN20)"
     },
     {
       "id": "ilyas-tehrun",
@@ -1030,7 +1012,9 @@
       "game": {
         "ref": "the-long-night"
       },
-      "state_after": "Right arm lost at the shoulder and the lattice dark under the null (LN5); in the Pit, fighting with the dagger in his left hand"
+      "state_after": "Right arm lost at the shoulder and the lattice dark under the null (LN5); in the Pit, fighting with the dagger in his left hand",
+      "unwitting": "The unwitting weapon by which the larger villain set the Sareths and the Hallowells at war (LN26)",
+      "arm": "Lost in the fall; the scrap arm; Dozo, for the heist; then his own again, stolen back in it (LN52, LN53)"
     },
     {
       "id": "auden-hallowell",
@@ -1043,7 +1027,7 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "high elf",
       "role": "Son of Perrin Hallowell, founder of Hallowell Arms; Lumen Vast board member; the target of the Long Night",
       "company": "Hallowell Arms Company (armory: hallowell-arms), a Lumen Vast Holdings brand since A.V. 2301",
       "trade": "The Gutter Dumping trade into the underlevels; every Constabulary badge between the farm edge and his tower bought",
@@ -1051,7 +1035,8 @@
       "seat": {
         "ref": "hallowell-tower"
       },
-      "fate": "Beheaded in his office on the Long Night, A.V. 2321; of the game's two endings canon keeps this one (LN4)"
+      "fate": "Beheaded in his office on the Long Night, A.V. 2321; of the game's two endings canon keeps this one (LN4)",
+      "why": "The Sareths had been told that a Hallowell was behind the loss of their daughter, and not which (LN26)"
     },
     {
       "id": "man-in-white",
@@ -1064,13 +1049,14 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "role": "The Sareth family's cleaner; never named; fired the null-rim round on the roof of Hallowell Tower",
+      "role": "Never named; appeared among the Sareths on the Long Night only and was not theirs; fired the null-rim round on the roof of Hallowell Tower; Corisande Sorrel's brother (LN32)",
       "affiliation": {
-        "ref": "sareth-family"
+        "ref": "corisande-sorrel"
       },
       "weapon": {
         "ref": "null-rim-round"
-      }
+      },
+      "species": "desert elf"
     },
     {
       "id": "qadir-mell",
@@ -1083,13 +1069,14 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "desert elf",
       "role": "Ran the Lantern Bistro for Hallowell; Ilyas's oldest friend, who drank from the Sareth cup the same year and kept the family's stop under the Lantern for decades until Hallowell bought him",
       "kit": "Last Orders, a coral-inlaid greataxe",
       "fate": "Fell in the street outside his own front door on the Long Night, A.V. 2321",
       "site": {
         "ref": "lantern-bistro"
-      }
+      },
+      "rite": "Ilyas laid the ceremonial flower in his mouth and wished him freedom in the afterlife (LN34)"
     },
     {
       "id": "kade",
@@ -1119,7 +1106,9 @@
       },
       "species": "elf",
       "role": "Head of Hallowell Tower's lobby security, over three human guards",
-      "kit": "Clearance, a silver-hilted longsword"
+      "kit": "Clearance, a silver-hilted longsword",
+      "past": "She and Ilyas Tehrun were lovers once; the prologue only hints at it (LN58)",
+      "fate": "Retreats from the lobby alive on the Long Night; Tuiolet believes that Ilyas killed her; returns later, with romantic friction between her, Ilyas and Steeliea (LN58)"
     },
     {
       "id": "ixet",
@@ -1250,7 +1239,7 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "species": "elf",
+      "species": "high elf",
       "role": "Young daughter of the Sareth family of the High Council, kidnapped for Gobe.Lynn, changed by a genetic virus and publicly declared dead",
       "look": "Green skin and eyes that glow yellow; otherwise elven",
       "state": "Alive; stripped of name and family and cast out to the Pit",
@@ -1260,7 +1249,13 @@
       "born_to": {
         "ref": "sareth-family"
       },
-      "era": "Taken and cast out before the Long Night, A.V. 2321"
+      "era": "Taken and cast out before the Long Night, A.V. 2321",
+      "taken_by": {
+        "ref": "razor-owls"
+      },
+      "only_victim": "No other elf was turned green, and there is no string of taken or missing elves (LN21)",
+      "how_taken": "Tuiolet Hallowell invited her out, had the Sareths keep the guards few, and sent a note that she was ill; the note is dated the day before (LN25, LN26)",
+      "witness": "Knows who invited her; nobody has asked, because her family gave her out as dead (LN26)"
     },
     {
       "id": "gobe-lynn",
@@ -1274,8 +1269,16 @@
         "unfiled": false
       },
       "species": "goblin",
-      "role": "Enigmatic and famous hacker and terrorism broker; behind the kidnapping of Lycetta",
-      "state": "At large"
+      "role": "Enigmatic and famous hacker and terrorism broker; behind the kidnapping of Lycetta, and author of the stunt that turned her green",
+      "state": "At large",
+      "worked_through": {
+        "ref": "razor-owls"
+      },
+      "calling_card": "Mischief and mayhem with a social slant (LN21)",
+      "nature": "A self-serving criminal, not above kidnapping and murder to further their own aims, whatever the cause (LN21)",
+      "knows": "Got the virus from someone else and did not know it was permanent; shocked that it was, and that Lycetta was then thrown away (LN21)",
+      "warned": "Warned that Steeliea's team was coming; pulled five of the Razor Owls out and left the rest to die (LN23)",
+      "grudge": "Believes Tuiolet Hallowell tipped off Steeliea and so cost them the ransom and the stunt; does not know of Steeliea's connection to the Veil (LN24)"
     },
     {
       "id": "tuiolet-hallowell",
@@ -1288,13 +1291,145 @@
         "game_state_status": "n/a",
         "unfiled": false
       },
-      "role": "Granddaughter of Auden Hallowell; suspected, not proven, of being behind Gobe.Lynn's warning, for a purpose not yet known",
+      "role": "Granddaughter of Auden Hallowell; arranged the taking of Lycetta from the inside for the peacemaker (LN25, LN27), and sent the warning of Steeliea's raid that reached Gobe.Lynn (LN23); suspected of the warning by Steeliea and not proven",
       "affiliation": {
         "ref": "elven-council"
       },
       "grandfather": {
         "ref": "auden-hallowell"
+      },
+      "long_night": "Paid the men who met Ilyas in the field, knowing he would kill them all, because the five Razor Owls among them knew of the warning (LN20, LN23)",
+      "worked_for": {
+        "ref": "corisande-sorrel"
+      },
+      "species": "high elf",
+      "invention": "A coupling that lets the part of any machine fit any other; she thinks that the machines are the invention (LN50)",
+      "later": "Knocked down a peg after a showdown with Ilyas Tehrun, and then his ally in unraveling the greater mystery (LN52)"
+    },
+    {
+      "id": "corisande-sorrel",
+      "name": "Corisande Sorrel, the Peacemaker (placeholder name)",
+      "tag": "R",
+      "ruling": "LN27",
+      "status": {
+        "identity_status": "R",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "desert elf",
+      "role": "Peacemaker to the High Council families; enlisted Tuiolet Hallowell and tipped off the Sareths; the Veil's unknowing weapon",
+      "knows": "Does not know that the Veil exists",
+      "brother": {
+        "ref": "man-in-white"
+      },
+      "history": "A child of the first desert house to be offered a seat on the High Council, which the Council destroyed and gave out as an accident; listed among the dead (LN33)",
+      "old_god": "Partly influenced and corrupted by one of the Old Gods, which the Veil knew; it is not the hand behind the case (LN47). Proposed: Shai-Vel, cult title Meireth of the Hollow Hand",
+      "told_both_sides": "Told the Sareths that a Hallowell had taken their daughter (LN26), and warned Auden Hallowell that they might send someone (LN55)",
+      "standing": "Viewed with respect and reverence by all elves; of high station; warm, and people feel safe with her (LN56)",
+      "ring": "Her parents' two wedding rings, melted into one in the fire: two loops, each through the other, crushed into an oval (LN59)",
+      "flower": "The wellflower, worked in thread on her mourning; her mother's pattern, stitched without knowing what it means (LN59)"
+    },
+    {
+      "id": "dozo",
+      "name": "Dozo",
+      "tag": "R",
+      "ruling": "LN18",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "role": "Machine; bodyguard and enforcer to Tuiolet Hallowell, always met beside Domo",
+      "look": "Broad; slatted armor, tusks, flat gilt horns; a long curved blade with an edge of plasma",
+      "state": "Rebuilt after each defeat, with the repairs showing",
+      "built_by": {
+        "ref": "tuiolet-hallowell"
+      },
+      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)",
+      "hacked_by": {
+        "ref": "gobe-lynn"
+      },
+      "heist": "Dozo becomes Ilyas's arm in the heist he carries out with Tuiolet (LN52)"
+    },
+    {
+      "id": "domo",
+      "name": "Domo",
+      "tag": "R",
+      "ruling": "LN18",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "role": "Machine; bodyguard and enforcer to Tuiolet Hallowell, always met beside Dozo",
+      "look": "Tall and lean; a ribbed hood, needle horns, cable-wound limbs; a glaive with an edge of plasma",
+      "state": "Rebuilt after each defeat, with the repairs showing",
+      "built_by": {
+        "ref": "tuiolet-hallowell"
+      },
+      "disguise": "Always there first, disguised as something ridiculous; before a fight and never after one, or where no fight follows (LN20)",
+      "hacked_by": {
+        "ref": "gobe-lynn"
       }
+    },
+    {
+      "id": "barnaby-huckle",
+      "name": "Barnaby Huckle",
+      "tag": "R",
+      "ruling": "LN19",
+      "status": {
+        "identity_status": "R",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "species": "human",
+      "role": "Inspector of the Eclipsera Constabulary who works through the crime scenes of the Long Night, chases Ilyas Tehrun into the Pit and joins his party; at the end works out what Serin Veyra is (LN37); not Emrys Ashcombe. In the later stories the luthier and symphony instrument repairer whom Serin comes to love",
+      "household": "His daughter Sylvie, fourteen, born when he was eighteen, whose illness makes her see connections that are not there and who wants to look after someone for once (LN44, LN46), and a dog",
+      "method": "Reads scenes; from very little he sees that apparently random violence is connected",
+      "era": "A.V. 2321",
+      "mind": "An actual genius with knowledge of many subjects, hidden by a quirky manner and no sense of superiority; elves find him very unsettling, because he is the equal of most of them and beyond most of them (LN36)",
+      "fate": "His memory of the case is erased; his mind, his main weapon, is damaged but not permanently (LN38)",
+      "formerly": "Ansel Varet (the luthier) and Elias Drath (the constable), until LN41; Barnaby Drath, LN40 to LN51",
+      "theme": "Control as resonance, not rigidity",
+      "own_war": {
+        "ruling": "NF1",
+        "conflict": "Glassline harmonic synthesis replacing the Eclipsera symphony; argues against perfection, not synthesis; losing publicly",
+        "apprentice": "Wren Callis (14) — better than he was, believes in synthesis",
+        "note": "Not at leisure to fix Serin; half her learning is watching him lose",
+        "philosophy": "Agency is sacred, not imperfection (NF2) — 'When the system gets perfect enough, we stop noticing who made the choices.' Wren is genuinely right about synthesis: symphonies in poor districts, ruined hands performing, dying scores preserved."
+      },
+      "rulings": [
+        "TR6",
+        "NF1",
+        "NF2",
+        "LN19",
+        "LN36",
+        "LN37",
+        "LN38",
+        "LN39",
+        "LN40",
+        "LN41",
+        "LN42",
+        "LN43",
+        "LN44",
+        "LN45",
+        "LN46",
+        "LN51",
+        "LN60",
+        "LN61",
+        "LN62"
+      ],
+      "stands_for": "Partly the human spirit: a complex and amazing mind and a simple heart, which overcome vast systems through sheer human ability and pureness of heart and spirit (LN42)",
+      "ages": {
+        "long_night": 32,
+        "arc2": "about fifty (49 to 56)"
+      },
+      "look": "Bald; a police uniform with a long officer's greatcoat; a flask of tea in the holster, one mismatched button sewn on by Sylvie, a tuning fork on his watch chain (LN60)",
+      "kit": "A reinforced tactical cane that gives an electric shock at its point, which he does not need for walking and uses to look weak; an old police revolver when Sylvie is taken (LN61, LN62)"
     }
   ],
   "orders": [
@@ -1744,6 +1879,20 @@
         "ref": "eclipsera"
       },
       "notes": "Run by Qadir Mell for Hallowell; the family's stop on the Sareth line lies beneath it, reached by a private lift behind a tiled wall in the kitchen"
+    },
+    {
+      "id": "kindley-acres",
+      "name": "Kindley Acres",
+      "tag": "R",
+      "ruling": "LN20",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "n/a",
+        "unfiled": false
+      },
+      "type": "farm company at the Sprawl's farm edge, outside Eclipsera",
+      "notes": "The field of the Long Night is its land; it has no record of the dead men as employees. Its owner is unruled"
     }
   ],
   "factions_modern": [
@@ -1797,11 +1946,11 @@
         "game_state_status": "G",
         "unfiled": false
       },
-      "allegiance": "none (a syndicate of Confederacy expatriates)",
+      "allegiance": "none (a syndicate of high elves; a High Council family)",
       "base": {
         "ref": "cistern-quarter"
       },
-      "notes": "Desert-elf syndicate running Eclipsera's underlevel smuggling; members swear on the family's cup, a criminal echo of the Cupbearers' Oath; owns the Sareth line; keeps a helicopter; its cleaner is the man in white"
+      "notes": "High-elf syndicate running Eclipsera's underlevel smuggling, which employs desert elves (LN32); members swear on the family's cup, a criminal echo of the Cupbearers' Oath; owns the Sareth line; keeps a helicopter"
     },
     {
       "id": "noon-company",
@@ -1857,7 +2006,8 @@
         {
           "ref": "sareth-family"
         }
-      ]
+      ],
+      "quiet_war": "A small civil war between the Sareths and the Hallowells since A.V. 2321, begun by a larger villain not yet named (LN26)"
     },
     {
       "id": "house-razorgrove",
@@ -1872,6 +2022,23 @@
       },
       "allegiance": "not recorded",
       "notes": "A noble line of knight-like protectors, officially shamed over an incident a few hundred years ago and still held in high regard by many across the land"
+    },
+    {
+      "id": "razor-owls",
+      "name": "The Razor Owls",
+      "tag": "R",
+      "ruling": "LN20",
+      "status": {
+        "identity_status": "C",
+        "narrative_status": "R",
+        "game_state_status": "G",
+        "unfiled": false
+      },
+      "allegiance": "none (a street gang that takes paid work)",
+      "notes": "Dockside street gang of Eclipsera; took Lycetta for Gobe.Lynn, who was warned of Steeliea Razorgrove's raid, pulled five of them out and left the rest to die; those five, dressed as field hands, died in the field on the Long Night, paid by Tuiolet Hallowell because of what they knew; the gang later moved stolen medical crates through Dock Tunnel B-12",
+      "inside_help": {
+        "ref": "tuiolet-hallowell"
+      }
     }
   ],
   "systems": {
@@ -5001,7 +5168,7 @@
       "affected_entities": [
         "rodar-akai",
         "tobbin-fenn",
-        "ansel-varet",
+        "barnaby-huckle",
         "felia-wynshade",
         "sunrise-compact",
         "maera-sill",
@@ -5041,7 +5208,7 @@
         "tobbin-fenn",
         "serin-veyra",
         "rodar-akai",
-        "ansel-varet",
+        "barnaby-huckle",
         "maera-sill",
         "corbin-ost",
         "sunrise-compact",
@@ -5541,6 +5708,577 @@
         "brukk-meshan",
         "aurel-strand",
         "dray-cross"
+      ]
+    },
+    {
+      "id": "LN18",
+      "sequence": 81,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Dozo and Domo are two machines, tall, armored and built for killing, made by Tuiolet Hallowell and kept as her bodyguards and enforcers. Dozo carries a long curved blade and Domo a glaive, steel weapons with edges of plasma. They speak with perfect courtesy, Dozo asking and Domo thanking, whatever they have been sent to do. They are recurring characters. Beaten, they are not finished: Tuiolet recovers and rebuilds them between appearances, and the repairs show. Wherever they are met they were there first, disguised as something ridiculous; the disguise comes before a fight and never after one. They were first met on the Long Night of A.V. 2321, hanging over the ballroom of her masked ball as two great chandeliers. The meaning of their names is a joke left for the reader and is never explained in the world.",
+      "affected_entities": [
+        "dozo",
+        "domo",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN19",
+      "sequence": 82,
+      "kind": "provisional",
+      "date": "2026-12-30",
+      "decision": "PROVISIONAL: the author's design for the inspector of the Long Night, filed as proposed [P] until he confirms it, with what was proposed beside it marked as such. The author's: a human inspector of the Eclipsera Constabulary, a quirky genius who lives with his grown daughter, who has a mental illness, and a dog, is woken early on the morning after the Long Night and goes out to the field, where the dead lie exactly as the player left them. What look like field hands killed for no reason were the aggressors; one has a gang tattoo, all but one prove to be known criminals, and the local farm company has no record of them as employees. He sees that the night's violence is connected and likely has very powerful people behind it, and the story returns to him between Ilyas's chapters until he goes into the Pit and meets Ilyas. A few days after the fall, at Auden Hallowell's funeral, Tuiolet speaks and has a veiled exchange with Steeliea, with Dozo as her sunhat and Domo as her umbrella. Proposed: the funeral comes after Ilyas is found, since that scene is minutes after the fall; the five are Razor Owls, the last of the human criminals who took Lycetta for Gobe.Lynn, and Tuiolet paid them to stop a man she knew would kill them; the sixth is a real farm hand whom the company also denies, though his widow has the pay slips, and the company belongs to Lumen Vast; the five had charges dropped by one officer; Ashcombe is already running serious crimes in the same constabulary; the inspector is at the funeral; and the lit arm and Lycetta's trail lead him to the Pit. No ratified entry is changed by this ruling. Books VI and VIII.4.6.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "tuiolet-hallowell",
+        "steeliea-razorgrove",
+        "dozo",
+        "domo",
+        "lycetta",
+        "gobe-lynn",
+        "emrys-ashcombe",
+        "ilyas-tehrun"
+      ]
+    },
+    {
+      "id": "LN20",
+      "sequence": 83,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on what LN19 left open. The five criminals in the field were Razor Owls, the dockside gang. The Razor Owls took Lycetta for Gobe.Lynn, and these men lived because they were not there when Steeliea Razorgrove's team came. Tuiolet Hallowell paid them to attack Ilyas Tehrun, knowing that they would all die. The farm company is Kindley Acres. Emrys Ashcombe was never bought by Hallowell: his ethics and moral code would not allow it. He knew that others were, and largely chose to ignore it as part of a machine of society he could not fix; LN4's every badge between the farm edge and the tower therefore means the officers who worked that ground. Dozo and Domo may be in disguise where no fight follows, which widens LN18. At Hallowell's funeral the author's plan is an insult-trading minigame in place of a fight: the machines stay in their covert forms, lose to Steeliea and are hurt in their pride, and Tuiolet has to contain her rage in public. LN19 otherwise stands as proposed. Books V, VI and VIII.4.6.",
+      "affected_entities": [
+        "razor-owls",
+        "kindley-acres",
+        "tuiolet-hallowell",
+        "lycetta",
+        "gobe-lynn",
+        "steeliea-razorgrove",
+        "emrys-ashcombe",
+        "dozo",
+        "domo",
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN21",
+      "sequence": 84,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on Gobe.Lynn and Lycetta. Turning a High Council daughter green was Gobe.Lynn's own idea, in their eyes an act of social justice; mischief and mayhem with a social slant is their calling card. They got the virus from someone else and had no idea that it was permanent. It shocked them that it was, and that her family then threw Lycetta away. Gobe.Lynn is still a self-serving criminal, not above kidnapping and murder to further their own aims, and is to be written as one. Lycetta is the only elf turned green, and the plot has no other disappeared or kidnapped elves. LN14 stands. Book VI.",
+      "affected_entities": [
+        "gobe-lynn",
+        "lycetta",
+        "sareth-family"
+      ]
+    },
+    {
+      "id": "LN22",
+      "sequence": 85,
+      "kind": "provisional",
+      "date": "2026-12-30",
+      "decision": "PROVISIONAL: a larger villain than Tuiolet Hallowell, proposed at the author's request and waiting for his word. Tuiolet was the go-between who put Gobe.Lynn and the Razor Owls together for someone else, warned Gobe.Lynn of the raid so that they could not name her, sent the last Owls who knew her to die in the field, and wanted her grandfather dead for his seat on the High Council. Above her is an unnamed member of the High Council, who had the virus put into Gobe.Lynn's hands and let them believe that it would wear off, and so brought down the Sareths, the Hallowells and a Razorgrove with one needle. The villain's calling card is a cover story dated before the crime: Kindley Acres' letter, Auden Hallowell's obituary, and Steeliea's name put forward for the shame ritual. The other signs are the unsigned injector, the one mourner Tuiolet fears, and the warning of Steeliea's raid, which is all that Steeliea suspects Tuiolet of at the ball and which the five Owls in the field had lived because of. Kael Tharanis and the Concord are kept out. Book VIII.4.7.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "gobe-lynn",
+        "razor-owls",
+        "elven-council",
+        "kindley-acres",
+        "auden-hallowell",
+        "steeliea-razorgrove",
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN23",
+      "sequence": 86,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. Gobe.Lynn was warned that Steeliea Razorgrove's team was coming for Lycetta, pulled five of the Razor Owls out and left the rest to die. That is why the five in the field were not there for the raid (LN20). Tuiolet Hallowell wanted those five killed because of what they knew: that there had been a warning, and who it could be traced to. It follows that the warning was Tuiolet's, which settles that much of LN16. Steeliea still has it only as a suspicion, and says no more at the ball than that someone knew she was coming. Why Tuiolet sent it is unruled; LN22 proposes a reason. Books VI, VIII.4.6 and VIII.4.7.",
+      "affected_entities": [
+        "gobe-lynn",
+        "razor-owls",
+        "tuiolet-hallowell",
+        "steeliea-razorgrove",
+        "lycetta"
+      ]
+    },
+    {
+      "id": "LN24",
+      "sequence": 87,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on why Gobe.Lynn hacks Dozo and Domo during the ballroom fight. Gobe.Lynn is angry with Tuiolet Hallowell because in their mind she set things up so that they did not get the ransom, and so that their social justice stunt never materialized. They are unaware of Steeliea Razorgrove's connection to the Veil, and assume that Tuiolet tipped Steeliea off. The hack is a way to sabotage Tuiolet playfully, and a message that she is not safe from them even with bodyguards made by her own hand. They are wrong about her: the Veil found the girl (LN14), and the warning that Tuiolet did send went to Gobe.Lynn (LN23). It follows that the two had dealings over the kidnapping; what exactly her part was is still open, and LN22 proposes it. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "gobe-lynn",
+        "tuiolet-hallowell",
+        "dozo",
+        "domo",
+        "steeliea-razorgrove"
+      ]
+    },
+    {
+      "id": "LN25",
+      "sequence": 88,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on Tuiolet Hallowell's part in the taking of Lycetta. She was arranging the kidnapping for a larger villain, who is not yet named. A street gang like the Razor Owls could take a Sareth at all only because Tuiolet used her inside connections to set up the conditions: as little security as possible, and inside information that let the Owls take her with ease. The author's idea of how, not yet fixed, is a social outing that Tuiolet set up between herself and Lycetta. This settles what LN24 left open about her part. Who the larger villain is stays open; LN22 proposes it. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "lycetta",
+        "razor-owls",
+        "gobe-lynn",
+        "sareth-family"
+      ]
+    },
+    {
+      "id": "LN26",
+      "sequence": 89,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The larger villain who enlisted Tuiolet Hallowell to orchestrate the taking of Lycetta double-crossed the Hallowells right afterward by tipping off the Sareths that a Hallowell was behind it, and not which one. That is the hidden reason the Sareths sent Ilyas Tehrun to kill Auden Hallowell. It created a small civil war on the High Council, with Ilyas as the perfect unwitting weapon, and it settles what LN4 means for the High Council. LN4's quarrel over the pistols stands beside it. The outing is fixed: Tuiolet invited Lycetta, asked for few guards, and sent a note that she was ill, dated the day before. Lycetta knows who invited her and is the witness nobody has asked, because her family gave her out as dead; if Tuiolet learned that she was alive, she would send Dozo and Domo for her. Books V, VI and VIII.4.7.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "lycetta",
+        "sareth-family",
+        "auden-hallowell",
+        "ilyas-tehrun",
+        "elven-council",
+        "dozo",
+        "domo"
+      ]
+    },
+    {
+      "id": "LN27",
+      "sequence": 90,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The Veil orchestrated the events of the Ilyas story for the covert goals of the Crown, and the story is a lesson in what that looks like in human terms; in later stories and games the Veil are essentially the good people. Serin Veyra, Felia's handler, ran the case, as her day job. She is present at Auden Hallowell's funeral. From time to time the story jumps to slices of her life without saying what she does or whom she works for: a professional woman who seems lonely, who enjoys her Perch coffee, gets stuck in traffic, and tries without success to make friends and find love, with tiny clues throughout. At the end she proves to have been the main villain the entire time, not out of malice or grand scheming but doing her job. The peacemaker is the larger villain of LN25 and LN26, who enlisted Tuiolet Hallowell and tipped off the Sareths. She is the Veil's unknowing weapon and does not know that the Veil exists. Her name and history are proposed. This replaces LN22's unnamed member of the High Council. Books V, VI, VIII.4.7 and VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra",
+        "corisande-sorrel",
+        "tuiolet-hallowell",
+        "elven-council",
+        "ilyas-tehrun",
+        "barnaby-huckle",
+        "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN28",
+      "sequence": 91,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the woman at Perch Coffee (LN27). Her scenes are tied together by a Perch loyalty card: each scene is one coffee and one stamp, each stamp falls on a step of the case, and the full card earns the charm of Pip the wren that she still wears in Felia's story. The coffee with tomorrow's date, the traffic, the date with the constable's cousin, and her being recognized at the funeral stand as scenes. Her small talk uses the same minigame as Steeliea's insult match, and she loses every time. The player should like her; each scene is under a minute, follows something loud and never hints that it matters; and she does not laugh. The peacemaker's name and history and the ending stay proposed. Book VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN29",
+      "sequence": 92,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on where the woman at Perch Coffee comes in. She is not the game's first scene, which would be too odd. After a run of extreme and slightly stereotypical action scenes there is an inexplicable scene of this odd but very average seeming woman, and over time the audience comes to root for her as she tries to make her way through her mundane seeming life. Book VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN30",
+      "sequence": 93,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The barista's brother is the real farm hand killed in the field. By the end of a first play through, when the connection is known, it shows how cold and merciless Serin Veyra is about her work: she knows that her plans killed his brother and does not care in the slightest. She is totally emotionally detached from the consequences of her work, not because she is a bad person, but because it is the only way to mentally do that job. She feels nothing for the brother, but she is upset when the barista is not at work, because that interaction takes place outside her job and she therefore allows herself to feel it. This settles the sixth man of LN19 as a real farm hand. Book VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra",
+        "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN31",
+      "sequence": 94,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author, confirming what was proposed beside LN30. While the barista is away Serin says that her coffee tastes wrong, and believes that it is the coffee. When he is back and tells her of his brother she offers perfect condolences and asks how the name is spelled, which moves him; she had it wrong in her report and is correcting an error. The only thing in the conversation she feels anything about is whether he will be there tomorrow. The wall does not hold where Felia is concerned, who is her work and her home at once. It is why she pauses when the inspector asks whether she has children. She taught Felia to live behind the same wall, and in Felia's story it comes down for both of them. She spares Lycetta for a practical reason: her family has declared her dead, so nobody will listen to her. Books VIII.4.7 and VIII.4.8.",
+      "affected_entities": [
+        "serin-veyra",
+        "felia-wynshade",
+        "lycetta",
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN32",
+      "sequence": 95,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the two elven peoples, the Sareths and the man in white. The desert elves are dark-skinned. The self-proclaimed high elves come historically from the north and the temperate plains and are fair-skinned. Many high families employ desert elves as enforcers, for what they call their natural durability and martial prowess. Most of the desert elves in the game were born in the Crown and have never lived in or been to the Confederacy; Ilyas Tehrun is a notable exception, and so is Qadir Mell. The Sareths are high elves who employ Ilyas, which amends LN3: they are not a desert-elf syndicate of Confederacy expatriates. The man in white appeared working for the Sareths on the Long Night only, and Ilyas had never seen him before; he is tied to the peacemaker, Corisande Sorrel, and not to the Sareths, which amends LN3 to LN5 on whose man he was and on who had Ilyas shot. Sorrel and he are brother and sister, and desert elves. The author holds this last lightly. Books V, VI and VIII.4.7.",
+      "affected_entities": [
+        "sareth-family",
+        "ilyas-tehrun",
+        "qadir-mell",
+        "man-in-white",
+        "corisande-sorrel",
+        "elven-council",
+        "lycetta",
+        "auden-hallowell",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN33",
+      "sequence": 96,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author, confirming what was proposed beside LN32. The Sareths took the cup from the desert elves they hire and made the family drink first. Ilyas and Qadir were the only two people in the Sprawl who could talk to each other of home. That desert elves are made for fighting by nature is the high families' opinion and not the Codex's. White is what the desert wears for its dead. Sorrel is a desert elf. The high families never offered her a seat and never noticed; hers was the first desert house to be offered one, and was destroyed for it; she is right about what was done, and the Veil had the proof and made use of her. Books V and VI.",
+      "affected_entities": [
+        "sareth-family",
+        "ilyas-tehrun",
+        "qadir-mell",
+        "corisande-sorrel",
+        "man-in-white",
+        "elven-council"
+      ]
+    },
+    {
+      "id": "LN34",
+      "sequence": 97,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. Desert-elf warriors hold an old belief that if one desert elf kills another, the one killed will serve the killer in the afterlife, unless the killer places a special ceremonial flower in the mouth of the dead, which sets them free to enter their heaven properly. Ilyas Tehrun thought ahead and brought the rare flower with him. After he kills Qadir Mell he places it in his mouth and wishes him freedom in the afterlife. Later the flower is a clue for the inspector when he examines Qadir's body. Books V, VI and VIII.4.6.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "qadir-mell",
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN35",
+      "sequence": 98,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author, confirming what was proposed beside LN34. Ilyas has the flower on the lining of his coat beside the grenade. He carries Qadir across the street out of reach of the blast before he lays it in his mouth, and throws the grenade without looking because he cannot look. Others take the flower for a killer's signature, and the inspector takes it for grief, and learns from it that the killer was not born in the Crown. A second flower is in Qadir's breast pocket: each of them had come ready to set the other free. The inspector carries it into the Pit and lays it in front of Ilyas, who keeps it for the man in white. Whether the same flower, or an empty vase, stands on the table that Qadir set is open. Book VIII.4.6.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "qadir-mell",
+        "barnaby-huckle",
+        "man-in-white"
+      ]
+    },
+    {
+      "id": "LN36",
+      "sequence": 99,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on the human inspector. Humans have short lives beside elves, and elves of all varieties, especially the longer-lived, always look down on humans as stupid. It is a stereotype with a basis in reality, since long lives give elves longer to acquire knowledge and wisdom. The inspector is an actual genius who knows many facts and many subjects. His quirky demeanor and his lack of any gloating or sense of superiority mask those abilities until circumstances push them to the surface. Elves find him very unsettling to talk to: they first treat him as any other human, and then he readily shows, without any seeming effort, that he is mentally on a par with most of them, and that his knowledge, intelligence, perceptiveness and ability are beyond most of them, which they have never had to deal with before. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN37",
+      "sequence": 100,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The inspector eventually chases Ilyas Tehrun down into the Pit, where they unite, and he becomes a party member, as Steeliea is. There is a good deal of adventure through the Pit and back up through the city before everything is settled, so he has other facts and experiences to go on. The players first conquer Corisande Sorrel, who seems like the big villain. At the end, in what first feels like a feel-good scene, the inspector bumps into Serin Veyra at the coffee shop, and it seems a cute chance at romance for both quirky, likable characters. Part of the way through, he uses his genius to spot several innocuous things and suddenly puts the deeper plot together. Extended versions of her earlier scenes then play, which had seemed innocent, and the missing details expose her as the mastermind behind all of it. The feeling goes from cute to horror. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra",
+        "corisande-sorrel",
+        "ilyas-tehrun",
+        "steeliea-razorgrove"
+      ]
+    },
+    {
+      "id": "LN38",
+      "sequence": 101,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the end. The wiping of the inspector's mind stands. It is part of his tragedy: his main weapon is his mind, and the erasure in a sense damages it, though not permanently. Serin Veyra is caught off guard by him. In every other part of the plot dangerous, smart people double-cross one another and use delicate ploys to misdirect, and she is always ten steps ahead of everyone, with no concern greater than doing her job. He is the only one able to ascertain the full picture, at an unexpected moment, and it gives her her only real feeling of personal vulnerability. Perhaps the experience plants a small seed of change that Felia eventually waters. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "barnaby-huckle",
+        "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN39",
+      "sequence": 102,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. The inspector of the Long Night is the human constable of Felia's story, recorded until now as Elias Drath. The name sounds too close to Ilyas and is to be changed in both stories; the new name is not chosen yet. Books VI and VIII.4.7, and the Operational Annexes when the name is chosen.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN40",
+      "sequence": 103,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. The inspector's name is Barnaby Drath. The author is also weighing whether he becomes Serin Veyra's love interest in the later stories, the musician she meets, instead of the constable of LN39. That is not settled, and Ansel Varet's entry is unchanged. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN41",
+      "sequence": 104,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the coffee and on what comes after it. The luthier of the later stories, recorded as Ansel Varet, is Barnaby Drath, and takes that name; TR6's optional Varet lineage falls away. He knows what Serin did before she tells him, and stays by his own choice. At the end of the Ilyas game she and Barnaby meet by chance and not by design, and she has no plan to erase his memory. She knows who he is, because during his adventure with Ilyas she had to intervene at certain points, unknown to the player until the reveal. She feels totally secure that he could not put anything together. She finds him interesting, and now that he is not work she does not mind talking to him, after feeling some first attraction, and they work up to the first conversation minigame she wins. Then he unexpectedly ties together seemingly random points that would sound mad said aloud, and is entirely right. It throws her for the first time and makes her feel vulnerable, and it is the first point where her work crosses into her personal life in a way her mind lets her feel, because she had already gone over to being herself with him. She feels both the fear and the weight of a promising relationship found and at once crushed, and it hurts. She has to contain the fallout quickly, and because of the budding connection she feels bad about erasing his memory, instead of the cold detachment she normally feels for doing much worse. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra",
+        "wren-callis",
+        "felia-wynshade"
+      ]
+    },
+    {
+      "id": "LN42",
+      "sequence": 105,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. While Serin takes a telephone call or the like, Barnaby Drath does one last unexpected clever thing that she does not catch, and it helps to establish the trail of bread crumbs that he follows later. His character partially resembles the human spirit. An elaborate system is at play in this world, of countless bureaucratic systems, corporate structures, greedy power brokers, shadowy intelligence agencies and powerful occult and supernatural forces, all doing things to bend the world to their visions of it, for all manner of good and bad reasons. His mind is complex and amazing, but his heart is simple. He takes simple joy in what he does, in the people he loves and in those around him, and his nature overcomes these vast obstacles through sheer human ability and pureness of heart and spirit. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN43",
+      "sequence": 106,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves the card. While Serin is on the telephone Barnaby Drath asks the barista for a blank loyalty card and the loan of the date stamp, stamps it with her ten dates, and is back in his chair when she returns. He leaves himself a puzzle, because a message would be taken. In the scene the camera stays with her, and he is out of focus behind her at the counter; after her scenes have been played again the game plays one more, which is his. The Veil goes through his house, his office and his memory, and nobody thinks to ask the barista, who remembers it well: it was for a friend who was going to forget something. He orders only tea all through the game. At home, with his memory gone, his daughter finds the card in his coat and says that he does not drink coffee. He looks at ten coffees on ten days, says that he does not, and begins to smile. They could take what he knew, and not what he enjoys. Book VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN44",
+      "sequence": 107,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves the account of Barnaby Drath's daughter. Her illness makes her see connections that are not there, such as that the house is watched or that the same man was on the tram twice. Most of the time she is wrong, and it frightens her. He never laughs and never argues, and checks the locks with her every time. His connections would sound mad said aloud and are right; hers sound the same and are not; and he is gentle with her partly because he knows how thin that line is. After his memory is taken she is right once: the Veil has been through the house and put everything back. He cannot remember why that would be true, checks the locks with her as always, and this time finds something. She wants to look after someone for once. The game opens on him comforting her and ends on her comforting him: he has lost a word, she waits with him until it comes, and she sets the card beside his breakfast. Her illness is no secret gift; what matters is that he took her seriously when she was wrong. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN45",
+      "sequence": 108,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves the back door. What Barnaby Drath finds when he checks the locks, after his memory is taken, is that the back door no longer sticks. It has stuck for years, and he and his daughter have a routine for it, lift, push and turn, from every bad night she has had. The Veil put everything back perfectly and mended the one thing that was supposed to be broken, and only these two would notice, because of her illness. It is where the luthier begins, with his small imperfections and his distrust of a perfect system. The first *No* tells him that someone was there, and the second, over the card, where to start looking. The house was searched while she was out, so Serin's promise about her stays true. Book VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN46",
+      "sequence": 109,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on ages. Barnaby Drath is in his early thirties in A.V. 2321, so that he is somewhat younger when he and Serin Veyra meet again. He had his daughter at eighteen and she is fourteen during the game, which makes him thirty-two. This replaces the grown daughter of LN19. He is about fifty in Arc II (A.V. 2338 to 2345). Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "serin-veyra"
+      ]
+    },
+    {
+      "id": "LN47",
+      "sequence": 110,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on Corisande Sorrel and on why Serin Veyra ran the case. Part of Sorrel's behavior is influenced by one of the Old Gods, which has corrupted her. Serin's reason was a combined thing. She used Sorrel to weaken the elven High Council, because a recent event, to be shown in the game, would increase its power; the author leans to capitalist power, further consolidated on the back of cybernetic and robotic breakthroughs of Tuiolet Hallowell's, and leaves room for something else. In combination with it the Veil knew of Sorrel's corruption by the old god. Part of the beauty of Serin's plot is that she manipulated all of these forces and issues so that they resolved themselves. Which god it is, the contract for the machines, and how Sorrel is defeated are proposed. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "serin-veyra",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN48",
+      "sequence": 111,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The world is futuristic, and robots are perhaps not commonplace in it but definitely exist, so there has to be something more special about Tuiolet Hallowell's to justify the moves made over them. The Veil always operates a hundred moves ahead. A development that seems innocuous at first can be seen by the Veil as a ripple that could upset the balance of power a hundred years down the line. Part of it may make the reveal at the end more impactful: what Serin was targeting may not at first blush seem like the start of an evil plot or of a massive grab for power, and only on a long timeline does the Veil view it as something undesirable. This sets aside the contract for policing that was proposed beside LN47. What is special about the machines, and the sixth man's part in it, are proposed. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN49",
+      "sequence": 112,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author. The Veil's reasoning has to be more nuanced, and to look further ahead, than people doing what well-mannered machines ask of them in a hundred years, and what it turns on is a detail that is almost boring. The manners as the reason, and the sixth man as Serin's target, which were proposed beside LN48, are set aside; he is the man of LN30 again. Proposed in their place: a coupling of Tuiolet Hallowell's, a patent that runs for the life of an inventor who is an elf, and a committee meeting that did not take place. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN50",
+      "sequence": 113,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. The coupling is the reason: Tuiolet Hallowell's joint, which lets the part of any machine fit any other; the patent that runs for the natural life of an inventor who is an elf; the forecast for about A.V. 2680, at sixty-one in a hundred; the committee that was to make it the common standard on the morning after the Long Night, item four, with Auden Hallowell in the chair; the notice that it is postponed; and what Serin Veyra tells Barnaby Drath of it over the coffee. The consolidation of the elves' power and the fight against an old god's corruption are also reasons, but it is explained later that such seemingly imminent and impressive threats are typically handled with lower means than having Serin work on them. The main reason that the case was escalated to her desk was the joints and the need for an elegant solution to that problem, and the others were just bonuses. Book VIII.4.7.",
+      "affected_entities": [
+        "serin-veyra",
+        "tuiolet-hallowell",
+        "barnaby-huckle",
+        "corisande-sorrel"
+      ]
+    },
+    {
+      "id": "LN51",
+      "sequence": 114,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on names. The inspector, constable and luthier recorded as Barnaby Drath is Barnaby Huckle, and his daughter is Sylvie. The record of earlier rulings keeps the old name. Books VI and VIII.4.7.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN52",
+      "sequence": 115,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. After a showdown with Ilyas Tehrun, Tuiolet Hallowell is knocked down a peg, and then she and Ilyas become allies as they try to unravel the greater mystery. During the course of the game there is a mission in which they join forces for a heist of sorts, and in it Dozo becomes Ilyas's arm. What they steal, why it can be only Dozo, and that the joining of LN11 would come after it are proposed. Books VI and VIII.4.9.",
+      "affected_entities": [
+        "tuiolet-hallowell",
+        "ilyas-tehrun",
+        "dozo"
+      ]
+    },
+    {
+      "id": "LN53",
+      "sequence": 116,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves what the heist is for: Ilyas Tehrun steals back his own arm. It follows that the joining, which LN11 [P] put at the end of Act I, comes after the heist. Book VIII.4.9.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN54",
+      "sequence": 117,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author on how the story is told. There is no scene at the beginning that explains anything. Part of the storytelling device is that Barnaby Huckle's investigation uncovers the backstory. Books VIII.4.2 and VIII.4.6.",
+      "affected_entities": [
+        "barnaby-huckle",
+        "ilyas-tehrun"
+      ]
+    },
+    {
+      "id": "LN55",
+      "sequence": 118,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves who warned Auden Hallowell. It was Corisande Sorrel. As a friend to both houses she told him that the Sareths might send someone, and it was true. He felt safe behind the men he had paid and did not cancel the ball. It answers the question that Barnaby Huckle carries away from the field. Books VI and VIII.4.6.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "auden-hallowell",
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN56",
+      "sequence": 119,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on the prologue. Corisande Sorrel has a cinematic introduction at the masked ball that exudes warmth and security. She is viewed with respect and reverence by all elves and has a high station, and is not viewed as help. Her walk across the floor on Ilyas Tehrun's arm is approved. So are the table laid for two with its empty vase, which he passes in the dining room of the Lantern, and Auden Hallowell's plea that he has a committee in the morning. Books VI and VIII.4.6.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "auden-hallowell"
+      ]
+    },
+    {
+      "id": "LN57",
+      "sequence": 120,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "The author approves Corisande Sorrel's introduction. At Tuiolet Hallowell's masked ball she comes through the grand door at the top of the staircase, announced only as the Peacemaker, and the whole room kneels as she comes down. It is the cinematic introduction that she needed. Book VI.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN58",
+      "sequence": 121,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author. There are hints that Ilyas Tehrun and Sable had a romantic relationship in the past. She is not killed in the lobby of Hallowell Tower: she somehow retreats, and later there is romantic friction between him, Steeliea Razorgrove and her. When Tuiolet Hallowell speaks of Sable in the hallway she does not know that Sable was spared, and everything else that she knows of Ilyas makes her think that he killed her, so her line stands as it is. How Sable goes, the brass key and how she returns are proposed. Book VI.",
+      "affected_entities": [
+        "sable",
+        "ilyas-tehrun",
+        "steeliea-razorgrove",
+        "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN59",
+      "sequence": 122,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on what Corisande Sorrel wears. Her ring is confirmed: it is her parents' two wedding rings, melted into one in the fire. Two bands run together under her finger, and over it two loops, each through the other, are crushed into an oval. The wellflower is worked in thread on her mourning. It was her mother's pattern, and she stitches it without knowing what it means. The ring has the shape of the sigil of Shai-Vel, and which of the Old Gods has corrupted her stays proposed. Books V and VI.",
+      "affected_entities": [
+        "corisande-sorrel"
+      ]
+    },
+    {
+      "id": "LN60",
+      "sequence": 123,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on Barnaby Huckle's look and how he fights. He is bald, and wears a police uniform modeled on German military officers' uniforms with the long coats. His holster holds a flask of tea, one of his buttons does not match and was sewn on by Sylvie, and a tuning fork hangs from his watch chain. He is smart, and is also a capable and serious fighter. His weapon is an officer's sabre, in a style built on geometry, and the sword is blunt, because he tries not to kill. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN61",
+      "sequence": 124,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Ruling of the author, in place of the blunt sabre of LN60. Ilyas Tehrun and Barnaby Huckle both using a sword might be a little too much. Barnaby fights in the same style, built on geometry, with a tactical reinforced cane that can deliver electric shocks at its point. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN62",
+      "sequence": 125,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on Barnaby Huckle. He does not need the cane, and exploits that it makes him look weak. At a certain point Sylvie is kidnapped. His anger takes over and he becomes lethal, switching to an old police revolver that he uses with almost inhuman efficiency: he can fire multiple shots quickly with incredible accuracy, ricochet them all around the environment and cause chain reactions. Who takes her, and when, is not yet ruled. Book VI.",
+      "affected_entities": [
+        "barnaby-huckle"
+      ]
+    },
+    {
+      "id": "LN63",
+      "sequence": 126,
+      "kind": "canon",
+      "date": "2026-12-31",
+      "decision": "Rulings of the author. The conversation between Ilyas Tehrun and Qadir Mell on Lamplight Street is approved as rewritten, without jokes, and so is what Ilyas says when he lays the flower in Qadir's mouth. In the field he says of Hallowell Tower that every floor is lit and that somebody is up late, and no longer that Hallowell knows he is coming. At the ball he no longer explains who Tuiolet Hallowell is beyond her name and her grandfather. The skin of the desert elves is pitch black, as Ilyas's is, and not brown. Books V.3.5, VI and VIII.4.2.",
+      "affected_entities": [
+        "ilyas-tehrun",
+        "qadir-mell",
+        "tuiolet-hallowell",
+        "corisande-sorrel"
       ]
     }
   ],
