@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 121
+    "latest_ruling_sequence": 122
   },
   "cosmology": {
     "tiers": [
@@ -1326,7 +1326,9 @@
       "history": "A child of the first desert house to be offered a seat on the High Council, which the Council destroyed and gave out as an accident; listed among the dead (LN33)",
       "old_god": "Partly influenced and corrupted by one of the Old Gods, which the Veil knew; it is not the hand behind the case (LN47). Proposed: Shai-Vel, cult title Meireth of the Hollow Hand",
       "told_both_sides": "Told the Sareths that a Hallowell had taken their daughter (LN26), and warned Auden Hallowell that they might send someone (LN55)",
-      "standing": "Viewed with respect and reverence by all elves; of high station; warm, and people feel safe with her (LN56)"
+      "standing": "Viewed with respect and reverence by all elves; of high station; warm, and people feel safe with her (LN56)",
+      "ring": "Her parents' two wedding rings, melted into one in the fire: two loops, each through the other, crushed into an oval (LN59)",
+      "flower": "The wellflower, worked in thread on her mourning; her mother's pattern, stitched without knowing what it means (LN59)"
     },
     {
       "id": "dozo",
@@ -6219,6 +6221,16 @@
         "ilyas-tehrun",
         "steeliea-razorgrove",
         "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN59",
+      "sequence": 122,
+      "kind": "canon",
+      "date": "2026-12-30",
+      "decision": "Rulings of the author on what Corisande Sorrel wears. Her ring is confirmed: it is her parents' two wedding rings, melted into one in the fire. Two bands run together under her finger, and over it two loops, each through the other, are crushed into an oval. The wellflower is worked in thread on her mourning. It was her mother's pattern, and she stitches it without knowing what it means. The ring has the shape of the sigil of Shai-Vel, and which of the Old Gods has corrupted her stays proposed. Books V and VI.",
+      "affected_entities": [
+        "corisande-sorrel"
       ]
     }
   ],

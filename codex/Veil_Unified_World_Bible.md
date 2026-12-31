@@ -2704,14 +2704,14 @@ The Council keeps an elite paramilitary unit of **enforcers**. Its high society 
 
 **The quiet war [LN26].** In A.V. 2321 one hand set two houses of the High Council on each other. It was the peacemaker's, and behind hers, unknown to her, the Veil's (LN27). It used Tuiolet Hallowell to have a Sareth daughter taken, and right afterward let the Sareths know that a Hallowell had done it. The beheading of Auden Hallowell was the Sareths' answer. The result is a small civil war inside the High Council, and neither house knows who began it.
 
-### V.3.5 High Elves and Desert Elves [R — rulings LN32 to LN34]
+### V.3.5 High Elves and Desert Elves [R — rulings LN32 to LN34, LN59]
 **The high elves** call themselves that. Historically they come from the north and the temperate plains, and they are fair-skinned. The families of the High Council are theirs. *Proposed:* fair covers a range, from pale to a warm light brown, and desert elves call them plains elves.
 
 **The desert elves** are dark-skinned, and their nation is the Desert Elf Confederacy (V.5). Most of the desert elves in the Ilyas story were born in the Crown and have never lived in the Confederacy or been there. Ilyas Tehrun is a notable exception, and so is Qadir Mell.
 
 **The hired hand.** Many of the high families employ desert elves as enforcers, and say that it is for their natural durability and martial prowess. That is the families' opinion and not the Codex's, as with the green-skinned peoples (V.3.4). The two peoples do not differ in strength. The Rangers trained some, and for the rest it is the one door the high families leave open. Desert elves are also engineers, physicians and diplomats, and the Confederacy leads the world in battery-tech.
 
-**The flower [LN34].** Desert warriors hold an old belief. If one desert elf kills another, the dead will serve the killer in the afterlife. If the killer lays a rare ceremonial flower in the mouth of the dead, they are set free, and may go on to their own people's heaven. It is a belief of the Confederacy, and few of the desert elves born in the Crown know of it. It is the **wellflower**, which grows only at the lip of an old well (the name is a placeholder).
+**The flower [LN34].** Desert warriors hold an old belief. If one desert elf kills another, the dead will serve the killer in the afterlife. If the killer lays a rare ceremonial flower in the mouth of the dead, they are set free, and may go on to their own people's heaven. It is a belief of the Confederacy, and few of the desert elves born in the Crown know of it. It is the **wellflower**, which grows only at the lip of an old well (the name is a placeholder). Corisande Sorrel has it on her mourning, from her mother's pattern, and does not know what it means (LN59, Book VI).
 
 ## V.4 Erevale and the Infinite North [C]
 Once a frontier rail junction, Erevale became the last civilized outpost before the impossible after Seraphim Zero unwrote the Caliphate's capital (A.V. 1983). It borders the **Glass Wound** — the region where reality was unwritten — and the **Infinite North**, where geometry, time, and self no longer obey fixed law. The Veil's most active northern station operates beneath a false outfitter. The Ops Watchboard (Book II appendix) tracks its live anomalies.
@@ -2987,7 +2987,7 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57, LN59]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
@@ -3004,11 +3004,14 @@ An old desert elf, dry and funny, who always wears mourning, and nobody asks for
 
 **The old god [LN47].** Part of what she does is the influence of one of the Old Gods (Book I, I.2), which has corrupted her. The Veil knew it. It does not make her wrong about what was done to her family, and it is not the hand behind the case.
 
+**The ring [LN59].** She wears her parents' two wedding rings, melted into one in the fire. Two bands run together under her finger, and over it two loops, each through the other, are crushed into an oval. The sigil of Shai-Vel is two interlocked rings crushed into a single ellipse (Book I, I.2).
+
+**The flower on her mourning [LN59].** The wellflower (V.3.5) is worked in thread along the edges of her coat. It was her mother's pattern, and she stitches it without knowing what it means.
+
 *Proposed:*
 
 - **Which one.** Shai-Vel, the Chord That Would Not Release, whom the street calls Meireth of the Hollow Hand: the steward of bonds, whose sin was to turn a bond into ownership. It never lies to her. It only will not let the grief end. Anyone else would have healed centuries ago. Nobody in the game says the god's true name.
 - **She finishes people's sentences**, and is always right (X.5). At first it seems kind. *I never meant for her to be*, says Tuiolet. *Left like that*, says Sorrel. *I know, dear.*
-- **The ring.** She wears her parents' two wedding rings, melted into one in the fire. The god's sigil is two interlocked rings crushed into a single ellipse.
 
 **Ilyas.** She sent a desert elf to be thrown away by a high family, which is what was done to her own. She was born in the Crown and has never seen the desert, and he has.
 
@@ -6032,6 +6035,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN57 — The grand entrance.** The author approves Corisande Sorrel's introduction. At Tuiolet Hallowell's masked ball she comes through the grand door at the top of the staircase, announced only as the Peacemaker, and the whole room kneels as she comes down. It is the cinematic introduction that she needed. Book VI.
 
 **LN58 — Sable walks away.** Rulings of the author. There are hints that Ilyas Tehrun and Sable had a romantic relationship in the past. She is not killed in the lobby of Hallowell Tower: she somehow retreats, and later there is romantic friction between him, Steeliea Razorgrove and her. When Tuiolet Hallowell speaks of Sable in the hallway she does not know that Sable was spared, and everything else that she knows of Ilyas makes her think that he killed her, so her line stands as it is. How Sable goes, the brass key and how she returns are proposed. Book VI.
+
+**LN59 — The ring and the flower.** Rulings of the author on what Corisande Sorrel wears. Her ring is confirmed: it is her parents' two wedding rings, melted into one in the fire. Two bands run together under her finger, and over it two loops, each through the other, are crushed into an oval. The wellflower is worked in thread on her mourning. It was her mother's pattern, and she stitches it without knowing what it means. The ring has the shape of the sigil of Shai-Vel, and which of the Old Gods has corrupted her stays proposed. Books V and VI.
 
 ---
 
