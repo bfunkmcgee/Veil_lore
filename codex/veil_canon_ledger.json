@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 127
+    "latest_ruling_sequence": 128
   },
   "cosmology": {
     "tiers": [
@@ -6287,6 +6287,17 @@
       "kind": "continuity",
       "date": "2026-12-31",
       "decision": "Correction of LN8, which had Iyla and Brask in each other's place. Iyla is Qadir Mell's second, a tall woman in a violet coat, and carries Reservation, the winged spear with a lavender ribbon. Brask is his knife, a small man, and carries Corkscrew, the wavy dagger. The author put it right in the game on 24 December 2026. Books VI and VIII.4.2."
+    },
+    {
+      "id": "LN65",
+      "sequence": 128,
+      "kind": "canon",
+      "date": "2027-01-01",
+      "decision": "Rulings of the author on Corisande Sorrel's entrance, after seeing it in the game. LN57 stands in its door, its stair and its light, and is amended in this: the whole room does not kneel, which was overdone. The room turns to her; some bow, more incline their heads and some only look, and the guards stay standing. \"Up, up. You'll ruin your knees\" is said to Tuiolet Hallowell alone, and Sorrel lifts a hand to the band and the ball goes on. The two old lords are seen to quarrel, and one throws his glove at the other's feet. Sorrel does not join their hands. She tells each of them one thing that is true and serves his own ends, and says nothing of peace: to the one, that half of the other's barges are standing empty, and how is his grain keeping; to the other, that his boy goes before the Council in spring, and that the first lord has a vote. The glove is picked up and given back behind her, and she does not look round. It is how she moves people. The guard who stops Ilyas Tehrun inclines his head to her. The two lords have no names. Book VI.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "tuiolet-hallowell"
+      ]
     }
   ],
   "rulings_legacy_strings": {

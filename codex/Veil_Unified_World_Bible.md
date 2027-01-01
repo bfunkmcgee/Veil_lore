@@ -3003,14 +3003,16 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57, LN59]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57, LN59, LN65]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
 
 **How she is seen [LN56].** All elves look on her with respect and reverence. Her station is high, and she is never taken for the help. She gives off warmth and security. The player first meets her at Tuiolet's masked ball, in a cinematic entrance, and nobody explains who she is (LN54).
 
-**The grand entrance [LN57].** The dance has just ended and the light is red. The grand door opens at the top of the staircase and the band stops. *Honored guests*, says the band leader. *The Peacemaker.* She comes out alone in her mourning, Tuiolet curtsies to the floor, and as she comes down the stair the light turns to gold ahead of her and the whole room kneels. Steeliea bows her head and means it. *Up, up, all of you*, she says. *You'll ruin your knees.* She stops between two old lords who are not speaking, and puts the hand of one in the hand of the other. Nobody in the room thinks to offer her a chair.
+**The grand entrance [LN57, LN65].** The dance has just ended and the light is red. The grand door opens at the top of the staircase and the band stops. *Honored guests*, says the band leader. *The Peacemaker.* She comes out alone in her mourning. Tuiolet curtsies, and she has her up again in passing: *Up, up. You'll ruin your knees.* As she comes down the stair the light turns to gold ahead of her, and the room turns to her. Some bow, more incline their heads, and some only look. Steeliea bows her head and means it. Then the old woman lifts a hand to the band, and the ball goes on. Nobody in the room thinks to offer her a chair.
+
+**The two lords [LN65].** Two old lords are quarreling at the foot of the stair, and one throws his glove at the other's feet. She stops beside the one. *Half his barges are standing empty*, she says. *How is your grain keeping?* She stops beside the other. *Your boy goes before the Council in spring. He has a vote, you know.* She says nothing of peace, and she does not look back. Behind her the first goes down on one knee for the glove and holds it out, and the second takes it. Every word of it was true, and each of them thinks that it was his own idea.
 
 **The walk [LN56].** She takes Ilyas's arm when a guard is about to unmask him, and walks him safely across the floor. *When did you last eat?* she asks. *Somebody asked me to dinner tonight*, he says. *I couldn't...* *...stay*, she says. *I know, dear.*
 
@@ -6096,6 +6098,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN63 — Did you bring one?** Rulings of the author. The conversation between Ilyas Tehrun and Qadir Mell on Lamplight Street is approved as rewritten, without jokes, and so is what Ilyas says when he lays the flower in Qadir's mouth. In the field he says of Hallowell Tower that every floor is lit and that somebody is up late, and no longer that Hallowell knows he is coming. At the ball he no longer explains who Tuiolet Hallowell is beyond her name and her grandfather. The skin of the desert elves is pitch black, as Ilyas's is, and not brown. Books V.3.5, VI and VIII.4.2.
 
 **LN64 — Iyla and Brask.** Correction of LN8, which had Iyla and Brask in each other's place. Iyla is Qadir Mell's second, a tall woman in a violet coat, and carries Reservation, the winged spear with a lavender ribbon. Brask is his knife, a small man, and carries Corkscrew, the wavy dagger. The author put it right in the game on 24 December 2026. Books VI and VIII.4.2.
+
+**LN65 — A glove, and a word to each.** Rulings of the author on Corisande Sorrel's entrance, after seeing it in the game. LN57 stands in its door, its stair and its light, and is amended in this: the whole room does not kneel, which was overdone. The room turns to her; some bow, more incline their heads and some only look, and the guards stay standing. "Up, up. You'll ruin your knees" is said to Tuiolet Hallowell alone, and Sorrel lifts a hand to the band and the ball goes on. The two old lords are seen to quarrel, and one throws his glove at the other's feet. Sorrel does not join their hands. She tells each of them one thing that is true and serves his own ends, and says nothing of peace: to the one, that half of the other's barges are standing empty, and how is his grain keeping; to the other, that his boy goes before the Council in spring, and that the first lord has a vote. The glove is picked up and given back behind her, and she does not look round. It is how she moves people. The guard who stops Ilyas Tehrun inclines his head to her. The two lords have no names. Book VI.
 
 ---
 
