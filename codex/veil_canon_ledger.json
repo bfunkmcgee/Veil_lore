@@ -98,7 +98,7 @@
       "rationale": "Build correctness and story quality must not share a test"
     },
     "engineering_revision": "RM5",
-    "latest_ruling_sequence": 128
+    "latest_ruling_sequence": 129
   },
   "cosmology": {
     "tiers": [
@@ -6297,6 +6297,17 @@
       "affected_entities": [
         "corisande-sorrel",
         "tuiolet-hallowell"
+      ]
+    },
+    {
+      "id": "LN66",
+      "sequence": 129,
+      "kind": "canon",
+      "date": "2027-01-01",
+      "decision": "Rulings of the author on what Corisande Sorrel and Ilyas Tehrun say to each other at the masked ball, after seeing it in the game. LN56 stands in her taking his arm, and is amended in how far they go: she does not walk him across the floor to the service door. She stays his hand as it goes to his blade, walks him a little way from the guard, and they stop and talk, and he goes on to the door by himself. She asks him about the desert, which she has never seen. He says that it is cold at night and that nobody ever tells you that, that it is beautiful, and that everything alive out there had to earn it. He tells her of a flower that grows at the lip of old wells and nowhere else. It is the wellflower, and he is looking at the white one on her mourning as he says it. He knows what it is and does not tell her. She says that her mother would have liked that. LN59 stands: she does not know what it means. She puts his mask straight, tells him that nobody will trouble him now, and goes back to her guests. Books V and VI.",
+      "affected_entities": [
+        "corisande-sorrel",
+        "ilyas-tehrun"
       ]
     }
   ],

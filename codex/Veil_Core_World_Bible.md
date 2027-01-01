@@ -3003,7 +3003,7 @@ The granddaughter of **Auden Hallowell**, of the High Council family. Some of St
 
 **Down a peg [LN52].** After a showdown with Ilyas Tehrun she is knocked down a peg. Then the two of them become allies, and try to unravel the greater mystery together (Book VIII.4.9).
 
-## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57, LN59, LN65]
+## Corisande Sorrel, the Peacemaker [R — LN27, LN32, LN33, LN47, LN55, LN56, LN57, LN59, LN65, LN66]
 *The name is a placeholder. What she did is ruled (LN27), and so are who she is and why nobody sees her (LN33). How she works, her mistake, Ilyas and the Razorgroves are proposed.*
 
 An old desert elf, dry and funny, who always wears mourning, and nobody asks for whom. The man in white is her brother (LN32). Every family trusts her to make its peace. She does not know that the Veil exists.
@@ -3014,7 +3014,9 @@ An old desert elf, dry and funny, who always wears mourning, and nobody asks for
 
 **The two lords [LN65].** Two old lords are quarreling at the foot of the stair, and one throws his glove at the other's feet. She stops beside the one. *Half his barges are standing empty*, she says. *How is your grain keeping?* She stops beside the other. *Your boy goes before the Council in spring. He has a vote, you know.* She says nothing of peace, and she does not look back. Behind her the first goes down on one knee for the glove and holds it out, and the second takes it. Every word of it was true, and each of them thinks that it was his own idea.
 
-**The walk [LN56].** She takes Ilyas's arm when a guard is about to unmask him, and walks him safely across the floor. *When did you last eat?* she asks. *Somebody asked me to dinner tonight*, he says. *I couldn't...* *...stay*, she says. *I know, dear.*
+**The arm [LN56, LN66].** A guard does not know Ilyas's mask, and Ilyas's hand goes to his blade. *There you are*, she says, and her own hand comes down over it. She takes his arm and walks him a little way from the guard. *When did you last eat?* she asks. *Somebody asked me to dinner tonight*, he says. *I couldn't...* *...stay*, she says. *I know, dear.*
+
+**The desert [LN66].** They stop, and she asks him about the desert. *I never have*, she says. *What is it like?* *Cold, at night*, he says. *Nobody ever tells you that.* *No. Nobody ever did.* *It's beautiful, too. Everything alive out there had to earn it.* He is looking at the white flower on her mourning. *There's a flower that grows at the lip of old wells. Nowhere else.* He knows what it is, and does not tell her that she is wearing it. *My mother would have liked that*, she says. She puts his mask straight. *There. Nobody will trouble you now.* Then she goes back to her guests, and he goes on to the service door by himself.
 
 **Why nobody sees her.** They bow to her, and the high families have never offered her a seat, and have never noticed that they did not. It does not occur to them that she could want anything. The Veil's file has her as harmless, in the families' own words. Serin is the one who read further.
 
@@ -3024,7 +3026,7 @@ An old desert elf, dry and funny, who always wears mourning, and nobody asks for
 
 **The ring [LN59].** She wears her parents' two wedding rings, melted into one in the fire. Two bands run together under her finger, and over it two loops, each through the other, are crushed into an oval. The sigil of Shai-Vel is two interlocked rings crushed into a single ellipse (Book I, I.2).
 
-**The flower on her mourning [LN59].** The wellflower (V.3.5) is worked in thread along the edges of her coat. It was her mother's pattern, and she stitches it without knowing what it means.
+**The flower on her mourning [LN59].** The wellflower (V.3.5) is worked in thread along the edges of her coat. It was her mother's pattern, and she stitches it without knowing what it means. One of them is white, over her heart. Ilyas has seen it there and said nothing (LN66).
 
 *Proposed:*
 
@@ -4207,6 +4209,8 @@ Vrikka's severance beat is now designed (KC3); its optional/mandatory status in 
 **LN64 — Iyla and Brask.** Correction of LN8, which had Iyla and Brask in each other's place. Iyla is Qadir Mell's second, a tall woman in a violet coat, and carries Reservation, the winged spear with a lavender ribbon. Brask is his knife, a small man, and carries Corkscrew, the wavy dagger. The author put it right in the game on 24 December 2026. Books VI and VIII.4.2.
 
 **LN65 — A glove, and a word to each.** Rulings of the author on Corisande Sorrel's entrance, after seeing it in the game. LN57 stands in its door, its stair and its light, and is amended in this: the whole room does not kneel, which was overdone. The room turns to her; some bow, more incline their heads and some only look, and the guards stay standing. "Up, up. You'll ruin your knees" is said to Tuiolet Hallowell alone, and Sorrel lifts a hand to the band and the ball goes on. The two old lords are seen to quarrel, and one throws his glove at the other's feet. Sorrel does not join their hands. She tells each of them one thing that is true and serves his own ends, and says nothing of peace: to the one, that half of the other's barges are standing empty, and how is his grain keeping; to the other, that his boy goes before the Council in spring, and that the first lord has a vote. The glove is picked up and given back behind her, and she does not look round. It is how she moves people. The guard who stops Ilyas Tehrun inclines his head to her. The two lords have no names. Book VI.
+
+**LN66 — The desert, and the flower.** Rulings of the author on what Corisande Sorrel and Ilyas Tehrun say to each other at the masked ball, after seeing it in the game. LN56 stands in her taking his arm, and is amended in how far they go: she does not walk him across the floor to the service door. She stays his hand as it goes to his blade, walks him a little way from the guard, and they stop and talk, and he goes on to the door by himself. She asks him about the desert, which she has never seen. He says that it is cold at night and that nobody ever tells you that, that it is beautiful, and that everything alive out there had to earn it. He tells her of a flower that grows at the lip of old wells and nowhere else. It is the wellflower, and he is looking at the white one on her mourning as he says it. He knows what it is and does not tell her. She says that her mother would have liked that. LN59 stands: she does not know what it means. She puts his mask straight, tells him that nobody will trouble him now, and goes back to her guests. Books V and VI.
 
 ---
 
